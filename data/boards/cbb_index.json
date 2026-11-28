@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-28T18:13+00:00",
- "odds_pulled_utc": "2026-11-28T18:11Z",
+ "generated_utc": "2026-11-28T20:28+00:00",
+ "odds_pulled_utc": "2026-11-28T20:27Z",
  "season": 2027,
  "slates": [
   {
@@ -132,6 +132,12 @@
   {
    "date": "2026-11-28",
    "games": 65,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-11-29",
+   "games": 5,
    "plays": 0,
    "leans": 0
   }
