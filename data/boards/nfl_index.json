@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-28T20:28+00:00",
- "odds_pulled_utc": "2026-11-28T20:27Z",
+ "generated_utc": "2026-11-29T01:29+00:00",
+ "odds_pulled_utc": "2026-11-29T01:28Z",
  "stats_pulled_utc": "2026-11-28T18:12+00:00",
  "slates": [
   {
@@ -89,7 +89,7 @@
    "week": 13,
    "label": "Week 13",
    "first_day": "2026-12-03",
-   "games": 1,
+   "games": 10,
    "plays": 0,
    "leans": 0
   }
