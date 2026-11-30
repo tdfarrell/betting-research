@@ -2757,3 +2757,5 @@ season,date,game_id,home,away,home_spread,total,home_score,away_score,provider
 2027,2026-11-29,401910056,NY,ATL,-5.5,217.5,108.0,132.0,Draft Kings
 2027,2026-11-29,401910057,TOR,DEN,2.5,224.5,118.0,105.0,Draft Kings
 2027,2026-11-29,401910058,POR,NO,-12.5,228.5,112.0,109.0,Draft Kings
+2027,2026-11-29,401910059,GS,LAC,-3.5,215.5,105.0,103.0,DraftKings
+2027,2026-11-29,401910060,SAC,MIN,9.5,217.5,98.0,116.0,DraftKings
