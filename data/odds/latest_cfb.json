@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-02T04:46Z",
+ "pulled_utc": "2026-12-02T07:53Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -165,8 +165,8 @@
    "neutral": true,
    "conference_game": false,
    "venue": "Bank of America Stadium",
-   "weather": "Mostly sunny",
-   "temp_f": 68,
+   "weather": "Intermittent clouds",
+   "temp_f": 69,
    "home_spread": "-3.5",
    "home_spread_odds": "-105",
    "home_spread_open": "-3",
@@ -207,9 +207,9 @@
    "away_spread_open": "-6",
    "away_ml": "-290",
    "away_ml_open": "-225",
-   "total": 48.5,
-   "over_odds": "-115",
-   "under_odds": "-105",
+   "total": 49.5,
+   "over_odds": "-105",
+   "under_odds": "-115",
    "total_open": "o49.5"
   },
   {
@@ -230,12 +230,12 @@
    "home_spread": "-9.5",
    "home_spread_odds": "-110",
    "home_spread_open": "-9.5",
-   "home_ml": "-360",
+   "home_ml": "-345",
    "home_ml_open": "-305",
    "away_spread": "+9.5",
    "away_spread_odds": "-110",
    "away_spread_open": "+9.5",
-   "away_ml": "+285",
+   "away_ml": "+275",
    "away_ml_open": "+245",
    "total": 44.5,
    "over_odds": "-108",
