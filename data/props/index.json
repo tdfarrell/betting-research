@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T07:54+00:00",
+ "generated_utc": "2026-12-03T12:31+00:00",
  "weeks": [
   {
    "key": "2026_wk05",
@@ -63,6 +63,13 @@
    "week": 13,
    "players": 196,
    "flags": 27
+  },
+  {
+   "key": "2026_wk14",
+   "season": 2026,
+   "week": 14,
+   "players": 14,
+   "flags": 2
   }
  ],
  "backtest": {
