@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-03T12:31Z",
+ "pulled_utc": "2026-12-04T05:24Z",
  "status": {
   "cfb": {
    "games": 10,
@@ -8,17 +8,17 @@
   },
   "nfl": {
    "games": 15,
-   "with_dk_line": 15,
+   "with_dk_line": 14,
    "mode": "per-day"
   },
   "nba": {
-   "games": 42,
-   "with_dk_line": 7,
+   "games": 32,
+   "with_dk_line": 4,
    "mode": "per-day"
   },
   "cbb": {
-   "games": 432,
-   "with_dk_line": 24,
+   "games": 378,
+   "with_dk_line": 23,
    "mode": "per-day"
   }
  },
