@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-04T05:24Z",
+ "pulled_utc": "2026-12-04T11:00Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -37,13 +37,13 @@
   {
    "game_id": "401910089",
    "kickoff_utc": "2026-12-04T03:00Z",
-   "status": "in",
+   "status": "post",
    "away": "UTAH",
    "home": "POR",
    "away_name": "Utah Jazz",
    "home_name": "Portland Trail Blazers",
-   "away_score": "105",
-   "home_score": "114",
+   "away_score": "109",
+   "home_score": "118",
    "neutral": false,
    "conference_game": false,
    "venue": "Moda Center",
@@ -66,18 +66,18 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "+1.5",
-   "home_spread_odds": "-106",
+   "home_spread_odds": "-110",
    "home_spread_open": "+3.5",
    "home_ml": "-101",
    "home_ml_open": "+133",
    "away_spread": "-1.5",
-   "away_spread_odds": "-114",
+   "away_spread_odds": "-110",
    "away_spread_open": "-3.5",
    "away_ml": "-117",
    "away_ml_open": "-158",
-   "total": 227.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "total": 226.5,
+   "over_odds": "-115",
+   "under_odds": "-105",
    "total_open": "o227.5"
   },
   {
@@ -105,9 +105,9 @@
    "away_spread_open": "-9.5",
    "away_ml": "-345",
    "away_ml_open": "-361",
-   "total": 222.5,
-   "over_odds": "-112",
-   "under_odds": "-108",
+   "total": 224.5,
+   "over_odds": "-110",
+   "under_odds": "-110",
    "total_open": "o221.5"
   },
   {
@@ -556,7 +556,7 @@
   },
   {
    "game_id": "401909456",
-   "kickoff_utc": "2026-12-11T05:00Z",
+   "kickoff_utc": "2026-12-12T01:00Z",
    "status": "pre",
    "away": "TBD",
    "home": "TBD",
