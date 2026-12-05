@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-05T03:34Z",
+ "pulled_utc": "2026-12-05T03:42Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -26,8 +26,8 @@
    "home": "DAL",
    "away_name": "San Antonio Spurs",
    "home_name": "Dallas Mavericks",
-   "away_score": "46",
-   "home_score": "36",
+   "away_score": "48",
+   "home_score": "42",
    "neutral": false,
    "conference_game": false,
    "venue": "American Airlines Center",

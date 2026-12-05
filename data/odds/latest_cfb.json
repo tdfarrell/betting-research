@@ -1,11 +1,11 @@
 {
- "pulled_utc": "2026-12-05T03:34Z",
+ "pulled_utc": "2026-12-05T03:42Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
    "game_id": "401869546",
    "kickoff_utc": "2026-12-05T00:00Z",
-   "status": "in",
+   "status": "post",
    "away": "LT",
    "home": "GASO",
    "away_name": "Louisiana Tech Bulldogs",
@@ -15,8 +15,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Allen E. Paulson Stadium",
-   "weather": "35",
-   "temp_f": 71
+   "weather": null,
+   "temp_f": null
   },
   {
    "game_id": "401869533",
@@ -48,7 +48,7 @@
    "conference_game": false,
    "venue": "Albertsons Stadium",
    "weather": "38",
-   "temp_f": 38
+   "temp_f": 37
   },
   {
    "game_id": "401874049",
@@ -59,11 +59,11 @@
    "away_name": "North Dakota State Bison",
    "home_name": "New Mexico Lobos",
    "away_score": "3",
-   "home_score": "2",
+   "home_score": "8",
    "neutral": false,
    "conference_game": false,
    "venue": "University Stadium (NM)",
-   "weather": "35",
+   "weather": "33",
    "temp_f": 42
   },
   {
