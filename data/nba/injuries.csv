@@ -9,7 +9,7 @@ player_id,name,team,status,detail,date
 3032979,Dennis Schroder,CHA,Out,Schroder (hamstring) is out for Wednesday's game the Bulls.,2026-11-24
 5061575,Kon Knueppel,CHA,Out,Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.,2026-11-08
 5095151,Caleb Wilson,CHI,Out,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",2026-11-12
-2595516,Norman Powell,CHI,Out,Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.,2026-12-02
+2595516,Norman Powell,CHI,Out,Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against ,2026-12-05
 4432158,Evan Mobley,CLE,Out,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,2026-11-30
 5106268,Nae'Qwan Tomlin,CLE,Out,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",2026-11-30
 4702134,Norchad Omier,CLE,Out,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",2026-12-01
@@ -20,7 +20,6 @@ player_id,name,team,status,detail,date
 5148538,Tarik Biberovic,DAL,Out,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,2026-12-01
 4592427,Spencer Jones,DEN,Out,"Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",2026-12-02
 4432166,Cade Cunningham,DET,Out,Cunningham (knee) won't play Saturday against the Celtics.,2026-12-04
-5258459,Ebuka Okorie,DET,Out,Okorie (oblique) is questionable for Saturday's game versus Boston.,2026-12-04
 4433621,Jalen Duren,DET,Out,"Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel",2026-12-02
 2990962,Taurean Prince,DET,Out,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",2026-11-24
 6430,Jimmy Butler III,GS,Out,"Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",2026-10-16
@@ -28,7 +27,6 @@ player_id,name,team,status,detail,date
 4432171,Moses Moody,GS,Out,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-10-16
 3975,Stephen Curry,GS,Out,"Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of T",2026-11-30
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-10-28
-5157066,Johnny Furphy,IND,Out,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.,2026-12-02
 4592829,Quenton Jackson,IND,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-04
 2530530,T.J. McConnell,IND,Day-To-Day,"McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",2026-12-03
 4396993,Tyrese Haliburton,IND,Out,Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.,2026-12-02
@@ -44,7 +42,7 @@ player_id,name,team,status,detail,date
 2991070,Jerami Grant,MEM,Out,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,2026-11-23
 5105462,Richie Saunders,MEM,Out,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",2026-11-07
 4431785,Scotty Pippen Jr.,MEM,Out,Pippen (back) is out for Wednesday's game against the Clippers.,2026-11-24
-4601025,Pelle Larsson,MIA,Day-To-Day,"Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",2026-12-04
+4601025,Pelle Larsson,MIA,Day-To-Day,"Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",2026-12-05
 4397114,Cormac Ryan,MIL,Day-To-Day,"Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",2026-12-02
 5214640,Kasparas Jakucionis,MIL,Out,Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.,2026-12-03
 3133628,Myles Turner,MIL,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-11-30
@@ -57,18 +55,19 @@ player_id,name,team,status,detail,date
 4277813,Herbert Jones,NO,Day-To-Day,Jones (knee) is out for Wednesday's game against the Lakers.,2026-12-03
 4437244,Jalen Green,NO,Day-To-Day,"Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ",2026-12-03
 4683742,Julian Reese,NO,Day-To-Day,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",2026-11-25
-6585,Andre Drummond,NY,Out,Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.,2026-12-04
+6585,Andre Drummond,NY,Out,"Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",2026-12-05
+4683730,Jaden Akins,NY,Day-To-Day,Ankle,2026-12-05
 2528426,Jordan Clarkson,NY,Day-To-Day,Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.,2026-12-03
-3136195,Karl-Anthony Towns,NY,Day-To-Day,"Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",2026-12-03
+3136195,Karl-Anthony Towns,NY,Day-To-Day,"Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",2026-12-05
 4900671,Ajay Mitchell,OKC,Day-To-Day,"Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assi",2026-12-03
 4683692,Cason Wallace,OKC,Out,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of",2026-10-31
 4433255,Chet Holmgren,OKC,Out,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",2026-10-31
 4593803,Jalen Williams,OKC,Out,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",2026-11-23
 4432823,Jaylin Williams,OKC,Out,Williams (back) is listed as out for Wednesday's game against Brooklyn.,2026-12-01
 5061603,Thomas Sorber,OKC,Out,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on",2026-11-18
-5107251,Izaiyah Nelson,ORL,Out,Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.,2026-11-29
-4065654,Jonathan Isaac,ORL,Out,Isaac (knee) has been ruled out for Sunday's game against the Pistons.,2026-11-29
-5214637,Noah Penda,ORL,Out,Penda (hamstring) has been ruled out for Sunday's game against the Pistons.,2026-11-29
+5107251,Izaiyah Nelson,ORL,Out,Nelson (ankle) has been ruled out for Sunday's game against Cleveland.,2026-12-05
+4065654,Jonathan Isaac,ORL,Out,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,2026-12-05
+5214637,Noah Penda,ORL,Out,Penda (hamstring) has been ruled out for Sunday's game at Cleveland.,2026-12-05
 4432573,Paolo Banchero,ORL,Out,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a tim",2026-12-04
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 3912848,Dean Wade,PHI,Out,Wade (hamstring) has been ruled out for Friday's game against Atlanta.,2026-12-03
@@ -85,11 +84,8 @@ player_id,name,team,status,detail,date
 6440,Tobias Harris,SA,Out,Harris was assigned to the G League's Austin Spurs and recalled Thursday.,2026-12-04
 3907387,Ben Simmons,SAC,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-10-21
 3064440,Zach LaVine,SAC,Out,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",2026-12-02
-5093267,Collin Murray-Boyles,TOR,Day-To-Day,"Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-03
-4395724,Immanuel Quickley,TOR,Day-To-Day,"Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",2026-12-03
 6450,Kawhi Leonard,TOR,Out,"Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",2026-12-04
-4395625,RJ Barrett,TOR,Out,"Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",2026-12-02
-4433134,Scottie Barnes,TOR,Day-To-Day,"Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-03
+4395625,RJ Barrett,TOR,Out,Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cl,2026-12-05
 4431684,Trayce Jackson-Davis,TOR,Day-To-Day,"Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-03
 4277961,Jaren Jackson Jr.,UTAH,Out,"Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",2026-10-27
 4432811,Josh Green,UTAH,Day-To-Day,Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.,2026-12-04
