@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-06T10:38Z",
+ "pulled_utc": "2026-12-06T18:41Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -83,22 +83,6 @@
    "temp_f": null
   },
   {
-   "game_id": "401874421",
-   "kickoff_utc": "2026-12-12T17:00Z",
-   "status": "pre",
-   "away": "PV",
-   "home": "SCST",
-   "away_name": "Prairie View A&M Panthers",
-   "home_name": "South Carolina State Bulldogs",
-   "away_score": "0",
-   "home_score": "0",
-   "neutral": true,
-   "conference_game": false,
-   "venue": "Mercedes-Benz Stadium",
-   "weather": "Sunny",
-   "temp_f": 52
-  },
-  {
    "game_id": "401862844",
    "kickoff_utc": "2026-12-12T20:00Z",
    "status": "pre",
@@ -111,21 +95,21 @@
    "neutral": true,
    "conference_game": true,
    "venue": "MetLife Stadium",
-   "weather": "Mostly sunny",
-   "temp_f": 53,
+   "weather": "Sunny",
+   "temp_f": 51,
    "home_spread": "-1.5",
-   "home_spread_odds": "-105",
+   "home_spread_odds": "-102",
    "home_spread_open": "+2.5",
-   "home_ml": "-115",
+   "home_ml": "-112",
    "home_ml_open": "+120",
    "away_spread": "+1.5",
-   "away_spread_odds": "-115",
+   "away_spread_odds": "-118",
    "away_spread_open": "-2.5",
-   "away_ml": "-105",
+   "away_ml": "-108",
    "away_ml_open": "-142",
    "total": 38.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "over_odds": "+100",
+   "under_odds": "-120",
    "total_open": "o37.5"
   }
  ]
