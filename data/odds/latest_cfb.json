@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-06T02:00Z",
+ "pulled_utc": "2026-12-06T03:10Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -10,13 +10,13 @@
    "home": "IU",
    "away_name": "UCLA Bruins",
    "home_name": "Indiana Hoosiers",
-   "away_score": "7",
-   "home_score": "3",
+   "away_score": "14",
+   "home_score": "17",
    "neutral": true,
    "conference_game": false,
    "venue": "Lucas Oil Stadium",
-   "weather": "7",
-   "temp_f": 56
+   "weather": "38",
+   "temp_f": 55
   },
   {
    "game_id": "401869532",
@@ -26,13 +26,13 @@
    "home": "UTSA",
    "away_name": "North Texas Mean Green",
    "home_name": "UTSA Roadrunners",
-   "away_score": "7",
-   "home_score": "7",
+   "away_score": "17",
+   "home_score": "14",
    "neutral": false,
    "conference_game": false,
    "venue": "Alamodome",
-   "weather": "35",
-   "temp_f": 76
+   "weather": "7",
+   "temp_f": 74
   },
   {
    "game_id": "401869545",
