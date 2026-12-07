@@ -7,12 +7,12 @@ player_id,name,team,status,detail,date
 5175643,Egor Demin,BKN,Day-To-Day,Demin (back) is listed as probable for Monday's game against the Bulls.,2026-12-06
 3150844,Moritz Wagner,BKN,Out,Wagner (knee) has been ruled out for Monday's game against the Bulls.,2026-12-06
 5279130,Nolan Traore,BKN,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-11-23
-3032979,Dennis Schroder,CHA,Out,Schroder (hamstring) is out for Wednesday's game the Bulls.,2026-11-24
+4395651,Coby White,CHA,Day-To-Day,White (back) is listed as questionable for Monday's game in Toronto.,2026-12-06
 5061575,Kon Knueppel,CHA,Out,Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.,2026-11-08
 5095151,Caleb Wilson,CHI,Out,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",2026-11-12
 2595516,Norman Powell,CHI,Out,Powell (hamstring) is listed as doubtful for Monday's game against the Nets.,2026-12-06
 4432158,Evan Mobley,CLE,Out,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,2026-11-30
-5041951,Meleek Thomas,CLE,Out,Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.,2026-12-06
+5041951,Meleek Thomas,CLE,Out,"Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",2026-12-06
 5106268,Nae'Qwan Tomlin,CLE,Out,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",2026-11-30
 4702134,Norchad Omier,CLE,Out,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",2026-12-01
 3138160,Caleb Martin,DAL,Out,Martin (ankle) has been ruled out for Friday's game against the Spurs.,2026-12-05
@@ -31,6 +31,7 @@ player_id,name,team,status,detail,date
 4432171,Moses Moody,GS,Out,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-10-16
 3975,Stephen Curry,GS,Out,"Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco ",2026-12-05
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-10-28
+5157066,Johnny Furphy,IND,Out,Furphy (reconditioning) has been ruled out for Monday's game against the Heat.,2026-12-06
 4592829,Quenton Jackson,IND,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-04
 6580,Bradley Beal,LAC,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-10-15
 4396818,Jordan Miller,LAC,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-08-26
@@ -45,7 +46,7 @@ player_id,name,team,status,detail,date
 3133628,Myles Turner,MIL,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-11-30
 4594268,Anthony Edwards,MIN,Out,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",2026-10-29
 3934673,Donte DiVincenzo,MIN,Out,"DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic repor",2026-11-24
-4431671,Jaden McDaniels,MIN,Day-To-Day,McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.,2026-12-06
+4431671,Jaden McDaniels,MIN,Out,McDaniels (illness) has been ruled out for Sunday's game against the Clippers.,2026-12-06
 4432247,Jaylen Clark,MIN,Out,Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.,2026-11-29
 4432816,LaMelo Ball,MIN,Out,Ball (ankle) has been ruled out for Sunday's game against the Clippers.,2026-12-05
 4683634,Bennedict Mathurin,NO,Day-To-Day,Mathurin (foot) is questionable to play in Monday's game against the Warriors.,2026-12-06

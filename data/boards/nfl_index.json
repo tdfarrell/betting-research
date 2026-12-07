@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-06T22:23+00:00",
- "odds_pulled_utc": "2026-12-06T22:22Z",
+ "generated_utc": "2026-12-07T00:48+00:00",
+ "odds_pulled_utc": "2026-12-07T00:47Z",
  "stats_pulled_utc": "2026-12-06T22:23+00:00",
  "slates": [
   {
@@ -99,7 +99,7 @@
    "week": 14,
    "label": "Week 14",
    "first_day": "2026-12-10",
-   "games": 13,
+   "games": 15,
    "plays": 0,
    "leans": 0
   }
@@ -110,7 +110,7 @@
    "avg_clv": 0.48,
    "beat_close": 17,
    "lost_close": 21,
-   "w": 24,
+   "w": 25,
    "l": 29,
    "p": 2
   },
@@ -119,7 +119,7 @@
    "avg_clv": 0.34,
    "beat_close": 19,
    "lost_close": 17,
-   "w": 24,
+   "w": 25,
    "l": 19,
    "p": 0
   },
@@ -129,7 +129,7 @@
    "beat_close": 11,
    "lost_close": 3,
    "w": 12,
-   "l": 11,
+   "l": 12,
    "p": 0
   },
   "WATCH_total": {
@@ -146,7 +146,7 @@
    "avg_clv": 0.12,
    "beat_close": 9,
    "lost_close": 11,
-   "w": 12,
+   "w": 13,
    "l": 17,
    "p": 0
   },
@@ -156,7 +156,7 @@
    "beat_close": 13,
    "lost_close": 13,
    "w": 15,
-   "l": 20,
+   "l": 21,
    "p": 0
   }
  },
