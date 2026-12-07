@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-07T09:08Z",
+ "pulled_utc": "2026-12-07T23:04Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -16,20 +16,20 @@
    "conference_game": true,
    "venue": "MetLife Stadium",
    "weather": "Sunny",
-   "temp_f": 51,
-   "home_spread": "-1.5",
-   "home_spread_odds": "-102",
+   "temp_f": 50,
+   "home_spread": "+1.5",
+   "home_spread_odds": "-120",
    "home_spread_open": "+2.5",
-   "home_ml": "-112",
+   "home_ml": "-110",
    "home_ml_open": "+120",
-   "away_spread": "+1.5",
-   "away_spread_odds": "-118",
+   "away_spread": "-1.5",
+   "away_spread_odds": "+100",
    "away_spread_open": "-2.5",
-   "away_ml": "-108",
+   "away_ml": "-110",
    "away_ml_open": "-142",
    "total": 37.5,
-   "over_odds": "-118",
-   "under_odds": "-102",
+   "over_odds": "-102",
+   "under_odds": "-118",
    "total_open": "o37.5"
   }
  ]

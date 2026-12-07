@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-07T09:08Z",
+ "pulled_utc": "2026-12-07T23:04Z",
  "status": {
   "cfb": {
    "games": 1,
@@ -18,7 +18,7 @@
   },
   "cbb": {
    "games": 361,
-   "with_dk_line": 14,
+   "with_dk_line": 38,
    "mode": "per-day"
   }
  },
