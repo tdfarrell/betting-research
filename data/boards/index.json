@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-07T23:46+00:00",
- "odds_pulled_utc": "2026-12-07T23:46Z",
+ "generated_utc": "2026-12-08T08:21+00:00",
+ "odds_pulled_utc": "2026-12-08T08:21Z",
  "cfbd_pulled_utc": "2026-12-07T23:46+00:00",
  "slates": [
   {
@@ -210,6 +210,12 @@
   {
    "date": "2026-12-05",
    "games": 5,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-15",
+   "games": 2,
    "plays": 0,
    "leans": 0
   }

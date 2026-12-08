@@ -1,24 +1,24 @@
 {
- "pulled_utc": "2026-12-07T23:46Z",
+ "pulled_utc": "2026-12-08T08:21Z",
  "status": {
   "cfb": {
-   "games": 1,
-   "with_dk_line": 1,
+   "games": 3,
+   "with_dk_line": 3,
    "mode": "per-day"
   },
   "nfl": {
-   "games": 28,
-   "with_dk_line": 16,
+   "games": 16,
+   "with_dk_line": 15,
    "mode": "per-day"
   },
   "nba": {
-   "games": 52,
-   "with_dk_line": 6,
+   "games": 47,
+   "with_dk_line": 2,
    "mode": "per-day"
   },
   "cbb": {
-   "games": 361,
-   "with_dk_line": 38,
+   "games": 365,
+   "with_dk_line": 43,
    "mode": "per-day"
   }
  },
