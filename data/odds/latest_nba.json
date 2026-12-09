@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-09T05:11Z",
+ "pulled_utc": "2026-12-09T06:39Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -21,13 +21,13 @@
   {
    "game_id": "401937080",
    "kickoff_utc": "2026-12-09T02:30Z",
-   "status": "in",
+   "status": "post",
    "away": "SA",
    "home": "MEM",
    "away_name": "San Antonio Spurs",
    "home_name": "Memphis Grizzlies",
-   "away_score": "101",
-   "home_score": "89",
+   "away_score": "109",
+   "home_score": "91",
    "neutral": false,
    "conference_game": false,
    "venue": "FedExForum",
@@ -246,10 +246,10 @@
    "game_id": "401909456",
    "kickoff_utc": "2026-12-12T01:00Z",
    "status": "pre",
-   "away": "TBD",
-   "home": "TBD",
-   "away_name": "TBD",
-   "home_name": "TBD",
+   "away": "SA",
+   "home": "BOS",
+   "away_name": "San Antonio Spurs",
+   "home_name": "Boston Celtics",
    "away_score": "0",
    "home_score": "0",
    "neutral": true,
