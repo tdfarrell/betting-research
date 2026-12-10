@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-09T19:11+00:00",
- "odds_pulled_utc": "2026-12-09T19:10Z",
- "stats_pulled_utc": "2026-12-09T06:40+00:00",
+ "generated_utc": "2026-12-10T00:49+00:00",
+ "odds_pulled_utc": "2026-12-10T00:49Z",
+ "stats_pulled_utc": "2026-12-10T00:49+00:00",
  "slates": [
   {
    "key": "2026_wk05",
@@ -100,6 +100,16 @@
    "label": "Week 14",
    "first_day": "2026-12-10",
    "games": 15,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "key": "2026_wk15",
+   "season": 2026,
+   "week": 15,
+   "label": "Week 15",
+   "first_day": "2026-12-17",
+   "games": 1,
    "plays": 0,
    "leans": 0
   }

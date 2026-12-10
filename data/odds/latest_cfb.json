@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-09T19:10Z",
+ "pulled_utc": "2026-12-10T00:49Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -45,8 +45,8 @@
    "neutral": true,
    "conference_game": false,
    "venue": "Cramton Bowl",
-   "weather": "Mostly cloudy",
-   "temp_f": 55,
+   "weather": "Mostly sunny",
+   "temp_f": 54,
    "home_spread": "-7",
    "home_spread_odds": "-112",
    "home_spread_open": "-6.5",
