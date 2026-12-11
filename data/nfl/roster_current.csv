@@ -356,7 +356,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,14,LV,00-0038579,Aidan O'Connell,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bcejxo7ofgk5pszhup12",4260394
 2026,14,BUF,00-0038582,Clayton Tune,QB,QB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qf8khbyllgjzfyqd3yuz",4360175
 2026,14,GB,00-0038589,Josh Whyle,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/an9hxzbzmg6kgkdai022",4360086
-2026,14,PHI,00-0038590,Justin Shorter,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/htymyxoyw1hh52zoo3lb",4361426
+2026,14,PHI,00-0038590,Justin Shorter,WR,WR,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/htymyxoyw1hh52zoo3lb",4361426
 2026,14,CIN,00-0038597,Chase Brown,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c",4362238
 2026,14,JAX,00-0038606,Parker Washington,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",4432620
 2026,14,HOU,00-0038608,Kayshon Boutte,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",4429022
@@ -695,7 +695,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,14,BAL,00-0040981,Joe Fagnano,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/p8uqfsnpx153mn3gjtd3",4429582
 2026,14,BAL,00-0040986,Ty Pezza,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ywdsjydirrztbfc0bp9c",
 2026,14,LV,00-0040998,Roman Hemby,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n8js64cgcfhkllrvxw5x",4688835
-2026,14,NO,00-0041001,Matt Lauter,TE,TE,DEV,,
+2026,14,NO,00-0041001,Matt Lauter,TE,TE,CUT,,
 2026,14,KC,00-0041013,Emmett Johnson,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avdz4njz1slqn7ktqcuq",4832955
 2026,14,LV,00-0041016,Patrick Gurd,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/agjazc5duhqepvcd82yf",
 2026,13,ARI,00-0041027,Jeremiyah Love,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b12gtjsylmql5v7iyyla",4870808
