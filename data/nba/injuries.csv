@@ -27,7 +27,6 @@ player_id,name,team,status,detail,date
 2596112,Javonte Green,DET,Out,Green (groin) is out for Sunday's game in Indiana.,2026-12-12
 4278562,Paul Reed,DET,Out,Reed (ankle) has been ruled out for Sunday's game against the Pacers.,2026-12-12
 2990962,Taurean Prince,DET,Out,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",2026-11-24
-4397886,Charles Bassey,GS,Day-To-Day,Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.,2026-12-11
 6589,Draymond Green,GS,Out,Green (shoulder) is listed as out for Saturday's game in Cleveland.,2026-12-12
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-11
 3102531,Kristaps Porzingis,GS,Out,Porzingis announced on his social media that he's stepping away from basketball.,2026-11-06
@@ -50,11 +49,11 @@ player_id,name,team,status,detail,date
 4594268,Anthony Edwards,MIN,Out,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",2026-10-29
 3934673,Donte DiVincenzo,MIN,Out,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,2026-12-07
 4432247,Jaylen Clark,MIN,Out,Clark (hamstring) has been ruled out for Saturday's game against the Suns.,2026-12-13
-5279133,Joan Beringer,MIN,Day-To-Day,Beringer (knee) is listed as questionable for Saturday's game against the Suns.,2026-12-12
+5279133,Joan Beringer,MIN,Out,Beringer (knee) won't play in Saturday's game against the Suns.,2026-12-13
 4432816,LaMelo Ball,MIN,Out,"Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podc",2026-12-11
 4432847,Terrence Shannon Jr.,MIN,Out,Shannon (wrist) won't play Saturday against the Suns.,2026-12-12
-4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) is out for Thursday's game against the Nets.,2026-12-10
-4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.,2026-12-10
+4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) is questionable for Sunday's game in Sacramento.,2026-12-13
+4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.,2026-12-13
 2528426,Jordan Clarkson,NY,Out,"Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",2026-12-11
 4431823,Miles McBride,NY,Out,"McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",2026-12-11
 4683692,Cason Wallace,OKC,Out,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of",2026-10-31
@@ -69,7 +68,7 @@ player_id,name,team,status,detail,date
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 3912848,Dean Wade,PHI,Out,"Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",2026-12-11
 3917376,Jaylen Brown,PHI,Out,"Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",2026-12-11
-3913174,Luke Kennard,PHX,Day-To-Day,Kennard (back) is listed as doubtful for Saturday's game against Minnesota.,2026-12-13
+3913174,Luke Kennard,PHX,Out,Kennard (back) won't play in Saturday's game against Minnesota.,2026-12-13
 4701232,Mark Williams,PHX,Out,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-09-11
 6606,Damian Lillard,POR,Out,Lillard (calf) is doubtful for Saturday's game against the Hawks.,2026-12-12
 3995,Jrue Holiday,POR,Out,Holiday (shoulder) won't play in Saturday's game against the Hawks.,2026-12-12
@@ -82,14 +81,12 @@ player_id,name,team,status,detail,date
 6440,Tobias Harris,SA,Out,"Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",2026-12-12
 5104157,Victor Wembanyama,SA,Day-To-Day,"Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",2026-12-12
 3907387,Ben Simmons,SAC,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-10-21
-3064440,Zach LaVine,SAC,Out,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",2026-12-02
+4594327,Keegan Murray,SAC,Day-To-Day,Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.,2026-12-13
 5093267,Collin Murray-Boyles,TOR,Day-To-Day,"Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",2026-12-12
 6450,Kawhi Leonard,TOR,Out,"Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",2026-12-12
 4431684,Trayce Jackson-Davis,TOR,Out,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",2026-12-07
 4277961,Jaren Jackson Jr.,UTAH,Out,"Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",2026-12-08
 4432811,Josh Green,UTAH,Out,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",2026-12-05
-3102530,Jusuf Nurkic,UTAH,Day-To-Day,Nurkic is questionable for Saturday's game against the Nuggets due to an illness.,2026-12-12
-3133602,Svi Mykhailiuk,UTAH,Out,Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.,2026-12-12
 4606840,Jamir Watkins,WSH,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,2026-07-30
 4432907,Justin Champagnie,WSH,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",2026-10-28
 4997537,Tristan Vukcevic,WSH,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,2026-12-02

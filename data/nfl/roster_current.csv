@@ -397,7 +397,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,14,ATL,00-0038953,Dylan Drummond,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dnsdkt0cipteiwgsblmr",4363551
 2026,14,DEN,00-0038976,Marvin Mims Jr.,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbdjtph5xplbf4yocz0l",4686472
 2026,14,HOU,00-0038977,Tank Dell,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwfuoyhr6o2urgwox2nb",4366031
-2026,14,NO,00-0038979,Cedric Tillman,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lthk2v1lyrx3aqbmtljg",4369863
+2026,14,NO,00-0038979,Cedric Tillman,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lthk2v1lyrx3aqbmtljg",4369863
 2026,14,MIN,00-0038994,Jordan Addison,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ty8e8iasniuuhto6qfdx",4429205
 2026,14,GB,00-0038996,Tucker Kraft,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6vu44jbq31rydoaadaq",4572680
 2026,14,KC,00-0038997,Josh Downs,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwwy3gtrin5tvvaf6ect",4688813
@@ -772,7 +772,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,14,WAS,00-0041317,Nick DeGennaro,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vc9uhlgxs79dhcza4qp2",4692796
 2026,14,NE,00-0041318,Kyle Dixon,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zcmlshfxrparttbgrfru",5011554
 2026,14,NE,00-0041323,Myles Montgomery,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcjgcmv8swyi8rfxja4s",4676889
-2026,14,NO,00-0041326,CJ Donaldson,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b26axoc3tersaxzoycil",5081999
+2026,14,NO,00-0041326,CJ Donaldson,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b26axoc3tersaxzoycil",5081999
 2026,14,CLE,00-0041342,Dillon Bell,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k5qb8ood7oo5qsas7dzw",4712579
 2026,14,SF,00-0041357,Khalil Dinkins,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/txukjdrzl6um3k3t0t31",4699678
 2026,14,SF,00-0041359,Wesley Grimes,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n5hfuzuaxausgstr3cp8",4888723
