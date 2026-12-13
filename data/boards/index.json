@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-13T01:58+00:00",
- "odds_pulled_utc": "2026-12-13T01:57Z",
+ "generated_utc": "2026-12-13T13:57+00:00",
+ "odds_pulled_utc": "2026-12-13T13:57Z",
  "cfbd_pulled_utc": "2026-12-13T01:58+00:00",
  "slates": [
   {
@@ -228,6 +228,66 @@
   {
    "date": "2026-12-19",
    "games": 3,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-21",
+   "games": 2,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-22",
+   "games": 3,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-23",
+   "games": 4,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-24",
+   "games": 2,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-26",
+   "games": 5,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-28",
+   "games": 2,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-29",
+   "games": 3,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-30",
+   "games": 2,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2026-12-31",
+   "games": 4,
+   "plays": 0,
+   "leans": 0
+  },
+  {
+   "date": "2027-01-02",
+   "games": 4,
    "plays": 0,
    "leans": 0
   }
