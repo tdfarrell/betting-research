@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-13T13:57+00:00",
- "odds_pulled_utc": "2026-12-13T13:57Z",
- "stats_pulled_utc": "2026-12-13T01:58+00:00",
+ "generated_utc": "2026-12-14T01:49+00:00",
+ "odds_pulled_utc": "2026-12-14T01:48Z",
+ "stats_pulled_utc": "2026-12-14T01:49+00:00",
  "slates": [
   {
    "key": "2026_wk05",
@@ -109,36 +109,36 @@
    "week": 15,
    "label": "Week 15",
    "first_day": "2026-12-17",
-   "games": 15,
+   "games": 16,
    "plays": 0,
    "leans": 0
   }
  ],
  "flag_record": {
   "TARGET_side": {
-   "n": 57,
-   "avg_clv": 0.44,
-   "beat_close": 17,
-   "lost_close": 22,
-   "w": 25,
-   "l": 30,
+   "n": 61,
+   "avg_clv": 0.42,
+   "beat_close": 19,
+   "lost_close": 24,
+   "w": 28,
+   "l": 31,
    "p": 2
   },
   "TARGET_total": {
-   "n": 45,
-   "avg_clv": 0.31,
-   "beat_close": 19,
-   "lost_close": 18,
-   "w": 25,
-   "l": 20,
+   "n": 51,
+   "avg_clv": 0.24,
+   "beat_close": 20,
+   "lost_close": 22,
+   "w": 26,
+   "l": 24,
    "p": 0
   },
   "WATCH_side": {
-   "n": 25,
-   "avg_clv": 0.4,
+   "n": 28,
+   "avg_clv": 0.32,
    "beat_close": 12,
-   "lost_close": 3,
-   "w": 13,
+   "lost_close": 5,
+   "w": 15,
    "l": 12,
    "p": 0
   },
@@ -152,21 +152,21 @@
    "p": 0
   },
   "CHECK_side": {
-   "n": 30,
+   "n": 32,
    "avg_clv": 0.12,
-   "beat_close": 9,
+   "beat_close": 10,
    "lost_close": 11,
-   "w": 13,
+   "w": 15,
    "l": 17,
    "p": 0
   },
   "CHECK_total": {
-   "n": 37,
-   "avg_clv": 0.11,
-   "beat_close": 13,
+   "n": 40,
+   "avg_clv": 0.15,
+   "beat_close": 14,
    "lost_close": 13,
-   "w": 16,
-   "l": 21,
+   "w": 17,
+   "l": 23,
    "p": 0
   }
  },
