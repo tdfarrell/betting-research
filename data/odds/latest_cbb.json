@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-14T04:44Z",
+ "pulled_utc": "2026-12-14T05:40Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -824,12 +824,12 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-21.5",
-   "home_spread_odds": "-115",
+   "home_spread_odds": "-108",
    "home_spread_open": "-20.5",
    "home_ml": "-3300",
    "home_ml_open": "-3300",
    "away_spread": "+21.5",
-   "away_spread_odds": "-106",
+   "away_spread_odds": "-112",
    "away_spread_open": "+20.5",
    "away_ml": "+1700",
    "away_ml_open": "+1700",
@@ -944,18 +944,18 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-1.5",
-   "home_spread_odds": "-106",
+   "home_spread_odds": "-102",
    "home_spread_open": "+1.5",
-   "home_ml": "-125",
+   "home_ml": "-119",
    "home_ml_open": "-101",
    "away_spread": "+1.5",
-   "away_spread_odds": "-114",
+   "away_spread_odds": "-119",
    "away_spread_open": "-1.5",
-   "away_ml": "+104",
+   "away_ml": "-101",
    "away_ml_open": "-120",
    "total": 154.5,
-   "over_odds": "-105",
-   "under_odds": "-115",
+   "over_odds": "-110",
+   "under_odds": "-110",
    "total_open": "o151.5"
   },
   {
@@ -2201,7 +2201,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "JMA Wireless Dome",
-   "weather": "Cloudy",
+   "weather": "Flurries",
    "temp_f": 38
   },
   {
