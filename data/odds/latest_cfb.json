@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-16T18:28Z",
+ "pulled_utc": "2026-12-16T19:53Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -109,13 +109,13 @@
    "venue": "Raymond James Stadium",
    "weather": "Cloudy",
    "temp_f": 69,
-   "home_spread": "-15.5",
-   "home_spread_odds": "-115",
+   "home_spread": "-16.5",
+   "home_spread_odds": "-108",
    "home_spread_open": "-11.5",
    "home_ml": "-650",
    "home_ml_open": "-395",
-   "away_spread": "+15.5",
-   "away_spread_odds": "-105",
+   "away_spread": "+16.5",
+   "away_spread_odds": "-112",
    "away_spread_open": "+11.5",
    "away_ml": "+470",
    "away_ml_open": "+310",

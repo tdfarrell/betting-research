@@ -4,12 +4,11 @@ player_id,name,team,status,detail,date
 5105571,Henri Veesaar,ATL,Out,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",2026-09-21
 4701230,Jalen Johnson,ATL,Out,"Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",2026-12-14
 4712863,Mouhamed Gueye,ATL,Out,Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.,2026-12-16
-4432194,Day'Ron Sharpe,BKN,Day-To-Day,"Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",2026-12-15
 3150844,Moritz Wagner,BKN,Out,Wagner (knee) has been ruled out for Thursday's game against the Pelicans.,2026-12-09
 5279130,Nolan Traore,BKN,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-11-23
 3078576,Derrick White,BOS,Out,"White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",2026-12-16
 5061575,Kon Knueppel,CHA,Out,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",2026-12-10
-5095151,Caleb Wilson,CHI,Out,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of",2026-12-10
+5095151,Caleb Wilson,CHI,Out,"Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",2026-12-16
 5106268,Nae'Qwan Tomlin,CLE,Out,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,2026-12-14
 4683688,Dereck Lively II,DAL,Out,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,2026-12-07
 5105806,Jett Howard,DAL,Out,Howard (calf) is available for Saturday's game against the Spurs.,2026-12-16
@@ -46,14 +45,15 @@ player_id,name,team,status,detail,date
 4065733,Ty Jerome,MEM,Out,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",2026-12-10
 4432848,Jaime Jaquez Jr.,MIL,Out,Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.,2026-12-15
 5214640,Kasparas Jakucionis,MIL,Out,Jakucionis was assigned to the G League's Wisconsin Herd on Friday.,2026-12-16
-3134907,Kyle Kuzma,MIL,Day-To-Day,Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.,2026-12-15
+3134907,Kyle Kuzma,MIL,Day-To-Day,Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.,2026-12-16
 3133628,Myles Turner,MIL,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-11-30
-5164559,Nate Ament,MIL,Day-To-Day,Ament (back) is listed as questionable for Wednesday's game against the Rockets.,2026-12-15
+5164559,Nate Ament,MIL,Out,Ament (back) is listed as out for Wednesday's game against the Rockets.,2026-12-16
 4594268,Anthony Edwards,MIN,Out,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",2026-10-29
+4592492,Bones Hyland,MIN,Day-To-Day,Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.,2026-12-16
 3934673,Donte DiVincenzo,MIN,Out,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,2026-12-07
 4432247,Jaylen Clark,MIN,Out,Clark (hamstring) is questionable to play Wednesday against the Lakers.,2026-12-15
 5279133,Joan Beringer,MIN,Out,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,2026-12-16
-4432847,Terrence Shannon Jr.,MIN,Day-To-Day,Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.,2026-12-15
+4432847,Terrence Shannon Jr.,MIN,Out,Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.,2026-12-16
 5170947,AJ Johnson,NO,Day-To-Day,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,2026-12-16
 4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.,2026-12-15
 4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) won't play in Wednesday's game against the Knicks.,2026-12-15
@@ -72,7 +72,7 @@ player_id,name,team,status,detail,date
 4432573,Paolo Banchero,ORL,Out,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,2026-12-15
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 3917376,Jaylen Brown,PHI,Out,"Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",2026-12-16
-4873090,Labaron Philon Jr.,PHI,Out,"Philon ended with seven points (3-6 FG, 0-1 3Pt, 1-2 FT), two assists and two steals across 14 minutes during Monday's 133-101 loss to Orlando.",2026-12-16
+4873090,Labaron Philon Jr.,PHI,Out,"Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",2026-12-16
 4278585,Collin Gillespie,PHX,Out,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",2026-12-15
 5041953,Koa Peat,PHX,Out,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",2026-12-15
 3913174,Luke Kennard,PHX,Out,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",2026-12-16
@@ -83,12 +83,13 @@ player_id,name,team,status,detail,date
 4578893,Vit Krejci,POR,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",2026-11-11
 5217746,Yang Hansen,POR,Out,Hansen (ankle) has been ruled out for Tuesday's game against Denver.,2026-12-15
 4066259,De'Aaron Fox,SA,Out,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",2026-12-14
-5037871,Dylan Harper,SA,Day-To-Day,"Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",2026-12-16
+5037871,Dylan Harper,SA,Day-To-Day,"Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",2026-12-16
 5101845,Jayden Quaintance,SA,Out,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",2026-12-14
 4395723,Keldon Johnson,SA,Out,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",2026-12-10
-3064560,Luke Kornet,SA,Day-To-Day,"Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",2026-12-16
+3064560,Luke Kornet,SA,Out,"Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",2026-12-16
+6440,Tobias Harris,SA,Out,"Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",2026-12-16
+5104157,Victor Wembanyama,SA,Day-To-Day,"Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",2026-12-16
 3907387,Ben Simmons,SAC,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-10-21
-4594327,Keegan Murray,SAC,Day-To-Day,Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.,2026-12-15
 5093267,Collin Murray-Boyles,TOR,Day-To-Day,"Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",2026-12-15
 4431893,Jamison Battle,TOR,Day-To-Day,"Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",2026-12-16
 6450,Kawhi Leonard,TOR,Out,Leonard (knee) was recalled from the G League's Raptors 905 on Monday.,2026-12-15
