@@ -1,23 +1,7 @@
 {
- "pulled_utc": "2026-12-16T04:43Z",
+ "pulled_utc": "2026-12-16T07:32Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
-  {
-   "game_id": "401874404",
-   "kickoff_utc": "2026-12-16T02:00Z",
-   "status": "in",
-   "away": "BUFF",
-   "home": "UNT",
-   "away_name": "Buffalo Bulls",
-   "home_name": "North Texas Mean Green",
-   "away_score": "23",
-   "home_score": "28",
-   "neutral": true,
-   "conference_game": false,
-   "venue": "Ford Center At The Star",
-   "weather": "33",
-   "temp_f": 46
-  },
   {
    "game_id": "401874403",
    "kickoff_utc": "2026-12-15T22:30Z",
@@ -31,6 +15,22 @@
    "neutral": true,
    "conference_game": false,
    "venue": "Cramton Bowl",
+   "weather": null,
+   "temp_f": null
+  },
+  {
+   "game_id": "401874404",
+   "kickoff_utc": "2026-12-16T02:00Z",
+   "status": "post",
+   "away": "BUFF",
+   "home": "UNT",
+   "away_name": "Buffalo Bulls",
+   "home_name": "North Texas Mean Green",
+   "away_score": "35",
+   "home_score": "44",
+   "neutral": true,
+   "conference_game": false,
+   "venue": "Ford Center At The Star",
    "weather": null,
    "temp_f": null
   },
@@ -438,7 +438,7 @@
    "conference_game": false,
    "venue": "Amon G. Carter Stadium",
    "weather": "Mostly cloudy",
-   "temp_f": 52,
+   "temp_f": 53,
    "home_spread": "-8.5",
    "home_spread_odds": "-105",
    "home_spread_open": "-7.5",
