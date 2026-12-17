@@ -1,36 +1,22 @@
 {
- "pulled_utc": "2026-12-17T00:28Z",
+ "pulled_utc": "2026-12-17T02:16Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
    "game_id": "401932016",
    "kickoff_utc": "2026-12-17T00:30Z",
-   "status": "pre",
+   "status": "in",
    "away": "USA",
    "home": "FRES",
    "away_name": "South Alabama Jaguars",
    "home_name": "Fresno State Bulldogs",
    "away_score": "0",
-   "home_score": "0",
+   "home_score": "17",
    "neutral": true,
    "conference_game": false,
    "venue": "Hiram Bithorn Stadium",
    "weather": null,
-   "temp_f": null,
-   "home_spread": "-2.5",
-   "home_spread_odds": "-110",
-   "home_spread_open": "-6",
-   "home_ml": "-135",
-   "home_ml_open": "-225",
-   "away_spread": "+2.5",
-   "away_spread_odds": "-110",
-   "away_spread_open": "+6",
-   "away_ml": "+114",
-   "away_ml_open": "+185",
-   "total": 56.5,
-   "over_odds": "-115",
-   "under_odds": "-105",
-   "total_open": "o55.5"
+   "temp_f": null
   },
   {
    "game_id": "401874405",
@@ -238,8 +224,8 @@
    "away_ml": "-225",
    "away_ml_open": "-185",
    "total": 52.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "over_odds": "-105",
+   "under_odds": "-115",
    "total_open": "o53.5"
   },
   {
