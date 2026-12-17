@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-17T13:33Z",
+ "pulled_utc": "2026-12-17T16:28Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -255,15 +255,15 @@
    "venue": "Xfinity Mobile Arena",
    "weather": null,
    "temp_f": null,
-   "home_spread": "-7.5",
-   "home_spread_odds": "-115",
+   "home_spread": "-8.5",
+   "home_spread_odds": "-108",
    "home_spread_open": "-5.5",
-   "home_ml": "-299",
+   "home_ml": "-324",
    "home_ml_open": "-223",
-   "away_spread": "+7.5",
-   "away_spread_odds": "-105",
+   "away_spread": "+8.5",
+   "away_spread_odds": "-112",
    "away_spread_open": "+5.5",
-   "away_ml": "+243",
+   "away_ml": "+261",
    "away_ml_open": "+185",
    "total": 225.5,
    "over_odds": "-107",
