@@ -27,11 +27,11 @@ player_id,name,team,status,detail,date
 4592427,Spencer Jones,DEN,Out,Jones (thumb) has been ruled out for Thursday's game against the Hawks.,2026-12-17
 4432166,Cade Cunningham,DET,Out,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",2026-12-10
 4395702,Isaiah Joe,DET,Day-To-Day,Joe (illness) is listed as questionable for Friday's game against the Cavaliers.,2026-12-17
-2596112,Javonte Green,DET,Out,Green (adductor) is listed as doubtful for Friday's game against Cleveland.,2026-12-17
-4278562,Paul Reed,DET,Out,"Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",2026-12-17
+2596112,Javonte Green,DET,Out,Green (adductor) has been ruled out for Friday's game against the Cavaliers.,2026-12-18
+4278562,Paul Reed,DET,Out,Reed (ankle) has been ruled out for Friday's game against the Cavaliers.,2026-12-18
 2990962,Taurean Prince,DET,Out,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",2026-11-24
 4066436,De'Anthony Melton,GS,Day-To-Day,"Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",2026-12-17
-6589,Draymond Green,GS,Day-To-Day,"Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",2026-12-17
+6589,Draymond Green,GS,Out,Green (abdomen) has been ruled out for Friday's game against the Raptors.,2026-12-18
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-11
 3102531,Kristaps Porzingis,GS,Out,Porzingis announced on his social media that he's stepping away from basketball.,2026-11-06
 4432171,Moses Moody,GS,Out,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,2026-12-11
@@ -54,20 +54,19 @@ player_id,name,team,status,detail,date
 4593016,Quinten Post,MEM,Day-To-Day,Post (ankle) is doubtful for Friday's game against Houston.,2026-12-17
 5105462,Richie Saunders,MEM,Out,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",2026-11-07
 4065733,Ty Jerome,MEM,Out,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",2026-12-10
+3059319,Andrew Wiggins,MIA,Out,Wiggins (personal) is out for Friday's game against the Clippers.,2026-12-18
+4278053,Davion Mitchell,MIA,Day-To-Day,Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.,2026-12-18
 4432848,Jaime Jaquez Jr.,MIL,Out,Jaquez (ankle) is listed as out for Friday's game versus Phoenix.,2026-12-17
-3134907,Kyle Kuzma,MIL,Out,Kuzma (groin) is listed as probable for Friday's game against the Suns.,2026-12-17
 3133628,Myles Turner,MIL,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-11-30
 5164559,Nate Ament,MIL,Day-To-Day,Ament (back) is listed as doubtful for Friday's game against the Suns.,2026-12-17
 4395725,Tyler Herro,MIL,Day-To-Day,Herro (foot) is listed as questionable for Friday's game against the Suns.,2026-12-18
 4594268,Anthony Edwards,MIN,Out,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",2026-10-29
-4592492,Bones Hyland,MIN,Day-To-Day,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,2026-12-17
 3934673,Donte DiVincenzo,MIN,Out,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,2026-12-07
 5279133,Joan Beringer,MIN,Out,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,2026-12-16
-4433247,Jonathan Kuminga,MIN,Day-To-Day,Kuminga (foot) is listed as questionable for Friday's game against the Lakers.,2026-12-17
-4432847,Terrence Shannon Jr.,MIN,Out,Shannon (wrist) is listed as questionable for Friday's game against the Lakers.,2026-12-17
+4432847,Terrence Shannon Jr.,MIN,Out,Shannon (wrist) has been ruled out for Friday's game against the Lakers.,2026-12-18
 5170947,AJ Johnson,NO,Day-To-Day,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,2026-12-16
 4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) has been ruled out for Friday's game against the Kings.,2026-12-17
-4576086,Bryce McGowens,NO,Day-To-Day,McGowens (illness) is questionable for Friday's game against the Kings.,2026-12-17
+4576086,Bryce McGowens,NO,Out,McGowens (illness) is out for Friday's game against the Kings.,2026-12-18
 4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) has been ruled out for Friday's game against the Kings.,2026-12-17
 2528426,Jordan Clarkson,NY,Out,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",2026-12-16
 4431823,Miles McBride,NY,Out,McBride (groin) has been ruled out for Friday's game against the Wizards.,2026-12-18
@@ -82,6 +81,7 @@ player_id,name,team,status,detail,date
 4065654,Jonathan Isaac,ORL,Out,Isaac (knee) won't play Wednesday versus the Cavs.,2026-12-15
 5214637,Noah Penda,ORL,Out,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,2026-12-15
 4432573,Paolo Banchero,ORL,Out,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,2026-12-15
+4277847,Wendell Carter Jr.,ORL,Day-To-Day,"Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",2026-12-18
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 4432446,Jabari Walker,PHI,Day-To-Day,Walker (illness) is out Thursday against Dallas.,2026-12-18
 4278585,Collin Gillespie,PHX,Out,Gillespie (ankle) has been ruled out for Friday's game against the Bucks.,2026-12-17
@@ -106,6 +106,7 @@ player_id,name,team,status,detail,date
 4431684,Trayce Jackson-Davis,TOR,Out,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",2026-12-07
 5041955,Darryn Peterson,UTAH,Out,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",2026-12-15
 4432811,Josh Green,UTAH,Out,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",2026-12-05
+5160992,Alex Sarr,WSH,Day-To-Day,Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.,2026-12-18
 4606840,Jamir Watkins,WSH,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,2026-07-30
 4432907,Justin Champagnie,WSH,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",2026-10-28
 4997537,Tristan Vukcevic,WSH,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,2026-12-02
