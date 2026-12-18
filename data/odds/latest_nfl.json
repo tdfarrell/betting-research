@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-18T01:25Z",
+ "pulled_utc": "2026-12-18T01:50Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -10,8 +10,8 @@
    "home": "LAC",
    "away_name": "San Francisco 49ers",
    "home_name": "Los Angeles Chargers",
-   "away_score": "0",
-   "home_score": "0",
+   "away_score": "14",
+   "home_score": "7",
    "neutral": false,
    "conference_game": false,
    "venue": "SoFi Stadium",
@@ -216,12 +216,12 @@
    "home_spread": "-6.5",
    "home_spread_odds": "-113",
    "home_spread_open": "-3.5",
-   "home_ml": "-327",
+   "home_ml": "-328",
    "home_ml_open": "-205",
    "away_spread": "+6.5",
    "away_spread_odds": "-106",
    "away_spread_open": "+3.5",
-   "away_ml": "+264",
+   "away_ml": "+265",
    "away_ml_open": "+170",
    "total": 42.5,
    "over_odds": "-114",
