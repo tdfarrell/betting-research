@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-19T13:25Z",
+ "pulled_utc": "2026-12-19T15:27Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -219,9 +219,9 @@
    "away_spread_open": "-4.5",
    "away_ml": "-179",
    "away_ml_open": "-174",
-   "total": 212.5,
-   "over_odds": "-112",
-   "under_odds": "-108",
+   "total": 211.5,
+   "over_odds": "-110",
+   "under_odds": "-110",
    "total_open": "o209.5"
   },
   {
@@ -249,9 +249,9 @@
    "away_spread_open": "+4.5",
    "away_ml": "+154",
    "away_ml_open": "+139",
-   "total": 217.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "total": 216.5,
+   "over_odds": "-113",
+   "under_odds": "-107",
    "total_open": "o219.5"
   },
   {
@@ -269,19 +269,19 @@
    "venue": "American Airlines Center",
    "weather": null,
    "temp_f": null,
-   "home_spread": "-5.5",
-   "home_spread_odds": "-110",
+   "home_spread": "-6.5",
+   "home_spread_odds": "-105",
    "home_spread_open": "-6.5",
-   "home_ml": "-221",
+   "home_ml": "-229",
    "home_ml_open": "-235",
-   "away_spread": "+5.5",
-   "away_spread_odds": "-110",
+   "away_spread": "+6.5",
+   "away_spread_odds": "-116",
    "away_spread_open": "+6.5",
-   "away_ml": "+184",
+   "away_ml": "+190",
    "away_ml_open": "+194",
-   "total": 228.5,
-   "over_odds": "-111",
-   "under_odds": "-109",
+   "total": 227.5,
+   "over_odds": "-108",
+   "under_odds": "-112",
    "total_open": "o228.5"
   },
   {
@@ -309,7 +309,7 @@
    "away_spread_open": "+2.5",
    "away_ml": "+169",
    "away_ml_open": "+114",
-   "total": 232.5,
+   "total": 233.5,
    "over_odds": "-110",
    "under_odds": "-110",
    "total_open": "o231.5"
