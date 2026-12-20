@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T23:39+00:00",
+ "generated_utc": "2026-12-20T00:52+00:00",
  "days": [
   {
    "key": "2026-12-05",
@@ -82,20 +82,20 @@
   {
    "key": "2026-12-19",
    "date": "2026-12-19",
-   "players": 66,
+   "players": 64,
    "flags": 11
   },
   {
    "key": "2026-12-20",
    "date": "2026-12-20",
-   "players": 177,
-   "flags": 23
+   "players": 175,
+   "flags": 22
   },
   {
    "key": "2026-12-21",
    "date": "2026-12-21",
-   "players": 172,
-   "flags": 17
+   "players": 168,
+   "flags": 16
   }
  ],
  "backtest": {
