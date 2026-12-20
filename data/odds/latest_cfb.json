@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-20T18:57Z",
+ "pulled_utc": "2026-12-20T19:19Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -125,13 +125,13 @@
    "venue": "Juan Ram\u00f3n Loubriel Stadium",
    "weather": null,
    "temp_f": null,
-   "home_spread": "+3",
-   "home_spread_odds": "-118",
+   "home_spread": "+2.5",
+   "home_spread_odds": "-102",
    "home_spread_open": "-2.5",
    "home_ml": "+120",
    "home_ml_open": "-125",
-   "away_spread": "-3",
-   "away_spread_odds": "-102",
+   "away_spread": "-2.5",
+   "away_spread_odds": "OFF",
    "away_spread_open": "+2.5",
    "away_ml": "-142",
    "away_ml_open": "+105",

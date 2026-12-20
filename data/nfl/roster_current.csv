@@ -21,10 +21,10 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,NYG,00-0031503,Jameis Winston,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e5qyxnibbyawi0pvfpjl",2969939
 2026,15,WAS,00-0031588,Stefon Diggs,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpmpctgbwlvgyzg3opli",2976212
 2026,15,CLE,00-0031595,Michael Burton,RB,FB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r2q22ztbvcptaxb51syw",2515270
-2026,15,CAR,00-0031610,Darren Waller,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t0advoaoix6fvhu6zs5e",2576925
+2026,15,CAR,00-0031610,Darren Waller,TE,TE,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t0advoaoix6fvhu6zs5e",2576925
 2026,15,DET,00-0031763,DeAndre Carter,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bwjpmojyh2t7lhjpl3uw",2580216
 2026,15,JAX,00-0032104,Ameer Abdullah,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k8teyeiqchljlm0h5te4",2576336
-2026,15,ARI,00-0032208,Phillip Dorsett,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zkmdppfkcxqn5iwlcsyy",2579604
+2026,15,ARI,00-0032208,Phillip Dorsett,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zkmdppfkcxqn5iwlcsyy",2579604
 2026,15,WAS,00-0032268,Marcus Mariota,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/grx6m1fmu1odltjo3y31",2576980
 2026,15,NYJ,00-0032385,Sterling Shepard,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r9mjv8tgx3d66bvwgikc",2976592
 2026,15,ATL,00-0032392,Austin Hooper,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xcl350pogjbc7ilaqhjk",3043275
@@ -57,7 +57,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,ARI,00-0033553,James Conner,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ka8wlhtteg8hsowsdofk",3045147
 2026,15,NE,00-0033555,Mack Hollins,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",2991662
 2026,15,SEA,00-0033576,Eric Saubert,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/czzieyox5rht6ae3g5tx",2975863
-2026,15,CAR,00-0033589,David Moore,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyawzolvibsds35fwapv",4212909
+2026,15,CAR,00-0033589,David Moore,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyawzolvibsds35fwapv",4212909
 2026,15,WAS,00-0033699,Austin Ekeler,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sldndpn2zwt4uhkj2zks",3068267
 2026,15,PIT,00-0033757,Robert Tonyan,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/capa47cncqjqlfk3es1a",2975674
 2026,15,HOU,00-0033854,Dare Ogunbowale,RB,RB,TRD,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bsm0k0jkytuiej2riudv",2983509
@@ -80,7 +80,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,LV,00-0034365,Ian Thomas,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gvpwnq0mjefjlekgzxro",4045305
 2026,15,HOU,00-0034383,Dalton Schultz,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",3117256
 2026,15,KC,00-0034386,Justin Watson,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qupxjfqxueke4sgmlrk3",3118892
-2026,15,DET,00-0034418,Cedrick Wilson Jr.,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/esfxvl8f7kl9othclvl0",4036335
+2026,15,DET,00-0034418,Cedrick Wilson Jr.,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/esfxvl8f7kl9othclvl0",4036335
 2026,15,NYG,00-0034419,Braxton Berrios,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ldckbj155r7gnxkyaard",3123075
 2026,15,BUF,00-0034487,Trent Sherfield,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zj7p55nlwhufrxycpvoq",3122168
 2026,15,BUF,00-0034577,Kyle Allen,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vyvlij4jmnf2vuegexfc",3115293
@@ -109,7 +109,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,LAC,00-0035100,Jake Browning,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isw3v1hnu2vogyayxlmy",3886812
 2026,15,LAC,00-0035125,Alec Ingold,RB,FB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/saqgxmq3xrr68byket0r",3917668
 2026,15,IND,00-0035140,Mecole Hardman,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mswmia17pkencx01nswj",4035004
-2026,15,ATL,00-0035208,Olamide Zaccheaus,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxamgrryctedlz0coeyd",3917914
+2026,15,ATL,00-0035208,Olamide Zaccheaus,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxamgrryctedlz0coeyd",3917914
 2026,15,MIN,00-0035228,Kyler Murray,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qzoa3bglbgxpxcvjqzo1",3917315
 2026,15,MIN,00-0035229,T.J. Hockenson,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rs8o65x0u0n9xzde0fd6",4036133
 2026,15,MIN,00-0035249,Josh Oliver,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/krirr5psmefjhqxzspqj",3921690
@@ -117,11 +117,11 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CAR,00-0035251,Will Grier,QB,QB,RET,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c8cmoyu2wemjpl6ctk9g",3115252
 2026,15,TEN,00-0035261,Tony Pollard,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u4poetcrbxffcuyglmj8",3916148
 2026,15,DEN,00-0035264,Jarrett Stidham,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uzdn86skeienyyqxyiuw",3892775
-2026,15,TB,00-0035282,Easton Stick,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cryiyd9d6zbtmobyxwcg",3120590
+2026,15,TB,00-0035282,Easton Stick,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cryiyd9d6zbtmobyxwcg",3120590
 2026,15,ARI,00-0035289,Gardner Minshew,QB,QB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/knlacyr7rqfkcxiriudj",4038524
 2026,15,CHI,00-0035298,Scott Miller,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zj8u3vanltf0qbd3ln3x",3914397
 2026,15,TB,00-0035359,David Sills,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/g0jd9yaq2yhw05ktamlh",3871102
-2026,15,DEN,00-0035406,Lil'Jordan Humphrey,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/otxrvkflhixz9akhmfqq",4039057
+2026,15,DEN,00-0035406,Lil'Jordan Humphrey,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/otxrvkflhixz9akhmfqq",4039057
 2026,15,BUF,00-0035500,Greg Dortch,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tuevxl0xuipjd8qetkcj",4037235
 2026,15,BUF,00-0035537,Ty Johnson,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ejjjjb8kaydolab9jrcr",3915411
 2026,15,DET,00-0035544,Tom Kennedy,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cbpuzvde5zqalmkjo0dv",3126997
@@ -139,12 +139,12 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,BUF,00-0035689,Dawson Knox,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ihlvyh95aub97tfklmr1",3930086
 2026,15,GB,00-0035700,Josh Jacobs,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uceokxeo0uqrqms3e3vl",4047365
 2026,15,SEA,00-0035704,Drew Lock,QB,QB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vdixnkk1uglfpwowalf8",3924327
-2026,15,ATL,00-0035710,Daniel Jones,QB,QB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rocs8jdvjublqbwproy0",3917792
+2026,15,ATL,00-0035710,Daniel Jones,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rocs8jdvjublqbwproy0",3917792
 2026,15,SF,00-0035719,Deebo Samuel Sr.,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",3126486
 2026,15,MIN,00-0035891,Cody White,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mdyb0bh56hbtql2frebv",4241983
 2026,15,BAL,00-0035993,Tyler Huntley,QB,QB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxyjf9d5qkwqjdd8ypvv",4035671
 2026,15,CHI,00-0036020,Salvon Ahmed,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hic7tce2wdcqy01ucjjw",4243315
-2026,15,IND,00-0036032,Sean McKeon,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s8btr444jepywrmchvfx",4036275
+2026,15,IND,00-0036032,Sean McKeon,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s8btr444jepywrmchvfx",4036275
 2026,15,NO,00-0036040,Juwan Johnson,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lxnxhlxnolrx7ybhu5ug",3929645
 2026,15,TEN,00-0036133,James Proche,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s1jyxzrzgn2od1sempye",3916204
 2026,15,PIT,00-0036139,Rico Dowdle,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mx2bxccuzmdvzbksypws",4038815
@@ -162,11 +162,11 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,IND,00-0036271,Quez Watkins,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3szyykihsngaeq3906b",4050373
 2026,15,CHI,00-0036275,D'Andre Swift,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",4259545
 2026,15,CHI,00-0036290,Cole Kmet,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ysnui8mzlu2fo70ub0yt",4258595
-2026,15,NYG,00-0036309,Darnell Mooney,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kia454gkscmvdtkvz0mx",4040655
+2026,15,NYG,00-0036309,Darnell Mooney,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kia454gkscmvdtkvz0mx",4040655
 2026,15,MIN,00-0036322,Justin Jefferson,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tzx1iqbxxa1807m6olwj",4262921
-2026,15,BAL,00-0036331,Devin Duvernay,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tj3t166iwsxbnyzxcyyl",4039050
+2026,15,BAL,00-0036331,Devin Duvernay,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tj3t166iwsxbnyzxcyyl",4039050
 2026,15,SF,00-0036332,Josiah Deguara,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vj2qwyehl8ospecbv0jf",3914151
-2026,15,TEN,00-0036345,K.J. Osborn,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ytgf9lftpnc3hqg81vhj",3916566
+2026,15,TEN,00-0036345,K.J. Osborn,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ytgf9lftpnc3hqg81vhj",3916566
 2026,15,LAC,00-0036355,Justin Herbert,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jnkspnntgebegzp4ghve",4038941
 2026,15,DAL,00-0036358,CeeDee Lamb,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbblzwtynxr15ovzkevi",4241389
 2026,15,MIA,00-0036387,Jalen Reagor,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/obnrlnx4utwmgfum9fbt",4241802
@@ -187,18 +187,18 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,JAX,00-0036590,Quintin Morris,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/auqtvapzdtpdxg6myw6b",4244049
 2026,15,DEN,00-0036613,Jaylen Waddle,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gkh7m1jedon9mwn5jlf1",4372016
 2026,15,MIN,00-0036620,Dee Eskridge,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/baasw8ia3qztewmawfnz",4043016
-2026,15,WAS,00-0036626,Dyami Brown,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/addv9eheok1jj7amfkpb",4361577
+2026,15,WAS,00-0036626,Dyami Brown,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/addv9eheok1jj7amfkpb",4361577
 2026,15,WAS,00-0036628,John Bates,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sqaiwpind6kk4ns4acql",4048228
 2026,15,CLE,00-0036630,Tylan Wallace,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bm8kitwmungcza9h7lcz",4241424
 2026,15,KC,00-0036637,Noah Gray,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bpmlguml8jth2rbdfyp5",4240472
 2026,15,ARI,00-0036646,Simi Fehoko,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eep30drknwucjdj6tivh",4360739
-2026,15,IND,00-0036679,Shane Buechele,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cnwov6r46wsf072ugdzg",4039034
+2026,15,IND,00-0036679,Shane Buechele,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cnwov6r46wsf072ugdzg",4039034
 2026,15,DEN,00-0036727,Adam Prentice,RB,FB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xuvyqidnso9ga1dfefoy",3929914
 2026,15,LA,00-0036741,Jack Stoll,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/i98fozz1coxycsn5w2up",4034862
 2026,15,DET,00-0036754,Brock Wright,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghmaeofuj87fm97yhvcp",4242392
-2026,15,DEN,00-0036755,Jaret Patterson,RB,RB,TRD,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thg0iebj03kg0nuykglu",4362452
+2026,15,DEN,00-0036755,Jaret Patterson,RB,RB,TRC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thg0iebj03kg0nuykglu",4362452
 2026,15,PIT,00-0036775,Brandon Smith,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h4ezdffu0biwqoxn7bql",4240577
-2026,15,CAR,00-0036825,Feleipe Franks,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbn1wxlh6los4y2am3ro",4034948
+2026,15,CAR,00-0036825,Feleipe Franks,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbn1wxlh6los4y2am3ro",4034948
 2026,15,JAX,00-0036841,Austin Trammell,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vpkcobp7jdqvk8qwhhtg",4244856
 2026,15,NYJ,00-0036842,Kene Nwangwu,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rlnqgz517fsohrndgjrb",4035537
 2026,15,LA,00-0036849,Tutu Atwell,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u3yymljy6ixexp6p8jop",4360797
@@ -219,7 +219,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,DEN,00-0036959,Michael Bandy,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bcashgwve9ean9pq8egb",4034704
 2026,15,DET,00-0036963,Amon-Ra St. Brown,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",4374302
 2026,15,ATL,00-0036970,Kyle Pitts,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xczipzxvytnmvgznhhb4",4360248
-2026,15,JAX,00-0036971,Trevor Lawrence,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",4360310
+2026,15,JAX,00-0036971,Trevor Lawrence,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",4360310
 2026,15,SF,00-0036972,Mac Jones,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbdwfwiuhl0ib5ajtmzq",4241464
 2026,15,NO,00-0036973,Travis Etienne,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pwko5dybmjie8qqo4qz2",4239996
 2026,15,PHI,00-0036980,Elijah Moore,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wax90oyx9vs0x9j4nt5n",4372414
@@ -261,7 +261,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,ARI,00-0037277,Teagan Quitoriano,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/adwepaexueevxdcqjhyf",4374045
 2026,15,DAL,00-0037282,James Mitchell,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ga51e9cwxd1eswlnfwey",4361988
 2026,15,LV,00-0037291,Jalen Nailor,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nojopyt8hxuwycxyaokb",4382466
-2026,15,IND,00-0037292,Andrew Ogletree,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hufz9e6zicjonf8daeuz",4722908
+2026,15,IND,00-0037292,Andrew Ogletree,TE,TE,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hufz9e6zicjonf8daeuz",4722908
 2026,15,LV,00-0037304,Connor Heyward,RB,FB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbbhxtutzvbj0ejljyyp",4241961
 2026,15,KC,00-0037306,John FitzPatrick,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kopyksw2p51nivtldayc",4379401
 2026,15,TB,00-0037311,Ko Kieft,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/whd4f9mav6qqckqltqwu",4034779
@@ -272,9 +272,9 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,NE,00-0037348,Tanner Conner,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aqg2br8ixm5d0hwxy5jj",4047422
 2026,15,CHI,00-0037380,Kaden Davis,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j4pxqpw02oztmctolcdr",5065495
 2026,15,PIT,00-0037382,Brandon Johnson,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pjdx1jdr9snczoeyevli",4035198
-2026,15,DAL,00-0037410,Jashaun Corbin,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ovzlcbe1osd6ugfxu55d",4372519
+2026,15,DAL,00-0037410,Jashaun Corbin,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ovzlcbe1osd6ugfxu55d",4372519
 2026,15,NO,00-0037475,Stone Smartt,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mtubq3uwc8edkkchxzxb",4250764
-2026,15,LV,00-0037487,Deven Thompkins,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpwvsg6gi5iupwwgryrp",4374187
+2026,15,LV,00-0037487,Deven Thompkins,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpwvsg6gi5iupwwgryrp",4374187
 2026,15,SF,00-0037509,Sincere McCormick,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t2e5ffjyc1iimyxufxjs",4430104
 2026,15,DET,00-0037524,Tay Martin,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ttdp5v9tl0zqmb0dmmuv",4245144
 2026,15,MIN,00-0037525,Jordan Mason,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xe3i1lsb3rsioqy61krt",4360569
@@ -284,7 +284,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,DAL,00-0037563,Malik Davis,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zvranxxyt8qeihn8c2q9",4240603
 2026,15,TEN,00-0037594,Julius Chestnut,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/htqizvqxgjgypd8xgc24",4367567
 2026,15,CAR,00-0037614,John Metchie III,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nsjpnskeldxzbzckpfgg",4567096
-2026,15,CLE,00-0037617,Hassan Haskins,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sxmy35xk4wv68irzlvur",4372071
+2026,15,CLE,00-0037617,Hassan Haskins,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sxmy35xk4wv68irzlvur",4372071
 2026,15,IND,00-0037664,Alec Pierce,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tkoewtwmphwglrdaljyp",4360078
 2026,15,MIA,00-0037666,Jalen Tolbert,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cna09aiskasxuieh9k8g",4249417
 2026,15,NYJ,00-0037740,Garrett Wilson,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bo2gf1ohffbzo0rd71kp",4569618
@@ -292,7 +292,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,WAS,00-0037742,Treylon Burks,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bmozbzdxgnnwdniuvgnn",4567156
 2026,15,ARI,00-0037744,Trey McBride,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/psasp10nn5pcvkli9kil",4361307
 2026,15,SEA,00-0037745,Velus Jones Jr.,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d4y5fxivhcxk34q7stpb",4035693
-2026,15,ATL,00-0037746,Brian Robinson,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bqcwmrneeghint7oh6x4",4241474
+2026,15,ATL,00-0037746,Brian Robinson,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bqcwmrneeghint7oh6x4",4241474
 2026,15,NYJ,00-0037755,Jelani Woods,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bnezem4laynlarqnpyc5",4241410
 2026,15,DAL,00-0037801,KaVontae Turpin,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tayjlp1hgmm6rewgl1k4",3676833
 2026,15,NYJ,00-0037805,Jeremy Ruckert,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xaphcbesydot56jiaonl",4361372
@@ -302,7 +302,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,NYG,00-0037837,Calvin Austin III,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/btwnwctluieli5tqktmn",4243389
 2026,15,NYG,00-0037838,Isaiah Likely,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",4361050
 2026,15,LA,00-0037840,Kyren Williams,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xti3pek6rmojqchakxpy",4430737
-2026,15,NO,00-0038040,Zamir White,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uqfr1mk9ze3nemk03bm3",4361777
+2026,15,NO,00-0038040,Zamir White,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uqfr1mk9ze3nemk03bm3",4361777
 2026,15,DAL,00-0038041,Jake Ferguson,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpykb0tbosfwsn6dqstb",4242355
 2026,15,LAC,00-0038046,Charlie Kolar,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjguwfmbshhyuetf3lgs",4241263
 2026,15,GB,00-0038090,Skyy Moore,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/id9k0aylvgyq8lulabe3",4430191
@@ -314,7 +314,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,TEN,00-0038117,Wan'Dale Robinson,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e4fazi7xfvo5c7aquenn",4569587
 2026,15,NYJ,00-0038120,Breece Hall,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pb9i8clrmkhwwjs7jndy",4427366
 2026,15,GB,00-0038124,Christian Watson,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tumeg4d32sirkab2xzu5",4248528
-2026,15,MIA,00-0038128,Malik Willis,QB,QB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/earybrx24kkhnk4innsw",4242512
+2026,15,MIA,00-0038128,Malik Willis,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/earybrx24kkhnk4innsw",4242512
 2026,15,TB,00-0038129,Cade Otton,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yanr6h9aplae3jyzimf7",4243331
 2026,15,KC,00-0038134,Kenneth Walker III,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vk6nruaqdewdglofcwwg",4567048
 2026,15,KC,00-0038145,Thomas Odukoya,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dsxbhvmffkfgkvquesgy",4363554
@@ -323,7 +323,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,DAL,00-0038389,Israel Abanikanda,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mt7lgg9gbjcmb2wttxeg",4429202
 2026,15,CIN,00-0038391,Sean Clifford,QB,QB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v0tmzl4x5qf2fo2yimqf",4259592
 2026,15,PHI,00-0038393,Dontayvion Wicks,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v1lt8kpvkn0qw5elyaoz",4428850
-2026,15,IND,00-0038394,Will Mallory,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eti1fo2pwyhiihzpxiqo",4362523
+2026,15,IND,00-0038394,Will Mallory,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eti1fo2pwyhiihzpxiqo",4362523
 2026,15,IND,00-0038396,Eric Gray,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u2bbopcr3ayol0esoyx2",4570561
 2026,15,ARI,00-0038397,Evan Hull,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nljdoot20e71vinaigbe",4569609
 2026,15,PHI,00-0038400,Tanner McKee,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oveivzhzv13jrfvkp8zg",4685201
@@ -358,7 +358,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,GB,00-0038589,Josh Whyle,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/an9hxzbzmg6kgkdai022",4360086
 2026,15,CIN,00-0038597,Chase Brown,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c",4362238
 2026,15,JAX,00-0038606,Parker Washington,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",4432620
-2026,15,HOU,00-0038608,Kayshon Boutte,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",4429022
+2026,15,HOU,00-0038608,Kayshon Boutte,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",4429022
 2026,15,JAX,00-0038611,Chris Rodriguez Jr.,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pknd5uajvpvfd8c744im",4362619
 2026,15,LAC,00-0038614,Scott Matlock,RB,FB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/biif35k2hwpqmhlxn0sa",4373684
 2026,15,HOU,00-0038618,Xavier Hutchinson,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",4686422
@@ -375,17 +375,17 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,MIA,00-0038728,Jared Wayne,WR,WR,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/l6tihsdzjreazpc94pvo",4430681
 2026,15,DAL,00-0038735,Princeton Fant,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dh67wj7xhek86nhyucig",4242442
 2026,15,DAL,00-0038738,Hunter Luepke,RB,FB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m28qafff4o5vb3aaumiv",4383396
-2026,15,NO,00-0038740,Jalen Cropper,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/key7qkukzlgva9oz7k2r",4426990
+2026,15,NO,00-0038740,Jalen Cropper,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/key7qkukzlgva9oz7k2r",4426990
 2026,15,SEA,00-0038752,Jake Bobo,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/esyfp5hwdtepk2ypsru4",4360405
 2026,15,DEN,00-0038783,Nate Adkins,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hedaw0ksq5qdzp9uhe3w",4383440
 2026,15,LAC,00-0038794,Jaleel McLaughlin,RB,RB,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqxfibzrwgg3xutf71fx",4722893
 2026,15,SEA,00-0038797,Emanuel Wilson,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uorruvczsxzvffpbxu8z",4887558
 2026,15,SEA,00-0038809,Ben Sims,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rigksrncrdjmbhvfuclp",4373030
 2026,15,NE,00-0038824,Ryan Miller,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9wcjjdx7p06ex9cd2kc",4369466
-2026,15,CIN,00-0038839,Mitchell Tinsley,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t4h8qtzndtvf6is6naew",4690070
+2026,15,CIN,00-0038839,Mitchell Tinsley,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t4h8qtzndtvf6is6naew",4690070
 2026,15,CAR,00-0038840,Brycen Tremayne,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isc094ihkf69vzrlkiql",4360763
 2026,15,DET,00-0038896,Jacob Saylors,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wunm6abfmikwaewmwkp7",4383429
-2026,15,MIA,00-0038930,Carlos Washington,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oc9zhtjhrxq5vxr1qkak",4248425
+2026,15,MIA,00-0038930,Carlos Washington,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oc9zhtjhrxq5vxr1qkak",4248425
 2026,15,BUF,00-0038933,Dalton Kincaid,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cmrfup2mfx13pjb0qznw",4385690
 2026,15,JAX,00-0038935,Brenton Strange,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/devxzxwf1sfficgncggm",4430539
 2026,15,NYG,00-0038938,Jalin Hyatt,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7",4692590
@@ -436,7 +436,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,WAS,00-0039355,Luke McCaffrey,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xtxiwlkniuldrqg65n3q",4426948
 2026,15,CAR,00-0039356,Ja'Tavion Sanders,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/le2akm1cbou170ioctxl",4431588
 2026,15,HOU,00-0039359,Cade Stover,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayunuq2btvrplk8s5aau",4426496
-2026,15,TB,00-0039361,Bucky Irving,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkc00rvnix3f2b96vkwo",4596448
+2026,15,TB,00-0039361,Bucky Irving,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkc00rvnix3f2b96vkwo",4596448
 2026,15,SF,00-0039363,Isaac Guerendo,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uy1bdu0dokosyzl4ohmi",4372561
 2026,15,DET,00-0039364,Sione Vaki,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",4912274
 2026,15,SF,00-0039365,Jacob Cowing,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uarciagmnzmyzs102dv6",4575665
@@ -449,7 +449,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CAR,00-0039394,Casey Washington,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ws0dpx1zoxskllcj5u9x",4428796
 2026,15,LAC,00-0039397,Tejhaun Palmer,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/al9fpqmjmybys0iedi9c",4875912
 2026,15,PHI,00-0039398,Joe Milton III,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1lvxvmbqvuugstosnv1",4360698
-2026,15,HOU,00-0039405,Jawhar Jordan,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dfmute7vcxghlrgmx9ch",4429939
+2026,15,HOU,00-0039405,Jawhar Jordan,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dfmute7vcxghlrgmx9ch",4429939
 2026,15,LV,00-0039407,Dylan Laube,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lpizdza73bgksstymv5t",4366963
 2026,15,DAL,00-0039410,Ryan Flournoy,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",5083754
 2026,15,NO,00-0039424,Devaughn Vele,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qt1phcijlgeilrf4zpef",4569559
@@ -462,8 +462,8 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CAR,00-0039491,Jalen Coker,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yynz8rxen6tsvhojggiv",4695883
 2026,15,NO,00-0039518,Treyton Welch,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x6hv8bllxtwifzwwoj8z",4430684
 2026,15,DAL,00-0039530,Brevyn Spann-Ford,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sko2pmuqociwa92ep1ad",4360967
-2026,15,JAX,00-0039534,Carter Bradley,QB,QB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ystkos8c5gnjtsgxg7vg",4362260
-2026,15,ARI,00-0039550,Shawn Bowman,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fgltulovm8ikekjc37om",4366910
+2026,15,JAX,00-0039534,Carter Bradley,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ystkos8c5gnjtsgxg7vg",4362260
+2026,15,ARI,00-0039550,Shawn Bowman,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fgltulovm8ikekjc37om",4366910
 2026,15,ARI,00-0039577,Kedon Slovis,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nm8a2s0az2xryr4l2aho",4428512
 2026,15,TB,00-0039589,Kameron Johnson,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ms7auybbkq1nwbd2ev0d",5097554
 2026,15,HOU,00-0039603,British Brooks,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w5ypiyfrt104066oxxvu",4373273
@@ -472,7 +472,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CIN,00-0039631,Cam Grandy,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uay5dmniqx1baal3q3uu",4700712
 2026,15,TEN,00-0039648,David Martin-Robinson,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iseuxie4lvoniqfflll8",4360978
 2026,15,HOU,00-0039650,Bryce Oliver,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bdsenkkodb8gbdvtivvr",4362617
-2026,15,DET,00-0039652,Jabari Small,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jevnypgyk9xm7tcfldvi",4432545
+2026,15,DET,00-0039652,Jabari Small,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jevnypgyk9xm7tcfldvi",4432545
 2026,15,WAS,00-0039677,Sam Hartman,QB,QB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mvpbrqp3o04zla5lzf7u",4361994
 2026,15,WAS,00-0039686,Colson Yankoff,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cgsxdjqy6l2zuqaftbd6",4361088
 2026,15,DEN,00-0039703,Cody Schrader,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/snrwsjepuvkatdjjokp8",4391845
@@ -485,12 +485,12 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,LA,00-0039751,Jordan Whittington,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/enqcg1lgjkuk0hqz3qjc",4569382
 2026,15,MIN,00-0039754,Devin Culp,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e32gorf12yuyy6iyijt9",4361112
 2026,15,NE,00-0039757,Terrell Jennings,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/apyriqt5707yo5qgbni5",4427600
-2026,15,BAL,00-0039792,Devontez Walker,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x3x3k5ispk44ms0f7vrv",4696882
+2026,15,BAL,00-0039792,Devontez Walker,WR,WR,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x3x3k5ispk44ms0f7vrv",4696882
 2026,15,SEA,00-0039793,AJ Barner,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/i0esiguve9if4ts5mm1q",4576297
 2026,15,NYJ,00-0039794,Braelon Allen,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x78ebxfvyyuemrxyank1",4685247
 2026,15,BAL,00-0039796,Rasheen Ali,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwjrkzu3ia3cfrwgotqt",4690013
 2026,15,NYJ,00-0039798,Isaiah Davis,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hu1nd44ufmxeozkfqyzw",4695404
-2026,15,GB,00-0039811,MarShawn Lloyd,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xp8sd4enimuk4zd0aqgu",4429023
+2026,15,GB,00-0039811,MarShawn Lloyd,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xp8sd4enimuk4zd0aqgu",4429023
 2026,15,CIN,00-0039814,Erick All,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ifkhcxze7lnxkpzjvsmk",4427834
 2026,15,IND,00-0039816,Anthony Gould,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ewbv5owedaf1ixcfaidy",4429684
 2026,15,KC,00-0039824,Jared Wiley,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbu14rgh4wchepqsrgb0",4430723
@@ -556,7 +556,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CAR,00-0040187,Mitchell Evans,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yruhsxdnyfaa7iswn1dp",4683243
 2026,15,LAC,00-0040189,Oronde Gadsden II,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r8b4oghjwhw8x9nv1wbs",4595342
 2026,15,BUF,00-0040194,Jackson Hawes,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbtxdsarj1yiiaujkkcg",4573699
-2026,15,MIA,00-0040198,Ollie Gordon II,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bv33rgypaauv7sealwkr",4711533
+2026,15,MIA,00-0040198,Ollie Gordon II,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bv33rgypaauv7sealwkr",4711533
 2026,15,WAS,00-0040202,Devin Neal,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/set0xwgpkp0k3bofcpzn",4682652
 2026,15,PIT,00-0040203,Will Howard,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wzt7xj9ownxfit5igpcd",4429955
 2026,15,TEN,00-0040205,Kalel Mullings,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qam38utnrz6mo5aa3w5a",4429121
@@ -575,7 +575,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,DET,00-0040241,Dominic Lovett,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ccplcgivzomevih1erpl",4596439
 2026,15,WAS,00-0040242,Jacory Croskey-Merritt,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qew4qhlj4yuf50voko61",4575131
 2026,15,NO,00-0040244,Moliki Matavao,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q0qkssp2wjqgwqutfijl",4432731
-2026,15,BAL,00-0040259,Gage Larvadain,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2",4877203
+2026,15,BAL,00-0040259,Gage Larvadain,WR,WR,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2",4877203
 2026,15,CAR,00-0040260,Ahmani Marshall,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rmzxp0obmznym5hv5ndh",4432374
 2026,15,CAR,00-0040265,Ja'Seem Reed,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uh29rkmiggnca0qq7vil",4876995
 2026,15,CHI,00-0040275,JP Richardson,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nuddjnokkbmgelwautbg",4685183
@@ -593,7 +593,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,DET,00-0040390,Jackson Meeks,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ot3dsyhfhos9epmkqdip",4602788
 2026,15,CIN,00-0040392,Caden Prieskorn,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oajiq54ejf3zkntg427s",4687509
 2026,15,CAR,00-0040394,Anthony Tyus III,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ycph0v6jfxwkcycuztk0",4709392
-2026,15,MIA,00-0040398,Brady Cook,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cnek1ugisgarhb16fusi",4429435
+2026,15,MIA,00-0040398,Brady Cook,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cnek1ugisgarhb16fusi",4429435
 2026,15,NYJ,00-0040405,Jamaal Pritchett,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nstxvbgveuwgiumufsi3",4892576
 2026,15,PHI,00-0040406,Quentin Skinner,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s7ln3ugfuknhx2tedii2",4613050
 2026,15,TB,00-0040419,Garrett Greene,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryxqb4ioarar7jduttfu",4429847
@@ -633,7 +633,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,LA,00-0040601,Jordan Waters,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wszz5ts7eqzjgiuwep45",4428803
 2026,15,PIT,00-0040618,Max Hurleman,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/axybwbw7inp1vu7xxf0t",4694237
 2026,15,SEA,00-0040621,Montorie Foster Jr,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qkyl0pfhi4pmzdtodu9k",4600597
-2026,15,GB,00-0040628,Drake Dabney,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/olsiufbauh2x6pshrygm",4429466
+2026,15,GB,00-0040628,Drake Dabney,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/olsiufbauh2x6pshrygm",4429466
 2026,15,NO,00-0040633,Kyrese Rowan,WR,WR,DEV,,4574860
 2026,15,BAL,00-0040637,Lucas Scott,RB,FB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fczsn4gxvqg2a99hlkdy",4879972
 2026,15,CAR,00-0040644,Trevor Etienne,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pcuzq84x7ia5yvmikltb",4685350
@@ -663,10 +663,10 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,NYJ,00-0040736,Mason Taylor,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lejmnygqgkeu7ujr7x36",4808766
 2026,15,LA,00-0040737,Terrance Ferguson,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w5o0s5yf6j5dsmiwdtfg",4570037
 2026,15,SEA,00-0040739,Elijah Arroyo,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m5rdyemjoxl4cuz9yun8",4678006
-2026,15,NO,00-0040743,Tyler Shough,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vu51ogqu4i3abbwpj2fl",4360689
+2026,15,NO,00-0040743,Tyler Shough,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vu51ogqu4i3abbwpj2fl",4360689
 2026,15,MIA,00-0040753,Will Sheppard,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vwyhqfyyxngoljurvrjx",4608679
-2026,15,CLE,00-0040782,Isaiah Bond,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pmbagsijcdb8hxdnwovq",4808839
-2026,15,CLE,00-0040784,Quinshon Judkins,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ojtce2im0wp2ltyel0vc",4685702
+2026,15,CLE,00-0040782,Isaiah Bond,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pmbagsijcdb8hxdnwovq",4808839
+2026,15,CLE,00-0040784,Quinshon Judkins,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ojtce2im0wp2ltyel0vc",4685702
 2026,15,CIN,00-0040785,Dohnte Meyers,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xkxpqhtebubkbv1irlkc",4384852
 2026,15,IND,00-0040853,Carson Towt,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lrk8xeucjnv8tvavnjpb",4702120
 2026,15,PHI,00-0040867,Makai Lemon,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ys2i2o7c0bl36xvlrojz",4870795
@@ -676,12 +676,12 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,BAL,00-0040879,Matthew Hibner,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kkkia0wl2sqsjiwecde0",4432260
 2026,15,TEN,00-0040886,Nicholas Singleton,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ztwqbc0s69cbz5ow0r0q",4685555
 2026,15,BAL,00-0040887,Josh Cuevas,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/maktufaiogxfm5ewjsi9",4876132
-2026,15,BAL,00-0040888,Adam Randall,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cdr4vibcb4jxp8nswxl9",4685526
+2026,15,BAL,00-0040888,Adam Randall,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cdr4vibcb4jxp8nswxl9",4685526
 2026,15,KC,00-0040890,Cyrus Allen,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qput6hanukjbatuao8ca",4912218
 2026,15,PHI,00-0040891,Cole Payton,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qt8hajjwkvpynr8nwepz",4879250
 2026,15,LV,00-0040894,Malik Benson,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tndlq4zmq6r9nsvmzih6",5150247
 2026,15,SEA,00-0040895,Emmanuel Henderson Jr.,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eje0zmvfl2fetzvpsl6c",4685381
-2026,15,DAL,00-0040900,Anthony Smith,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xawxtpjdptmacbcqtlua",4685110
+2026,15,DAL,00-0040900,Anthony Smith,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xawxtpjdptmacbcqtlua",4685110
 2026,15,TEN,00-0040901,Jaren Kanak,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdo6eabqhlbc9s8r7ify",4877034
 2026,15,KC,00-0040906,Garrett Nussmeier,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uyidfkzfhuqaks3pmdeo",4567747
 2026,15,TEN,00-0040919,Tyren Montgomery,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/facvlqsylf1juatnruzr",5103197
@@ -715,37 +715,37 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CHI,00-0041051,Zavion Thomas,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oqdpvuf3w45eelcjblq7",4869748
 2026,15,SF,00-0041052,Kaelon Black,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwgkzr1ysr32jc79zfnt",4696044
 2026,15,NYJ,00-0041056,Cade Klubnik,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjng4c61gqtlf3ah2mgi",4685413
-2026,15,NO,00-0041067,Bryce Lance,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sst98duh0vwxfdaezkvc",4879276
+2026,15,NO,00-0041067,Bryce Lance,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sst98duh0vwxfdaezkvc",4879276
 2026,15,CIN,00-0041069,Colbie Young,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n4irmipxyl87b6jmudte",5092508
 2026,15,ARI,00-0041070,Reggie Virgil,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hmaylhc9nc2zmqjdw1ib",4869132
 2026,15,MIA,00-0041077,Justin Joly,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/opu2purmoumpzr8axbqv",4912052
 2026,15,MIN,00-0041081,Max Bredeson,RB,FB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jjmbquak368qrecg57wa",4878695
 2026,15,JAX,00-0041084,Tanner Koziol,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx0na9fufgv3snuyecbd",4917427
 2026,15,CLE,00-0041087,Joe Royer,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oltvrfi0lu0qccvvdhrh",4565859
-2026,15,CLE,00-0041092,Taylen Green,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o3qq6x6ehbmc8jlpzubg",4431325
+2026,15,CLE,00-0041092,Taylen Green,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o3qq6x6ehbmc8jlpzubg",4431325
 2026,15,TB,00-0041094,Bauer Sharp,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xqj8rk6okp7eobbv5hps",4890373
 2026,15,MIA,00-0041096,Kaytron Allen,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/waqz5otrugqhpriy0tdm",4685246
-2026,15,NO,00-0041099,Barion Brown,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/npjiglbaqpngbxyraftk",4698597
+2026,15,NO,00-0041099,Barion Brown,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/npjiglbaqpngbxyraftk",4698597
 2026,15,JAX,00-0041100,Josh Cameron,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwb3wyhoqqq52mfiyxxc",4879194
 2026,15,MIN,00-0041104,Demond Claiborne,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gfjjkifm7ul9incsl4ag",4832846
-2026,15,JAX,00-0041106,C.J. Williams,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/svmb2citno2f6zqc9qbm",5085024
+2026,15,JAX,00-0041106,C.J. Williams,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/svmb2citno2f6zqc9qbm",5085024
 2026,15,CIN,00-0041116,Jack Endries,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxtev9zj048yzxk8ebfu",5085189
-2026,15,WAS,00-0041117,Athan Kaliakmanis,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ahtbv63jyg8ampmyrxn9",4432722
+2026,15,WAS,00-0041117,Athan Kaliakmanis,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ahtbv63jyg8ampmyrxn9",4432722
 2026,15,NE,00-0041123,Behren Morton,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/l1v5gn8liujl05ji6trm",4431465
 2026,15,IND,00-0041125,Seth McGowan,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f4h7kmayu7kqncha3f6v",4686468
-2026,15,ATL,00-0041129,Jam Miller,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zfxfycwnsyjtoj1n8j5e",4685477
+2026,15,ATL,00-0041129,Jam Miller,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zfxfycwnsyjtoj1n8j5e",4685477
 2026,15,CLE,00-0041131,Carsen Ryan,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xqchpo5g0sxoslbqfzsf",4685540
 2026,15,IND,00-0041132,Deion Burks,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j4rcng9wtk5wmew7gpmv",4683151
 2026,15,DEN,00-0041133,Dallen Bentley,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vaiszquqlgric9cfbwjf",5159802
 2026,15,MIN,00-0041139,Damon Bankston,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pfbet5qlrhpv0qaxqbax",4876378
-2026,15,CAR,00-0041149,Haynes King,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcloyq4ahyh0hfzo6i0i",4428993
+2026,15,CAR,00-0041149,Haynes King,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcloyq4ahyh0hfzo6i0i",4428993
 2026,15,MIA,00-0041161,Le'Veon Moss,RB,RB,RET,,4685470
 2026,15,CHI,00-0041170,Hayden Large,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/covr8dbdlcqwk0wfynit",5150662
-2026,15,WAS,00-0041176,Jaden Bradley,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kr2pi6xguzj2ejtpvsnm",4683111
-2026,15,WAS,00-0041178,Robert Henry Jr.,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aehybugrdkpwoegwc10v",5151317
+2026,15,WAS,00-0041176,Jaden Bradley,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kr2pi6xguzj2ejtpvsnm",4683111
+2026,15,WAS,00-0041178,Robert Henry Jr.,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aehybugrdkpwoegwc10v",5151317
 2026,15,WAS,00-0041180,Quentin Moore,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uavxcxg6tgw0pchu2osh",4875350
 2026,15,ATL,00-0041185,Vinny Anthony II,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/za7sl8mdnvpy1lvo7gva",4869816
-2026,15,ATL,00-0041194,Jack Strand,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oadw9h9otuauaiv1vxvz",5344782
+2026,15,ATL,00-0041194,Jack Strand,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oadw9h9otuauaiv1vxvz",5344782
 2026,15,ARI,00-0041203,Joey Aguilar,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ftafwh4qrzhpxp8kq0ca",5151948
 2026,15,MIA,00-0041205,Brady Boyd,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ockb9yxy4dhlr9ajasms",4594319
 2026,15,JAX,00-0041206,Alex Bullock,WR,WR,RET,,4872477
@@ -771,7 +771,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,HOU,00-0041307,Joshua Pitsenberger,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xljrjnk1wzpc4erpjdqx",
 2026,15,HOU,00-0041309,Daniel Sobkowicz,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hdilmfsyvrayslz7xxit",4878293
 2026,15,HOU,00-0041312,Noah Whittington,RB,RB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/a9kiccc4ugnuzftqzn8t",4432631
-2026,15,GB,00-0041314,Tanner Arkin,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pdhondtfhvwdn5sojzw6",4683308
+2026,15,GB,00-0041314,Tanner Arkin,TE,TE,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pdhondtfhvwdn5sojzw6",4683308
 2026,15,WAS,00-0041317,Nick DeGennaro,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vc9uhlgxs79dhcza4qp2",4692796
 2026,15,NE,00-0041318,Kyle Dixon,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zcmlshfxrparttbgrfru",5011554
 2026,15,NE,00-0041323,Myles Montgomery,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcjgcmv8swyi8rfxja4s",4676889
@@ -785,7 +785,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,LAC,00-0041376,Gregory Desrosiers,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/serg5wdxgoemdropu4vs",
 2026,15,NO,00-0041384,Evan Svoboda,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oiypi2ljtijzyh5mpi3f",5082633
 2026,15,NE,00-0041395,Eli Raridon,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flj53cmijulfjxegejyc",4831959
-2026,15,PIT,00-0041397,Kaden Wetjen,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s44clgjdvd1tuslyqimk",5081338
+2026,15,PIT,00-0041397,Kaden Wetjen,WR,WR,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s44clgjdvd1tuslyqimk",5081338
 2026,15,PIT,00-0041398,Riley Nowakowski,RB,FB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nhyd8plaetjoosbq1btb",4693370
 2026,15,LA,00-0041399,CJ Daniels,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jqx2xj6xmri9hrjm8azc",4605951
 2026,15,LA,00-0041414,Matthew Caldwell,QB,QB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sxuxaa17rd5ukvqg7c72",4877717
@@ -799,10 +799,10 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,DET,00-0041453,Luke Altmyer,QB,QB,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eriopmdwcfjude1cptvi",4597679
 2026,15,DET,00-0041457,Miles Kitselman,TE,TE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/npc4ce01nogkxzcuqyol",5089453
 2026,15,HOU,00-0041467,Lewis Bond,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fcayjidpdvf6q2ac0zih",4683159
-2026,15,HOU,00-0041472,Marlin Klein,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbmetjgefc5y3xo4f7pc",4695705
+2026,15,HOU,00-0041472,Marlin Klein,TE,TE,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbmetjgefc5y3xo4f7pc",4695705
 2026,15,PHI,00-0041483,Eli Stowers,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c9rjqit3q5tm9hzkm5ay",4431574
 2026,15,PIT,00-0041489,Germie Bernard,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rsbtypbsvxux94vokb5q",4685261
-2026,15,PIT,00-0041490,Eli Heidenreich,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jhiyjb8jmjyzehmrrjoy",5081508
+2026,15,PIT,00-0041490,Eli Heidenreich,RB,RB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jhiyjb8jmjyzehmrrjoy",5081508
 2026,15,DEN,00-0041496,Jonah Coleman,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbauucaxakkhtxihuvmr",4702555
 2026,15,JAX,00-0041503,Nate Boerkircher,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bxglkvzpx2y40u25xaso",4686248
 2026,15,LA,00-0041510,Max Klare,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qapyeuy4mq7eydc5syiw",4833029
@@ -818,7 +818,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,15,CHI,00-0041558,Sam Roush,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gjz1in0tnn9vjssgs762",4685504
 2026,15,ARI,00-0041561,Carson Beck,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yvybqpgnezk75h9rpobv",4430841
 2026,15,LV,00-0041562,Fernando Mendoza,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/umygvel2pumkyvxt3jm9",4837248
-2026,15,PIT,00-0041565,Drew Allar,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sphuqnfrtzwsgeugeycz",4714771
+2026,15,PIT,00-0041565,Drew Allar,QB,QB,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sphuqnfrtzwsgeugeycz",4714771
 2026,15,LA,00-0041568,Ty Simpson,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lbvqgmsidrpxh1jyyey6",4685522
 2026,15,MIA,00-0041579,Seydou Traore,TE,TE,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eo8oedeeiudadrnqrkxo",4714379
 2026,15,NYG,00-0041585,Grant Finley,RB,FB,DEV,,
