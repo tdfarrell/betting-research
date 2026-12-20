@@ -15150,3 +15150,7 @@ season,date,game_id,home_id,away_id,home,away,home_name,away_name,home_score,awa
 2027,2026-12-19,401927344,2169,144,DSU,FP,Delaware St,Frnklin Pierce,77,68,0,0,0,,,
 2027,2026-12-19,401928820,2870,131630,PFW,KUY,Purdue FW,Kuyper,96,44,0,0,0,,,
 2027,2026-12-19,401929203,326,2640,TXST,TXSO,Texas St,Texas Southern,102,55,0,0,0,,,
+2027,2026-12-20,401909560,103,2441,BC,NHVN,Boston College,New Haven,82,46,0,0,0,,,
+2027,2026-12-20,401912237,164,349,RUTG,ARMY,Rutgers,Army,85,54,0,0,0,,,
+2027,2026-12-20,401920779,2142,2561,COLG,SIE,Colgate,Siena,102,82,0,0,0,,,
+2027,2026-12-20,401920928,116,3164,MSM,CPC,Mount St Marys,Central Penn,122,37,0,0,0,,,
