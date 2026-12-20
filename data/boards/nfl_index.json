@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-20T00:50+00:00",
- "odds_pulled_utc": "2026-12-20T00:49Z",
+ "generated_utc": "2026-12-20T02:31+00:00",
+ "odds_pulled_utc": "2026-12-20T02:30Z",
  "stats_pulled_utc": "2026-12-20T00:50+00:00",
  "slates": [
   {
@@ -126,10 +126,10 @@
  ],
  "flag_record": {
   "TARGET_side": {
-   "n": 63,
-   "avg_clv": 0.37,
+   "n": 64,
+   "avg_clv": 0.34,
    "beat_close": 19,
-   "lost_close": 26,
+   "lost_close": 27,
    "w": 29,
    "l": 32,
    "p": 2
@@ -148,7 +148,7 @@
    "avg_clv": 0.45,
    "beat_close": 13,
    "lost_close": 5,
-   "w": 15,
+   "w": 16,
    "l": 12,
    "p": 1
   },
@@ -176,7 +176,7 @@
    "beat_close": 15,
    "lost_close": 13,
    "w": 17,
-   "l": 23,
+   "l": 24,
    "p": 0
   }
  },
