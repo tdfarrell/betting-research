@@ -14,7 +14,7 @@ player_id,name,team,status,detail,date
 4397189,Jalen Smith,CHI,Out,Smith (left calf strain) is out for Wednesday's game against the Heat.,2026-12-22
 5242496,Noa Essengue,CHI,Day-To-Day,Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.,2026-12-23
 4431687,Patrick Williams,CHI,Day-To-Day,Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.,2026-12-23
-4683747,Jaylon Tyson,CLE,Day-To-Day,Tyson (ankle management) is questionable for Wednesday's game against the Wizards.,2026-12-22
+4683747,Jaylon Tyson,CLE,Out,Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.,2026-12-23
 5106268,Nae'Qwan Tomlin,CLE,Out,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,2026-12-14
 4576087,Peyton Watson,CLE,Day-To-Day,Watson (back) is listed as questionable for Wednesday's game against the Wizards.,2026-12-22
 4683688,Dereck Lively II,DAL,Out,Lively (foot) has been cleared for full-contact practices and scrimmages.,2026-12-21
@@ -65,7 +65,7 @@ player_id,name,team,status,detail,date
 4592492,Bones Hyland,MIN,Day-To-Day,Hyland (ankle) is questionable for Wednesday's game in Milwaukee.,2026-12-22
 3934673,Donte DiVincenzo,MIN,Out,"Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",2026-12-20
 5279133,Joan Beringer,MIN,Out,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,2026-12-16
-4432847,Terrence Shannon Jr.,MIN,Day-To-Day,Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.,2026-12-22
+4432847,Terrence Shannon Jr.,MIN,Out,"Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",2026-12-23
 4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) won't play in Sunday's game versus San Antonio.,2026-12-19
 4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder.,2026-12-22
 3934672,Jalen Brunson,NY,Day-To-Day,Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.,2026-12-22
@@ -83,17 +83,19 @@ player_id,name,team,status,detail,date
 4566434,Franz Wagner,ORL,Out,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com re",2026-12-23
 4348700,Goga Bitadze,ORL,Out,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",2026-12-20
 5107251,Izaiyah Nelson,ORL,Out,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",2026-12-11
+5239561,Jase Richardson,ORL,Out,Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.,2026-12-23
 4065654,Jonathan Isaac,ORL,Out,Isaac (knee) won't play Wednesday versus the Cavs.,2026-12-15
 5214637,Noah Penda,ORL,Out,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,2026-12-15
 4432573,Paolo Banchero,ORL,Out,Banchero (ankle) has been ruled out for Monday's game against the Kings.,2026-12-21
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 3059318,Joel Embiid,PHI,Out,"Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",2026-12-20
 1966,LeBron James,PHI,Out,James (back) won't play in Wednesday's game against the Rockets.,2026-12-22
-5099752,Rayan Rupert,PHI,Day-To-Day,Rupert (personal) is doubtful to play Wednesday against the Rockets.,2026-12-22
+5099752,Rayan Rupert,PHI,Day-To-Day,Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.,2026-12-23
 4278585,Collin Gillespie,PHX,Out,Gillespie (ankle) is questionable for Wednesday's game against the Pacers.,2026-12-23
 3155526,Dillon Brooks,PHX,Out,Brooks (knee) has been ruled out for Wednesday's game against the Pacers.,2026-12-23
 5041953,Koa Peat,PHX,Out,Peat (ankle) has been ruled out for Wednesday's game against Pacers.,2026-12-23
 4701232,Mark Williams,PHX,Out,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-09-11
+4066383,Miles Bridges,PHX,Day-To-Day,Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.,2026-12-23
 6606,Damian Lillard,POR,Out,Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaitin,2026-12-15
 4279888,Ja Morant,POR,Day-To-Day,Morant (nose) is doubtful for Wednesday's game against the Celtics.,2026-12-22
 4066211,Robert Williams III,POR,Day-To-Day,Williams (knee) is questionable for Wednesday's game in Boston.,2026-12-22
