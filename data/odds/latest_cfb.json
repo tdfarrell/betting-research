@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-23T02:10Z",
+ "pulled_utc": "2026-12-23T03:27Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -10,12 +10,12 @@
    "home": "WASH",
    "away_name": "Arizona State Sun Devils",
    "home_name": "Washington Huskies",
-   "away_score": "7",
-   "home_score": "7",
+   "away_score": "14",
+   "home_score": "31",
    "neutral": true,
    "conference_game": false,
    "venue": "Independence Stadium",
-   "weather": "15",
+   "weather": "7",
    "temp_f": 64
   },
   {
