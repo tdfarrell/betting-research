@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-24T16:54Z",
+ "pulled_utc": "2026-12-24T17:12Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -348,12 +348,12 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-5.5",
-   "home_spread_odds": "-108",
+   "home_spread_odds": "-107",
    "home_spread_open": "+3.5",
    "home_ml": "-214",
    "home_ml_open": "+142",
    "away_spread": "+5.5",
-   "away_spread_odds": "-112",
+   "away_spread_odds": "-113",
    "away_spread_open": "-3.5",
    "away_ml": "+178",
    "away_ml_open": "-170",

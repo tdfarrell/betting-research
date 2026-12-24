@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-24T16:54Z",
+ "pulled_utc": "2026-12-24T17:12Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -1107,6 +1107,22 @@
    "temp_f": null
   },
   {
+   "game_id": "401911285",
+   "kickoff_utc": "2026-12-29T23:00Z",
+   "status": "pre",
+   "away": "MWD",
+   "home": "BING",
+   "away_name": "Marywood Pacers",
+   "home_name": "Binghamton Bearcats",
+   "away_score": "0",
+   "home_score": "0",
+   "neutral": false,
+   "conference_game": false,
+   "venue": "Events Center (Binghamton)",
+   "weather": null,
+   "temp_f": null
+  },
+  {
    "game_id": "401911065",
    "kickoff_utc": "2026-12-29T23:00Z",
    "status": "pre",
@@ -1119,22 +1135,6 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Stroh Center",
-   "weather": null,
-   "temp_f": null
-  },
-  {
-   "game_id": "401911285",
-   "kickoff_utc": "2026-12-29T23:07Z",
-   "status": "pre",
-   "away": "MWD",
-   "home": "BING",
-   "away_name": "Marywood Pacers",
-   "home_name": "Binghamton Bearcats",
-   "away_score": "0",
-   "home_score": "0",
-   "neutral": false,
-   "conference_game": false,
-   "venue": "Events Center (Binghamton)",
    "weather": null,
    "temp_f": null
   },
