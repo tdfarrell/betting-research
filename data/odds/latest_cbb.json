@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-24T17:12Z",
+ "pulled_utc": "2026-12-24T21:42Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -688,7 +688,7 @@
    "conference_game": false,
    "venue": "Liberty Arena (IN)",
    "weather": "Intermittent clouds",
-   "temp_f": 42
+   "temp_f": 46
   },
   {
    "game_id": "401922258",
@@ -816,7 +816,21 @@
    "conference_game": true,
    "venue": "Littlejohn Coliseum",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "+10.5",
+   "home_spread_odds": "-109",
+   "home_spread_open": "+10.5",
+   "home_ml": "OFF",
+   "home_ml_open": "OFF",
+   "away_spread": "-10.5",
+   "away_spread_odds": "-111",
+   "away_spread_open": "-10.5",
+   "away_ml": "OFF",
+   "away_ml_open": "OFF",
+   "total": 140.5,
+   "over_odds": "-107",
+   "under_odds": "-113",
+   "total_open": "o140.5"
   },
   {
    "game_id": "401925102",
@@ -1088,7 +1102,21 @@
    "conference_game": true,
    "venue": "Donald L. Tucker Center",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "-1.5",
+   "home_spread_odds": "-102",
+   "home_spread_open": "-1.5",
+   "home_ml": "-113",
+   "home_ml_open": "-113",
+   "away_spread": "+1.5",
+   "away_spread_odds": "-118",
+   "away_spread_open": "+1.5",
+   "away_ml": "-106",
+   "away_ml_open": "-106",
+   "total": 160.5,
+   "over_odds": "-111",
+   "under_odds": "-109",
+   "total_open": "o160.5"
   },
   {
    "game_id": "401911318",
@@ -1600,7 +1628,21 @@
    "conference_game": true,
    "venue": "Watsco Center",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "-10.5",
+   "home_spread_odds": "-102",
+   "home_spread_open": "-10.5",
+   "home_ml": "OFF",
+   "home_ml_open": "OFF",
+   "away_spread": "+10.5",
+   "away_spread_odds": "-119",
+   "away_spread_open": "+10.5",
+   "away_ml": "OFF",
+   "away_ml_open": "OFF",
+   "total": 156.5,
+   "over_odds": "-113",
+   "under_odds": "-107",
+   "total_open": "o156.5"
   },
   {
    "game_id": "401920815",
@@ -1952,7 +1994,21 @@
    "conference_game": false,
    "venue": "Pauley Pavilion",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "-9.5",
+   "home_spread_odds": "-108",
+   "home_spread_open": "-9.5",
+   "home_ml": "OFF",
+   "home_ml_open": "OFF",
+   "away_spread": "+9.5",
+   "away_spread_odds": "-112",
+   "away_spread_open": "+9.5",
+   "away_ml": "OFF",
+   "away_ml_open": "OFF",
+   "total": 148.5,
+   "over_odds": "-113",
+   "under_odds": "-107",
+   "total_open": "o148.5"
   },
   {
    "game_id": "401921070",

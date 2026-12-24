@@ -6,7 +6,7 @@ player_id,name,team,status,detail,date
 4701230,Jalen Johnson,ATL,Out,"Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",2026-12-14
 4712863,Mouhamed Gueye,ATL,Out,Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.,2026-12-16
 5279130,Nolan Traore,BKN,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-11-23
-4702745,Amari Williams,BOS,Out,"Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",2026-12-23
+4702745,Amari Williams,BOS,Out,"Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",2026-12-24
 4395651,Coby White,CHA,Day-To-Day,White won't return to Wednesday's game against the Magic due to a left groin injury.,2026-12-24
 3135045,Grayson Allen,CHA,Day-To-Day,"Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist an",2026-12-24
 5061575,Kon Knueppel,CHA,Out,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,2026-12-20
@@ -54,9 +54,9 @@ player_id,name,team,status,detail,date
 3133628,Myles Turner,MIL,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-11-30
 5164559,Nate Ament,MIL,Out,"Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",2026-12-24
 4395725,Tyler Herro,MIL,Out,Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.,2026-12-23
-4594268,Anthony Edwards,MIN,Out,Edwards (knee) has been ruled out for Monday's game against the Suns.,2026-12-20
+4594268,Anthony Edwards,MIN,Out,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",2026-12-24
 5279133,Joan Beringer,MIN,Out,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,2026-12-16
-4432847,Terrence Shannon Jr.,MIN,Out,"Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",2026-12-23
+4432847,Terrence Shannon Jr.,MIN,Day-To-Day,"Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",2026-12-24
 4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) won't play in Sunday's game versus San Antonio.,2026-12-19
 4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.,2026-12-23
 4395628,Zion Williamson,NO,Out,"Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",2026-12-23
@@ -80,7 +80,7 @@ player_id,name,team,status,detail,date
 4432573,Paolo Banchero,ORL,Out,Banchero (ankle) has been ruled out for Monday's game against the Kings.,2026-12-21
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 3059318,Joel Embiid,PHI,Out,"Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",2026-12-20
-1966,LeBron James,PHI,Out,James (back) won't play in Wednesday's game against the Rockets.,2026-12-22
+1966,LeBron James,PHI,Day-To-Day,James (back) won't play in Wednesday's game against the Rockets.,2026-12-24
 4278585,Collin Gillespie,PHX,Out,"Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",2026-12-24
 3155526,Dillon Brooks,PHX,Out,"Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",2026-12-24
 5041953,Koa Peat,PHX,Out,"Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",2026-12-24
