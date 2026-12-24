@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-24T02:27Z",
+ "pulled_utc": "2026-12-24T02:49Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -10,8 +10,8 @@
    "home": "HALL",
    "away_name": "St. John's Red Storm",
    "home_name": "Seton Hall Pirates",
-   "away_score": "51",
-   "home_score": "36",
+   "away_score": "63",
+   "home_score": "45",
    "neutral": false,
    "conference_game": true,
    "venue": "Prudential Center",
@@ -26,8 +26,8 @@
    "home": "ASU",
    "away_name": "Idaho Vandals",
    "home_name": "Arizona State Sun Devils",
-   "away_score": "37",
-   "home_score": "47",
+   "away_score": "58",
+   "home_score": "67",
    "neutral": false,
    "conference_game": false,
    "venue": "Desert Financial Arena",

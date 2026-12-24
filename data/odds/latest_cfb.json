@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-24T02:27Z",
+ "pulled_utc": "2026-12-24T02:49Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -27,12 +27,12 @@
    "away_name": "Liberty Flames",
    "home_name": "New Mexico Lobos",
    "away_score": "0",
-   "home_score": "3",
+   "home_score": "6",
    "neutral": true,
    "conference_game": false,
    "venue": "Ford Center At The Star",
    "weather": "33",
-   "temp_f": 39
+   "temp_f": 38
   },
   {
    "game_id": "401874412",
