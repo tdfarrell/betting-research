@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-24T21:42+00:00",
- "odds_pulled_utc": "2026-12-24T21:42Z",
+ "generated_utc": "2026-12-25T01:58+00:00",
+ "odds_pulled_utc": "2026-12-25T01:57Z",
  "stats_pulled_utc": "2026-12-24T17:12+00:00",
  "slates": [
   {
@@ -145,17 +145,17 @@
    "p": 2
   },
   "TARGET_total": {
-   "n": 58,
-   "avg_clv": 0.48,
+   "n": 59,
+   "avg_clv": 0.46,
    "beat_close": 24,
-   "lost_close": 23,
+   "lost_close": 24,
    "w": 31,
    "l": 27,
    "p": 0
   },
   "WATCH_side": {
-   "n": 31,
-   "avg_clv": 0.45,
+   "n": 32,
+   "avg_clv": 0.44,
    "beat_close": 14,
    "lost_close": 5,
    "w": 17,
