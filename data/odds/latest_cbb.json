@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T15:52Z",
+ "pulled_utc": "2026-12-25T17:12Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -271,7 +271,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Joan Perry Brock Center",
-   "weather": "Mostly sunny",
+   "weather": "Partly sunny w/ showers",
    "temp_f": 55
   },
   {
@@ -1083,7 +1083,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Food City Center",
-   "weather": "Mostly cloudy",
+   "weather": "Intermittent clouds",
    "temp_f": 47
   },
   {
