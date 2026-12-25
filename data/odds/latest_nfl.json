@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T01:57Z",
+ "pulled_utc": "2026-12-25T02:27Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -11,12 +11,12 @@
    "away_name": "Houston Texans",
    "home_name": "Philadelphia Eagles",
    "away_score": "7",
-   "home_score": "0",
+   "home_score": "7",
    "neutral": false,
    "conference_game": false,
    "venue": "Lincoln Financial Field",
    "weather": "18",
-   "temp_f": 61
+   "temp_f": 58
   },
   {
    "game_id": "401873141",
@@ -456,7 +456,7 @@
    "home_spread": "-6",
    "home_spread_odds": "-110",
    "home_spread_open": "-5.5",
-   "home_ml": "-273",
+   "home_ml": "-274",
    "home_ml_open": "-245",
    "away_spread": "+6",
    "away_spread_odds": "-109",

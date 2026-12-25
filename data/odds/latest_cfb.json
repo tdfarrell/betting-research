@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T01:57Z",
+ "pulled_utc": "2026-12-25T02:27Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -11,12 +11,12 @@
    "away_name": "San Diego State Aztecs",
    "home_name": "UNLV Rebels",
    "away_score": "25",
-   "home_score": "26",
+   "home_score": "33",
    "neutral": true,
    "conference_game": false,
    "venue": "Clarence T.C. Ching Athletics Complex",
    "weather": "3",
-   "temp_f": 79
+   "temp_f": 78
   },
   {
    "game_id": "401874415",
