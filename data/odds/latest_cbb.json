@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T02:27Z",
+ "pulled_utc": "2026-12-25T08:23Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -528,7 +528,7 @@
    "conference_game": false,
    "venue": "Liberty Arena (IN)",
    "weather": "Intermittent clouds",
-   "temp_f": 46
+   "temp_f": 42
   },
   {
    "game_id": "401922258",
@@ -560,7 +560,7 @@
    "conference_game": false,
    "venue": "F&M Bank Arena",
    "weather": "Partly sunny",
-   "temp_f": 49
+   "temp_f": 44
   },
   {
    "game_id": "401906814",
