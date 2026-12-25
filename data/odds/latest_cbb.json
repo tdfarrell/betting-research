@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T08:23Z",
+ "pulled_utc": "2026-12-25T15:52Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -1083,8 +1083,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Food City Center",
-   "weather": null,
-   "temp_f": null
+   "weather": "Mostly cloudy",
+   "temp_f": 47
   },
   {
    "game_id": "401928844",
@@ -1291,8 +1291,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Ted Grant Court",
-   "weather": null,
-   "temp_f": null
+   "weather": "Cloudy",
+   "temp_f": 36
   },
   {
    "game_id": "401911067",
@@ -1339,8 +1339,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Foster Pavilion",
-   "weather": null,
-   "temp_f": null
+   "weather": "Intermittent clouds",
+   "temp_f": 60
   },
   {
    "game_id": "401906790",
@@ -1737,8 +1737,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "The Pit",
-   "weather": null,
-   "temp_f": null
+   "weather": "Partly sunny",
+   "temp_f": 47
   },
   {
    "game_id": "401929618",
@@ -1943,8 +1943,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Coleman Coliseum",
-   "weather": null,
-   "temp_f": null
+   "weather": "Mostly sunny",
+   "temp_f": 53
   },
   {
    "game_id": "401925736",

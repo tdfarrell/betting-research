@@ -67,7 +67,6 @@ player_id,name,team,status,detail,date
 4683634,Bennedict Mathurin,NO,Out,Mathurin (foot) won't play in Sunday's game versus San Antonio.,2026-12-19
 4997538,Karlo Matkovic,NO,Out,Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.,2026-12-23
 4395628,Zion Williamson,NO,Out,"Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",2026-12-23
-2528426,Jordan Clarkson,NY,Out,Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.,2026-12-24
 3914044,Landry Shamet,NY,Out,Shamet (calf) won't play Friday against the Spurs.,2026-12-24
 4431823,Miles McBride,NY,Out,McBride (groin) won't play in Friday's game against the Spurs.,2026-12-24
 5289900,Mohamed Diawara,NY,Out,"Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",2026-12-18
@@ -110,7 +109,7 @@ player_id,name,team,status,detail,date
 4431684,Trayce Jackson-Davis,TOR,Out,"Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",2026-12-21
 5041955,Darryn Peterson,UTAH,Out,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",2026-12-15
 4432811,Josh Green,UTAH,Out,"Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",2026-12-22
-6583,Anthony Davis,WSH,Out,Davis (back) has been ruled out for Wednesday's game against Cleveland.,2026-12-23
+6583,Anthony Davis,WSH,Day-To-Day,Davis (back) has been ruled out for Wednesday's game against Cleveland.,2026-12-25
 4606840,Jamir Watkins,WSH,Out,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,2026-07-30
 4432907,Justin Champagnie,WSH,Out,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",2026-10-28
 4997537,Tristan Vukcevic,WSH,Out,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,2026-12-02
