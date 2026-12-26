@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-26T18:30Z",
+ "pulled_utc": "2026-12-26T22:15Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -271,7 +271,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Joan Perry Brock Center",
-   "weather": "Intermittent clouds",
+   "weather": "Partly sunny w/ showers",
    "temp_f": 55
   },
   {
@@ -464,7 +464,21 @@
    "conference_game": false,
    "venue": "Humphrey Coliseum",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "-16.5",
+   "home_spread_odds": "-107",
+   "home_spread_open": "-16.5",
+   "home_ml": "OFF",
+   "home_ml_open": "OFF",
+   "away_spread": "+16.5",
+   "away_spread_odds": "-113",
+   "away_spread_open": "+16.5",
+   "away_ml": "OFF",
+   "away_ml_open": "OFF",
+   "total": 154.5,
+   "over_odds": "-106",
+   "under_odds": "-114",
+   "total_open": "o154.5"
   },
   {
    "game_id": "401921814",
@@ -480,7 +494,21 @@
    "conference_game": false,
    "venue": "Pete Maravich Assembly Center",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "-19.5",
+   "home_spread_odds": "-116",
+   "home_spread_open": "-19.5",
+   "home_ml": "OFF",
+   "home_ml_open": "OFF",
+   "away_spread": "+19.5",
+   "away_spread_odds": "-104",
+   "away_spread_open": "+19.5",
+   "away_ml": "OFF",
+   "away_ml_open": "OFF",
+   "total": 152.5,
+   "over_odds": "-116",
+   "under_odds": "-104",
+   "total_open": "o152.5"
   },
   {
    "game_id": "401930569",
@@ -528,7 +556,7 @@
    "conference_game": false,
    "venue": "Liberty Arena (IN)",
    "weather": "Intermittent clouds",
-   "temp_f": 43
+   "temp_f": 46
   },
   {
    "game_id": "401922258",
@@ -640,7 +668,21 @@
    "conference_game": false,
    "venue": "Alaska Airlines Arena",
    "weather": null,
-   "temp_f": null
+   "temp_f": null,
+   "home_spread": "-12.5",
+   "home_spread_odds": "-111",
+   "home_spread_open": "-12.5",
+   "home_ml": "OFF",
+   "home_ml_open": "OFF",
+   "away_spread": "+12.5",
+   "away_spread_odds": "-109",
+   "away_spread_open": "+12.5",
+   "away_ml": "OFF",
+   "away_ml_open": "OFF",
+   "total": 160.5,
+   "over_odds": "-114",
+   "under_odds": "-106",
+   "total_open": "o160.5"
   },
   {
    "game_id": "401918095",
@@ -2696,7 +2738,7 @@
    "conference_game": true,
    "venue": "Kathleen and Tom Elam Center",
    "weather": "Partly sunny",
-   "temp_f": 47
+   "temp_f": 49
   },
   {
    "game_id": "401911563",
