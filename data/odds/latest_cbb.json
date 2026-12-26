@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-26T13:51Z",
+ "pulled_utc": "2026-12-26T16:16Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -1291,7 +1291,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Ted Grant Court",
-   "weather": "Cloudy",
+   "weather": "Snow",
    "temp_f": 36
   },
   {
@@ -1340,7 +1340,7 @@
    "conference_game": false,
    "venue": "Foster Pavilion",
    "weather": "Intermittent clouds",
-   "temp_f": 56
+   "temp_f": 59
   },
   {
    "game_id": "401906790",
@@ -2375,7 +2375,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Event Center",
-   "weather": "Intermittent clouds",
+   "weather": "Partly sunny",
    "temp_f": 52
   },
   {
@@ -2695,7 +2695,7 @@
    "neutral": false,
    "conference_game": true,
    "venue": "Kathleen and Tom Elam Center",
-   "weather": "Intermittent clouds",
+   "weather": "Partly sunny",
    "temp_f": 47
   },
   {
@@ -3451,22 +3451,6 @@
    "temp_f": null
   },
   {
-   "game_id": "401913427",
-   "kickoff_utc": "2027-01-01T01:00Z",
-   "status": "pre",
-   "away": "UTU",
-   "home": "IDHO",
-   "away_name": "Utah Tech Trailblazers",
-   "home_name": "Idaho Vandals",
-   "away_score": "0",
-   "home_score": "0",
-   "neutral": false,
-   "conference_game": true,
-   "venue": "ICCU Arena",
-   "weather": null,
-   "temp_f": null
-  },
-  {
    "game_id": "401911711",
    "kickoff_utc": "2027-01-01T01:30Z",
    "status": "pre",
@@ -3495,6 +3479,22 @@
    "neutral": false,
    "conference_game": true,
    "venue": "Dale E. and Sarah Ann Fowler Events Center",
+   "weather": null,
+   "temp_f": null
+  },
+  {
+   "game_id": "401913427",
+   "kickoff_utc": "2027-01-01T02:00Z",
+   "status": "pre",
+   "away": "UTU",
+   "home": "IDHO",
+   "away_name": "Utah Tech Trailblazers",
+   "home_name": "Idaho Vandals",
+   "away_score": "0",
+   "home_score": "0",
+   "neutral": false,
+   "conference_game": true,
+   "venue": "ICCU Arena",
    "weather": null,
    "temp_f": null
   },
