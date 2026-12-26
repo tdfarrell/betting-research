@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-26T06:49Z",
+ "pulled_utc": "2026-12-26T13:51Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -528,7 +528,7 @@
    "conference_game": false,
    "venue": "Liberty Arena (IN)",
    "weather": "Intermittent clouds",
-   "temp_f": 45
+   "temp_f": 43
   },
   {
    "game_id": "401922258",
@@ -1944,7 +1944,7 @@
    "conference_game": false,
    "venue": "Coleman Coliseum",
    "weather": "Mostly sunny",
-   "temp_f": 53
+   "temp_f": 56
   },
   {
    "game_id": "401925736",
@@ -2375,8 +2375,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Event Center",
-   "weather": null,
-   "temp_f": null
+   "weather": "Intermittent clouds",
+   "temp_f": 52
   },
   {
    "game_id": "401920780",
@@ -2695,8 +2695,8 @@
    "neutral": false,
    "conference_game": true,
    "venue": "Kathleen and Tom Elam Center",
-   "weather": null,
-   "temp_f": null
+   "weather": "Intermittent clouds",
+   "temp_f": 47
   },
   {
    "game_id": "401911563",
