@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-26T02:15+00:00",
- "odds_pulled_utc": "2026-12-26T02:14Z",
+ "generated_utc": "2026-12-26T06:50+00:00",
+ "odds_pulled_utc": "2026-12-26T06:49Z",
  "stats_pulled_utc": "2026-12-26T02:15+00:00",
  "slates": [
   {
@@ -185,7 +185,7 @@
    "avg_clv": 0.15,
    "beat_close": 17,
    "lost_close": 15,
-   "w": 19,
+   "w": 20,
    "l": 26,
    "p": 0
   }

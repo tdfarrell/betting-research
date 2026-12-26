@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-26T02:14Z",
+ "pulled_utc": "2026-12-26T06:49Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -2748,7 +2748,7 @@
   },
   {
    "game_id": "401932056",
-   "kickoff_utc": "2026-12-31T05:00Z",
+   "kickoff_utc": "2026-12-31T18:00Z",
    "status": "pre",
    "away": "BOWE",
    "home": "HOW",
@@ -3163,6 +3163,22 @@
    "temp_f": null
   },
   {
+   "game_id": "401913429",
+   "kickoff_utc": "2026-12-31T21:00Z",
+   "status": "pre",
+   "away": "PRST",
+   "home": "MTST",
+   "away_name": "Portland State Vikings",
+   "home_name": "Montana State Bobcats",
+   "away_score": "0",
+   "home_score": "0",
+   "neutral": false,
+   "conference_game": true,
+   "venue": "Worthington Arena",
+   "weather": null,
+   "temp_f": null
+  },
+  {
    "game_id": "401911962",
    "kickoff_utc": "2026-12-31T21:00Z",
    "status": "pre",
@@ -3339,6 +3355,22 @@
    "temp_f": null
   },
   {
+   "game_id": "401917388",
+   "kickoff_utc": "2026-12-31T23:00Z",
+   "status": "pre",
+   "away": "UCI",
+   "home": "LBSU",
+   "away_name": "UC Irvine Anteaters",
+   "home_name": "Long Beach State Beach",
+   "away_score": "0",
+   "home_score": "0",
+   "neutral": false,
+   "conference_game": true,
+   "venue": "LBS Financial Credit Union Pyramid",
+   "weather": null,
+   "temp_f": null
+  },
+  {
    "game_id": "401913428",
    "kickoff_utc": "2026-12-31T23:00Z",
    "status": "pre",
@@ -3419,6 +3451,22 @@
    "temp_f": null
   },
   {
+   "game_id": "401913427",
+   "kickoff_utc": "2027-01-01T01:00Z",
+   "status": "pre",
+   "away": "UTU",
+   "home": "IDHO",
+   "away_name": "Utah Tech Trailblazers",
+   "home_name": "Idaho Vandals",
+   "away_score": "0",
+   "home_score": "0",
+   "neutral": false,
+   "conference_game": true,
+   "venue": "ICCU Arena",
+   "weather": null,
+   "temp_f": null
+  },
+  {
    "game_id": "401911711",
    "kickoff_utc": "2027-01-01T01:30Z",
    "status": "pre",
@@ -3447,54 +3495,6 @@
    "neutral": false,
    "conference_game": true,
    "venue": "Dale E. and Sarah Ann Fowler Events Center",
-   "weather": null,
-   "temp_f": null
-  },
-  {
-   "game_id": "401917388",
-   "kickoff_utc": "2027-01-01T02:00Z",
-   "status": "pre",
-   "away": "UCI",
-   "home": "LBSU",
-   "away_name": "UC Irvine Anteaters",
-   "home_name": "Long Beach State Beach",
-   "away_score": "0",
-   "home_score": "0",
-   "neutral": false,
-   "conference_game": true,
-   "venue": "LBS Financial Credit Union Pyramid",
-   "weather": null,
-   "temp_f": null
-  },
-  {
-   "game_id": "401913429",
-   "kickoff_utc": "2027-01-01T02:00Z",
-   "status": "pre",
-   "away": "PRST",
-   "home": "MTST",
-   "away_name": "Portland State Vikings",
-   "home_name": "Montana State Bobcats",
-   "away_score": "0",
-   "home_score": "0",
-   "neutral": false,
-   "conference_game": true,
-   "venue": "Worthington Arena",
-   "weather": null,
-   "temp_f": null
-  },
-  {
-   "game_id": "401913427",
-   "kickoff_utc": "2027-01-01T02:00Z",
-   "status": "pre",
-   "away": "UTU",
-   "home": "IDHO",
-   "away_name": "Utah Tech Trailblazers",
-   "home_name": "Idaho Vandals",
-   "away_score": "0",
-   "home_score": "0",
-   "neutral": false,
-   "conference_game": true,
-   "venue": "ICCU Arena",
    "weather": null,
    "temp_f": null
   },
