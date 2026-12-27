@@ -74,7 +74,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,16,DET,00-0033949,Joshua Dobbs,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ncp2use4rj3s9jgfppep",3044720
 2026,16,WAS,00-0033955,Jeremy McNichols,RB,RB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xcrgrtlk6ukrshtlnr5e",3127586
 2026,16,DET,00-0034270,Tyler Conklin,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3weqkxsrjw9y4lb16gv",3915486
-2026,16,DAL,00-0034272,Marquez Valdes-Scantling,WR,WR,TRC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xkdli55uvkkffiq6fwnu",3051738
+2026,16,DAL,00-0034272,Marquez Valdes-Scantling,WR,WR,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xkdli55uvkkffiq6fwnu",3051738
 2026,16,DEN,00-0034348,Courtland Sutton,WR,WR,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqwmqcrlrwmqcvfuguhs",3128429
 2026,16,PHI,00-0034351,Dallas Goedert,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bafepstxu7vvxb9v5vua",3121023
 2026,16,LV,00-0034365,Ian Thomas,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gvpwnq0mjefjlekgzxro",4045305
@@ -602,7 +602,7 @@ season,week,team,player_id,name,position,depth_chart_position,status,headshot,es
 2026,16,LAC,00-0040461,Luke Grimm,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/msl5b0uckldeci4bztpl",4433830
 2026,16,LAC,00-0040464,DJ Uiagalelei,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uxkbvrw5eu41udzsesnu",4429020
 2026,16,CLE,00-0040466,Raheim Sanders,RB,RB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",4601080
-2026,16,CLE,00-0040476,Ulysses Bentley IV,RB,RB,TRC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iw8g8cngrmp4ipcrdpwi",4426689
+2026,16,CLE,00-0040476,Ulysses Bentley IV,RB,RB,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iw8g8cngrmp4ipcrdpwi",4426689
 2026,16,LV,00-0040488,Carter Runyon,TE,TE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q8knlo3npxhjxiyyx4h6",5155825
 2026,16,MIN,00-0040494,Max Brosmer,QB,QB,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zipyso37qpwgbsjkvnnr",4573398
 2026,16,NYG,00-0040498,Dontae Fleming,WR,WR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z31bqmrgzn9t5wsqtqoy",4565297
