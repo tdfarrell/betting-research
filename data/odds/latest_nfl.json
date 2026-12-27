@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-27T19:15Z",
+ "pulled_utc": "2026-12-27T19:44Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -43,12 +43,12 @@
    "away_name": "Tampa Bay Buccaneers",
    "home_name": "Atlanta Falcons",
    "away_score": "20",
-   "home_score": "3",
+   "home_score": "6",
    "neutral": false,
    "conference_game": false,
    "venue": "Mercedes-Benz Stadium",
-   "weather": "12",
-   "temp_f": 40
+   "weather": "7",
+   "temp_f": 41
   },
   {
    "game_id": "401873150",
@@ -63,7 +63,7 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Hard Rock Stadium",
-   "weather": "12",
+   "weather": "7",
    "temp_f": 78
   },
   {
@@ -74,8 +74,8 @@
    "home": "NO",
    "away_name": "Arizona Cardinals",
    "home_name": "New Orleans Saints",
-   "away_score": "13",
-   "home_score": "14",
+   "away_score": "16",
+   "home_score": "21",
    "neutral": false,
    "conference_game": false,
    "venue": "Caesars Superdome",
@@ -91,12 +91,12 @@
    "away_name": "New England Patriots",
    "home_name": "New York Jets",
    "away_score": "0",
-   "home_score": "14",
+   "home_score": "17",
    "neutral": false,
    "conference_game": false,
    "venue": "MetLife Stadium",
    "weather": "7",
-   "temp_f": 45
+   "temp_f": 46
   },
   {
    "game_id": "401873144",
@@ -111,8 +111,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Acrisure Stadium",
-   "weather": "12",
-   "temp_f": 48
+   "weather": "7",
+   "temp_f": 46
   },
   {
    "game_id": "401873149",
@@ -123,12 +123,12 @@
    "away_name": "Cleveland Browns",
    "home_name": "Baltimore Ravens",
    "away_score": "6",
-   "home_score": "10",
+   "home_score": "13",
    "neutral": false,
    "conference_game": false,
    "venue": "M&T Bank Stadium",
-   "weather": "12",
-   "temp_f": 46
+   "weather": "7",
+   "temp_f": 44
   },
   {
    "game_id": "401873152",
@@ -148,7 +148,7 @@
    "home_spread": "-3",
    "home_spread_odds": "-107",
    "home_spread_open": "-1.5",
-   "home_ml": "-157",
+   "home_ml": "-158",
    "home_ml_open": "-125",
    "away_spread": "+3",
    "away_spread_odds": "-112",
