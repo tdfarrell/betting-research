@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-27T01:24Z",
+ "pulled_utc": "2026-12-27T01:44Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -548,8 +548,8 @@
    "away_ml": "OFF",
    "away_ml_open": "OFF",
    "total": 152.5,
-   "over_odds": "-115",
-   "under_odds": "-105",
+   "over_odds": "-109",
+   "under_odds": "-111",
    "total_open": "o152.5"
   },
   {

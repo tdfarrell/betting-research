@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-27T01:24Z",
+ "pulled_utc": "2026-12-27T01:44Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -10,12 +10,12 @@
    "home": "CMU",
    "away_name": "Marshall Thundering Herd",
    "home_name": "Central Michigan Chippewas",
-   "away_score": "38",
+   "away_score": "41",
    "home_score": "24",
    "neutral": true,
    "conference_game": false,
    "venue": "Hancock Whitney Stadium",
-   "weather": "38",
+   "weather": "35",
    "temp_f": 50
   },
   {
@@ -27,7 +27,7 @@
    "away_name": "Minnesota Golden Gophers",
    "home_name": "UCF Knights",
    "away_score": "3",
-   "home_score": "7",
+   "home_score": "10",
    "neutral": true,
    "conference_game": false,
    "venue": "Mountain America Stadium",
