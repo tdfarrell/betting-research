@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-28T02:59Z",
+ "pulled_utc": "2026-12-28T10:51Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -175,8 +175,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Swisher Gymnasium",
-   "weather": "Mostly sunny",
-   "temp_f": 58
+   "weather": "7",
+   "temp_f": 51
   },
   {
    "game_id": "401911269",
@@ -271,8 +271,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Joan Perry Brock Center",
-   "weather": "Partly sunny w/ showers",
-   "temp_f": 51
+   "weather": "12",
+   "temp_f": 40
   },
   {
    "game_id": "401917590",
@@ -306,14 +306,14 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-12.5",
-   "home_spread_odds": "-118",
+   "home_spread_odds": "-105",
    "home_spread_open": "-16.5",
-   "home_ml": "-980",
+   "home_ml": "-940",
    "home_ml_open": "-1040",
    "away_spread": "+12.5",
-   "away_spread_odds": "-102",
+   "away_spread_odds": "-115",
    "away_spread_open": "+16.5",
-   "away_ml": "+690",
+   "away_ml": "+660",
    "away_ml_open": "+730",
    "total": 144.5,
    "over_odds": "-113",
@@ -361,9 +361,9 @@
    "away_spread_open": "+33.5",
    "away_ml": "OFF",
    "away_ml_open": "OFF",
-   "total": 142.5,
-   "over_odds": "-109",
-   "under_odds": "-111",
+   "total": 141.5,
+   "over_odds": "-114",
+   "under_odds": "-106",
    "total_open": "o142.5"
   },
   {
@@ -391,9 +391,9 @@
    "away_spread_open": "+32.5",
    "away_ml": "OFF",
    "away_ml_open": "OFF",
-   "total": 147.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "total": 146.5,
+   "over_odds": "-109",
+   "under_odds": "-111",
    "total_open": "o148.5"
   },
   {
@@ -476,18 +476,18 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-37.5",
-   "home_spread_odds": "-104",
+   "home_spread_odds": "-116",
    "home_spread_open": "-36.5",
    "home_ml": "OFF",
    "home_ml_open": "OFF",
    "away_spread": "+37.5",
-   "away_spread_odds": "-116",
+   "away_spread_odds": "-104",
    "away_spread_open": "+36.5",
    "away_ml": "OFF",
    "away_ml_open": "OFF",
-   "total": 133.5,
-   "over_odds": "-107",
-   "under_odds": "-113",
+   "total": 132.5,
+   "over_odds": "-109",
+   "under_odds": "-111",
    "total_open": "o135.5"
   },
   {
@@ -625,8 +625,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Liberty Arena (IN)",
-   "weather": "Intermittent clouds",
-   "temp_f": 44
+   "weather": "33",
+   "temp_f": 35
   },
   {
    "game_id": "401922258",
@@ -644,18 +644,18 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-6.5",
-   "home_spread_odds": "-118",
+   "home_spread_odds": "OFF",
    "home_spread_open": "-8.5",
    "home_ml": "OFF",
    "home_ml_open": "OFF",
    "away_spread": "+6.5",
-   "away_spread_odds": "-103",
+   "away_spread_odds": "OFF",
    "away_spread_open": "+8.5",
    "away_ml": "OFF",
    "away_ml_open": "OFF",
    "total": 143.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "over_odds": "OFF",
+   "under_odds": "OFF",
    "total_open": "o142.5"
   },
   {
@@ -671,8 +671,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "F&M Bank Arena",
-   "weather": "Partly sunny",
-   "temp_f": 41
+   "weather": "7",
+   "temp_f": 39
   },
   {
    "game_id": "401906814",
@@ -690,18 +690,18 @@
    "weather": null,
    "temp_f": null,
    "home_spread": "-27.5",
-   "home_spread_odds": "-108",
+   "home_spread_odds": "-113",
    "home_spread_open": "-24.5",
    "home_ml": "OFF",
    "home_ml_open": "OFF",
    "away_spread": "+27.5",
-   "away_spread_odds": "-112",
+   "away_spread_odds": "-107",
    "away_spread_open": "+24.5",
    "away_ml": "OFF",
    "away_ml_open": "OFF",
    "total": 143.5,
-   "over_odds": "-105",
-   "under_odds": "-115",
+   "over_odds": "-106",
+   "under_odds": "-114",
    "total_open": "o144.5"
   },
   {
@@ -784,16 +784,16 @@
    "home_spread": "-14.5",
    "home_spread_odds": "-110",
    "home_spread_open": "-12.5",
-   "home_ml": "-1140",
+   "home_ml": "-1220",
    "home_ml_open": "-1040",
    "away_spread": "+14.5",
    "away_spread_odds": "-110",
    "away_spread_open": "+12.5",
-   "away_ml": "+780",
+   "away_ml": "+830",
    "away_ml_open": "+730",
    "total": 159.5,
-   "over_odds": "-108",
-   "under_odds": "-112",
+   "over_odds": "-105",
+   "under_odds": "-115",
    "total_open": "o160.5"
   },
   {
@@ -1237,8 +1237,8 @@
    "neutral": false,
    "conference_game": false,
    "venue": "Food City Center",
-   "weather": "Intermittent clouds",
-   "temp_f": 42
+   "weather": "Partly sunny w/ showers",
+   "temp_f": 43
   },
   {
    "game_id": "401928844",
@@ -1446,7 +1446,7 @@
    "conference_game": false,
    "venue": "Ted Grant Court",
    "weather": "Flurries",
-   "temp_f": 36
+   "temp_f": 37
   },
   {
    "game_id": "401911067",
@@ -1494,7 +1494,7 @@
    "conference_game": false,
    "venue": "Foster Pavilion",
    "weather": "Intermittent clouds",
-   "temp_f": 59
+   "temp_f": 57
   },
   {
    "game_id": "401906790",
@@ -1892,7 +1892,7 @@
    "conference_game": false,
    "venue": "The Pit",
    "weather": "Partly sunny",
-   "temp_f": 47
+   "temp_f": 46
   },
   {
    "game_id": "401929618",
@@ -1992,12 +1992,12 @@
    "home_spread": "-9.5",
    "home_spread_odds": "-108",
    "home_spread_open": "-9.5",
-   "home_ml": "-429",
+   "home_ml": "-447",
    "home_ml_open": "-429",
    "away_spread": "+9.5",
    "away_spread_odds": "-112",
    "away_spread_open": "+9.5",
-   "away_ml": "+337",
+   "away_ml": "+349",
    "away_ml_open": "+337",
    "total": 148.5,
    "over_odds": "-111",
@@ -2098,7 +2098,7 @@
    "conference_game": false,
    "venue": "Coleman Coliseum",
    "weather": "Mostly sunny",
-   "temp_f": 54
+   "temp_f": 55
   },
   {
    "game_id": "401925736",
@@ -2530,7 +2530,7 @@
    "conference_game": false,
    "venue": "Event Center",
    "weather": "Partly sunny",
-   "temp_f": 52
+   "temp_f": 50
   },
   {
    "game_id": "401920780",
@@ -3058,7 +3058,7 @@
    "conference_game": false,
    "venue": "Curry Arena",
    "weather": "Partly sunny",
-   "temp_f": 54
+   "temp_f": 52
   },
   {
    "game_id": "401917947",
@@ -3825,8 +3825,8 @@
    "neutral": false,
    "conference_game": true,
    "venue": "Joan Perry Brock Center",
-   "weather": null,
-   "temp_f": null
+   "weather": "Mostly cloudy",
+   "temp_f": 51
   },
   {
    "game_id": "401922527",
