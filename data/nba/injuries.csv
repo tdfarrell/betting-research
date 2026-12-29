@@ -1,7 +1,7 @@
 player_id,name,team,status,detail,date
 4397183,Aaron Wiggins,ATL,Out,"Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Lock",2026-12-28
 4873201,Asa Newell,ATL,Out,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L",2026-11-17
-2490149,CJ McCollum,ATL,Out,McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.,2026-12-28
+2490149,CJ McCollum,ATL,Out,"McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",2026-12-29
 4280151,Corey Kispert,ATL,Day-To-Day,Kispert (personal) is listed as questionable for Tuesday's game against Chicago.,2026-12-28
 5105571,Henri Veesaar,ATL,Out,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",2026-09-21
 4701230,Jalen Johnson,ATL,Out,"Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",2026-12-28
@@ -12,7 +12,8 @@ player_id,name,team,status,detail,date
 4433249,Moussa Diabate,CHA,Out,Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.,2026-12-28
 4396971,Naz Reid,CHA,Day-To-Day,Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.,2026-12-28
 4397189,Jalen Smith,CHI,Out,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",2026-12-27
-4278067,Nic Claxton,CHI,Day-To-Day,Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.,2026-12-28
+4278067,Nic Claxton,CHI,Day-To-Day,Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.,2026-12-29
+4066650,Zach Collins,CHI,Day-To-Day,Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.,2026-12-29
 4683747,Jaylon Tyson,CLE,Out,Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.,2026-12-23
 5106268,Nae'Qwan Tomlin,CLE,Out,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,2026-12-14
 4683688,Dereck Lively II,DAL,Out,Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.,2026-12-28
@@ -20,7 +21,7 @@ player_id,name,team,status,detail,date
 6442,Kyrie Irving,DAL,Out,Irving (left knee injury management) is out for Tuesday's game against the Heat.,2026-12-28
 4278078,P.J. Washington,DAL,Out,Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.,2026-12-28
 5106040,Tobi Lawal,DAL,Out,Lawal (ankle) has been ruled out for Tuesday's game against the Heat.,2026-12-28
-3936099,Derrick Jones Jr.,DEN,Day-To-Day,"Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",2026-12-29
+3936099,Derrick Jones Jr.,DEN,Day-To-Day,"Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",2026-12-29
 4066648,Rui Hachimura,DEN,Out,Hachimura (illness) is out for Monday's matchup with Minnesota.,2026-12-29
 4592427,Spencer Jones,DEN,Out,Jones (thumb) has been ruled out for Monday's game against the Timberwolves.,2026-12-28
 4698719,Trevon Brazile,DEN,Out,Brazile (thumb) has been ruled out for Monday's game against Minnesota.,2026-12-28
@@ -29,14 +30,14 @@ player_id,name,team,status,detail,date
 3908845,John Collins,DET,Day-To-Day,Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.,2026-12-28
 2990962,Taurean Prince,DET,Out,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,2026-12-27
 4397882,Tolu Smith,DET,Day-To-Day,Smith (knee) has been ruled out for Sunday's game against Portland.,2026-12-28
-3213,Al Horford,GS,Out,"Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",2026-12-28
+3213,Al Horford,GS,Day-To-Day,"Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",2026-12-29
 4066436,De'Anthony Melton,GS,Out,"Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",2026-12-28
-6589,Draymond Green,GS,Out,"Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",2026-12-28
+6589,Draymond Green,GS,Day-To-Day,"Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",2026-12-29
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-11
 3102531,Kristaps Porzingis,GS,Out,Porzingis announced on his social media that he's stepping away from basketball.,2026-11-06
 4432171,Moses Moody,GS,Out,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,2026-12-11
-3975,Stephen Curry,GS,Out,The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.,2026-12-29
-4897262,Will Richard,GS,Out,Richard won't return to Monday's game against the Suns due to lower back soreness.,2026-12-29
+3975,Stephen Curry,GS,Day-To-Day,The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.,2026-12-29
+4897262,Will Richard,GS,Day-To-Day,Richard won't return to Monday's game against the Suns due to lower back soreness.,2026-12-29
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-10-28
 5106060,Jarace Walker,IND,Day-To-Day,Walker (illness) is listed as questionable for Tuesday's game against the Clippers.,2026-12-28
 3149673,Pascal Siakam,IND,Day-To-Day,Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.,2026-12-28
@@ -61,7 +62,7 @@ player_id,name,team,status,detail,date
 3133628,Myles Turner,MIL,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-11-30
 4594268,Anthony Edwards,MIN,Out,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",2026-12-24
 4592492,Bones Hyland,MIN,Out,Hyland (right ankle sprain) is out for Monday's game against the Nuggets.,2026-12-28
-4432247,Jaylen Clark,MIN,Out,Clark (hamstring) has been ruled out for Monday's game at Denver.,2026-12-28
+4432247,Jaylen Clark,MIN,Day-To-Day,Clark (hamstring) has been ruled out for Monday's game at Denver.,2026-12-29
 5279133,Joan Beringer,MIN,Out,Beringer (knee) has been ruled out for Monday's game at Denver.,2026-12-28
 4433247,Jonathan Kuminga,MIN,Out,"Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",2026-12-28
 4432847,Terrence Shannon Jr.,MIN,Out,"Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",2026-12-28
