@@ -2941,3 +2941,5 @@ season,date,game_id,home,away,home_spread,total,home_score,away_score,provider
 2027,2026-12-27,401910204,GS,MIN,-1.5,229.5,105.0,104.0,Draft Kings
 2027,2026-12-27,401910205,LAC,PHI,11.5,221.5,117.0,119.0,Draft Kings
 2027,2026-12-27,401910206,LAL,MEM,-1.5,223.5,110.0,98.0,Draft Kings
+2027,2026-12-28,401910207,TOR,NO,-4.5,223.5,108.0,95.0,DraftKings
+2027,2026-12-28,401910208,BOS,CLE,-10.5,221.5,134.0,120.0,DraftKings
