@@ -29,8 +29,8 @@ player_id,name,team,status,detail,date
 4066436,De'Anthony Melton,GS,Out,Melton (knee) has been ruled out for Wednesday's game against the Rockets.,2026-12-30
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-11
 3975,Stephen Curry,GS,Out,Curry (knee) has been ruled out for Wednesday's game against Houston.,2026-12-30
-4897262,Will Richard,GS,Day-To-Day,Richard won't return to Monday's game against the Suns due to lower back soreness.,2026-12-29
-4433192,Tari Eason,HOU,Day-To-Day,Eason (thigh) is questionable for Tuesday's game against the Lakers.,2026-12-29
+4897262,Will Richard,GS,Day-To-Day,Richard (back) is listed as questionable for Wednesday's game against the Rockets.,2026-12-30
+4433192,Tari Eason,HOU,Out,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",2026-12-30
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-10-28
 4592829,Quenton Jackson,IND,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-04
 4396993,Tyrese Haliburton,IND,Out,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",2026-12-19
@@ -38,7 +38,6 @@ player_id,name,team,status,detail,date
 4396907,Darius Garland,LAC,Out,Garland (ankle) has been ruled out for Tuesday's game at Indiana.,2026-12-29
 4396818,Jordan Miller,LAC,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-08-26
 5113969,Cameron Carr,LAL,Out,Carr (hip) is out for Tuesday's game against the Rockets.,2026-12-29
-3945274,Luka Doncic,LAL,Day-To-Day,Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.,2026-12-29
 5105550,GG Jackson,MEM,Out,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approx,2026-11-17
 5231919,Karim Lopez,MEM,Out,Lopez (hamstring) has been ruled out for Monday's game at New Orleans.,2026-12-21
 4594326,Kris Murray,MEM,Out,Murray (back) has been ruled out for Tuesday's game against the Spurs.,2026-12-30
@@ -76,11 +75,9 @@ player_id,name,team,status,detail,date
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
 3917376,Jaylen Brown,PHI,Out,"Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",2026-12-29
 3059318,Joel Embiid,PHI,Day-To-Day,Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.,2026-12-29
-1966,LeBron James,PHI,Day-To-Day,James (back) is listed as questionable for Tuesday's game against the Kings.,2026-12-29
 3155526,Dillon Brooks,PHX,Out,"Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",2026-12-24
 5041953,Koa Peat,PHX,Out,"Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",2026-12-24
 4701232,Mark Williams,PHX,Out,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-09-11
-5105565,Donovan Clingan,POR,Day-To-Day,Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.,2026-12-29
 4914336,Shaedon Sharpe,POR,Out,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",2026-08-24
 4578893,Vit Krejci,POR,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",2026-11-11
 4066259,De'Aaron Fox,SA,Out,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",2026-12-14
