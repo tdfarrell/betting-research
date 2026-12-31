@@ -5,7 +5,7 @@ player_id,name,team,status,detail,date
 4701230,Jalen Johnson,ATL,Out,"Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",2026-12-28
 4712863,Mouhamed Gueye,ATL,Out,"Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",2026-12-28
 5279130,Nolan Traore,BKN,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-11-23
-4433188,Devin Carter,BOS,Out,"Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",2026-12-30
+4433188,Devin Carter,BOS,Day-To-Day,"Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",2026-12-31
 4395651,Coby White,CHA,Out,"White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",2026-12-29
 5061575,Kon Knueppel,CHA,Out,"Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",2026-12-29
 4397189,Jalen Smith,CHI,Out,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",2026-12-27
@@ -25,16 +25,16 @@ player_id,name,team,status,detail,date
 3908845,John Collins,DET,Out,"Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",2026-12-29
 2990962,Taurean Prince,DET,Out,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,2026-12-27
 5037878,Ugonna Onyenso,DET,Day-To-Day,Onyenso agreed to a two-way contract with the Pistons on Thursday.,2026-12-30
-6583,Anthony Davis,GS,Out,"Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",2026-12-29
+6583,Anthony Davis,GS,Day-To-Day,"Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",2026-12-31
+4709138,Brandin Podziemski,GS,Day-To-Day,"Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",2026-12-31
 4066436,De'Anthony Melton,GS,Out,Melton (knee) has been ruled out for Wednesday's game against the Rockets.,2026-12-30
-3134903,Gary Payton II,GS,Out,Payton (knee) is out for Wednesday's game against the Rockets.,2026-12-30
+3134903,Gary Payton II,GS,Day-To-Day,Payton (knee) is out for Wednesday's game against the Rockets.,2026-12-31
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-11
-3975,Stephen Curry,GS,Out,"Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a ""possibility"" that he could return for Saturday's game versus the Nets, Marc J. Spears of ",2026-12-31
-4871144,Alperen Sengun,HOU,Day-To-Day,Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.,2026-12-30
-2991230,Fred VanVleet,HOU,Out,VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.,2026-12-30
+3975,Stephen Curry,GS,Day-To-Day,"Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a ""possibility"" that he could return for Saturday's game versus the Nets, Marc J. Spears of ",2026-12-31
+2991230,Fred VanVleet,HOU,Day-To-Day,VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.,2026-12-31
 5105553,Julian Phillips,HOU,Day-To-Day,"Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",2026-12-30
-3202,Kevin Durant,HOU,Out,Durant (rest) is out for Wednesday's game against the Warriors.,2026-12-30
-4433192,Tari Eason,HOU,Out,"Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",2026-12-31
+3202,Kevin Durant,HOU,Day-To-Day,Durant (rest) is out for Wednesday's game against the Warriors.,2026-12-31
+4433192,Tari Eason,HOU,Day-To-Day,"Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",2026-12-31
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-10-28
 4592829,Quenton Jackson,IND,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-04
 4396993,Tyrese Haliburton,IND,Out,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",2026-12-19
@@ -61,8 +61,8 @@ player_id,name,team,status,detail,date
 5279133,Joan Beringer,MIN,Out,Beringer (knee) has been ruled out for Monday's game at Denver.,2026-12-28
 4433247,Jonathan Kuminga,MIN,Out,"Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",2026-12-28
 4432847,Terrence Shannon Jr.,MIN,Out,"Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",2026-12-28
-4278104,Michael Porter Jr.,NO,Out,Porter (illness) has been ruled out for Wednesday's game against the Pistons.,2026-12-30
-4397136,Saddiq Bey,NO,Out,Bey (illness) has been ruled out for Wednesday's game against Detroit.,2026-12-30
+4278104,Michael Porter Jr.,NO,Day-To-Day,Porter (illness) has been ruled out for Wednesday's game against the Pistons.,2026-12-31
+4397136,Saddiq Bey,NO,Day-To-Day,Bey (illness) has been ruled out for Wednesday's game against Detroit.,2026-12-31
 4431823,Miles McBride,NY,Out,"McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",2026-12-31
 5289900,Mohamed Diawara,NY,Out,Diawara (calf) has been ruled out for Wednesday's game against the Jazz.,2026-12-30
 4838721,Tyler Nickel,NY,Day-To-Day,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",2026-12-28
@@ -78,8 +78,9 @@ player_id,name,team,status,detail,date
 5214637,Noah Penda,ORL,Out,Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.,2026-12-30
 4432573,Paolo Banchero,ORL,Out,Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.,2026-12-28
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
-3059318,Joel Embiid,PHI,Out,"Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",2026-12-30
-1966,LeBron James,PHI,Out,"James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",2026-12-30
+3059318,Joel Embiid,PHI,Day-To-Day,"Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",2026-12-31
+1966,LeBron James,PHI,Day-To-Day,"James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",2026-12-31
+5124612,VJ Edgecombe,PHI,Day-To-Day,Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix.,2026-12-31
 3155526,Dillon Brooks,PHX,Out,Brooks (knee) is out for Wednesday's game against the 76ers.,2026-12-30
 5041953,Koa Peat,PHX,Out,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,2026-12-30
 4701232,Mark Williams,PHX,Out,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-09-11
@@ -95,12 +96,12 @@ player_id,name,team,status,detail,date
 3137259,Gabe Vincent,SAC,Out,Vincent (knee) is on the inactive list for Thursday's game against the Nets.,2026-12-31
 4594327,Keegan Murray,SAC,Out,Murray (ankle) is listed as questionable for Thursday's game against the Nets.,2026-12-31
 4395650,Leaky Black,SAC,Out,Black (foot) will remain on the inactive list for Thursday's game versus the Nets.,2026-12-31
-4395724,Immanuel Quickley,TOR,Out,"Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",2026-12-30
+4395724,Immanuel Quickley,TOR,Day-To-Day,"Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",2026-12-31
 6450,Kawhi Leonard,TOR,Out,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",2026-12-17
 4433134,Scottie Barnes,TOR,Out,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of",2026-12-28
 4431684,Trayce Jackson-Davis,TOR,Out,"Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",2026-12-27
 5041955,Darryn Peterson,UTAH,Out,Peterson (adductor) will be re-evaluated in one week.,2026-12-26
-4397077,Jaxson Hayes,UTAH,Out,Hayes (knee) has been ruled out for Wednesday's game against the Knicks.,2026-12-31
+4397077,Jaxson Hayes,UTAH,Day-To-Day,Hayes (knee) has been ruled out for Wednesday's game against the Knicks.,2026-12-31
 4432811,Josh Green,UTAH,Out,Green (ankle) was cleared to return to practice Saturday.,2026-12-26
 3102530,Jusuf Nurkic,UTAH,Out,Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.,2026-12-30
 6589,Draymond Green,WSH,Out,"Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",2026-12-30
@@ -111,4 +112,4 @@ player_id,name,team,status,detail,date
 5174563,Kyshawn George,WSH,Out,George (groin) has been ruled out for Wednesday's game against Toronto.,2026-12-30
 4432171,Moses Moody,WSH,Out,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",2026-12-29
 4997537,Tristan Vukcevic,WSH,Out,Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.,2026-12-27
-5144126,Will Riley,WSH,Out,Riley (migraine) has been ruled out for Wednesday's game at Toronto.,2026-12-30
+5144126,Will Riley,WSH,Day-To-Day,Riley (migraine) has been ruled out for Wednesday's game at Toronto.,2026-12-31
