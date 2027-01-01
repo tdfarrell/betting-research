@@ -1,6 +1,6 @@
 season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,practice_status
-2026,17,ARI,00-0032954,G,Isaac Seumalo,,,Did Not Participate In Practice
-2026,17,ARI,00-0033890,S,Budda Baker,,,Did Not Participate In Practice
+2026,17,ARI,00-0032954,G,Isaac Seumalo,,,Full Participation in Practice
+2026,17,ARI,00-0033890,S,Budda Baker,,,Full Participation in Practice
 2026,17,ARI,00-0034381,LB,Josh Sweat,,,Did Not Participate In Practice
 2026,17,ARI,00-0035378,S,Andrew Wingard,,,Limited Participation in Practice
 2026,17,ARI,00-0036267,T,Jedrick Wills,,,Limited Participation in Practice
@@ -8,18 +8,21 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,ARI,00-0039577,QB,Kedon Slovis,,,Did Not Participate In Practice
 2026,17,ARI,00-0040195,CB,Denzel Burke,,,Did Not Participate In Practice
 2026,17,ARI,00-0040645,LB,Cody Simon,,,Limited Participation in Practice
-2026,17,ARI,00-0041093,LB,Karson Sharar,,,Limited Participation in Practice
+2026,17,ARI,00-0041093,LB,Karson Sharar,,,Full Participation in Practice
 2026,17,ARI,00-0041370,S,Wydett Williams Jr.,,,Limited Participation in Practice
-2026,17,ATL,00-0031576,DE,Za'Darius Smith,,,Did Not Participate In Practice
+2026,17,ATL,00-0031576,DE,Za'Darius Smith,,,Limited Participation in Practice
 2026,17,ATL,00-0033793,C,Corey Levin,,,Did Not Participate In Practice
+2026,17,ATL,00-0035237,T,Jawaan Taylor,,,Did Not Participate In Practice
 2026,17,ATL,00-0036281,CB,C.J. Henderson,,,Full Participation in Practice
 2026,17,ATL,00-0036970,TE,Kyle Pitts,,,Limited Participation in Practice
-2026,17,ATL,00-0037238,WR,Drake London,,,Limited Participation in Practice
+2026,17,ATL,00-0037238,WR,Drake London,,,Full Participation in Practice
+2026,17,ATL,00-0037815,DE,Cameron Thomas,,,Limited Participation in Practice
 2026,17,ATL,00-0038542,RB,Bijan Robinson,,,Full Participation in Practice
 2026,17,ATL,00-0038628,S,DeMarcco Hellams,,,Limited Participation in Practice
-2026,17,ATL,00-0038980,DE,Zach Harrison,,,Limited Participation in Practice
+2026,17,ATL,00-0038980,DE,Zach Harrison,,,Did Not Participate In Practice
 2026,17,ATL,00-0039070,DT,Gervon Dexter Sr.,,,Did Not Participate In Practice
 2026,17,ATL,00-0040578,DE,James Pearce Jr.,,,Did Not Participate In Practice
+2026,17,ATL,00-0041066,LB,Kendal Daniels,,,Limited Participation in Practice
 2026,17,BAL,00-0026190,DT,Calais Campbell,,,Did Not Participate In Practice
 2026,17,BAL,00-0032965,T,Ronnie Stanley,Ankle,Out,Did Not Participate In Practice
 2026,17,BAL,00-0033281,CB,Marlon Humphrey,Stinger,Out,Did Not Participate In Practice
@@ -37,29 +40,33 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,BUF,00-0034827,WR,DJ Moore,,,Did Not Participate In Practice
 2026,17,BUF,00-0035689,TE,Dawson Knox,,,Did Not Participate In Practice
 2026,17,BUF,00-0036914,LB,Greg Rousseau,,,Limited Participation in Practice
-2026,17,BUF,00-0037254,LB,Terrel Bernard,,,Limited Participation in Practice
-2026,17,BUF,00-0038933,TE,Dalton Kincaid,,,Limited Participation in Practice
-2026,17,BUF,00-0039873,DT,DeWayne Carter,,,Limited Participation in Practice
-2026,17,BUF,00-0039879,LB,Javon Solomon,,,Limited Participation in Practice
-2026,17,BUF,00-0040132,DE,Landon Jackson,,,Full Participation in Practice
-2026,17,BUF,00-0040363,TE,Keleki Latu,,,Did Not Participate In Practice
+2026,17,BUF,00-0037254,LB,Terrel Bernard,,,Full Participation in Practice
+2026,17,BUF,00-0038933,TE,Dalton Kincaid,,,Did Not Participate In Practice
+2026,17,BUF,00-0039873,DT,DeWayne Carter,,,Did Not Participate In Practice
+2026,17,BUF,00-0039879,LB,Javon Solomon,,,Did Not Participate In Practice
+2026,17,BUF,00-0040132,DE,Landon Jackson,,,Limited Participation in Practice
+2026,17,BUF,00-0040363,TE,Keleki Latu,,,Limited Participation in Practice
 2026,17,BUF,00-0040724,DE,T.J. Sanders,,,Full Participation in Practice
 2026,17,BUF,00-0041091,DE,Zane Durant,,,Full Participation in Practice
-2026,17,CAR,00-0031610,TE,Darren Waller,,,Limited Participation in Practice
+2026,17,CAR,00-0031610,TE,Darren Waller,,,Did Not Participate In Practice
 2026,17,CAR,00-0036417,G,Damien Lewis,,,Did Not Participate In Practice
-2026,17,CAR,00-0036555,RB,Chuba Hubbard,,,Did Not Participate In Practice
+2026,17,CAR,00-0036555,RB,Chuba Hubbard,,,Full Participation in Practice
+2026,17,CAR,00-0036934,LB,Jaelan Phillips,,,Limited Participation in Practice
 2026,17,CAR,00-0036944,CB,Jaycee Horn,,,Limited Participation in Practice
 2026,17,CAR,00-0037007,LB,Patrick Jones II,,,Limited Participation in Practice
+2026,17,CAR,00-0037244,LB,Devin Lloyd,,,Limited Participation in Practice
 2026,17,CAR,00-0039150,QB,Bryce Young,,,Full Participation in Practice
 2026,17,CAR,00-0040541,G,Torricelli Simpkins III,,,Limited Participation in Practice
+2026,17,CHI,00-0035357,S,Cam Lewis,,,Did Not Participate In Practice
+2026,17,CHI,00-0035588,C,Garrett Bradbury,,,Limited Participation in Practice
 2026,17,CHI,00-0036258,G,Jonah Jackson,,,Did Not Participate In Practice
-2026,17,CHI,00-0036292,CB,Jaylon Johnson,,,Did Not Participate In Practice
+2026,17,CHI,00-0036292,CB,Jaylon Johnson,,,Full Participation in Practice
 2026,17,CHI,00-0036870,LB,Buddy Johnson,,,Did Not Participate In Practice
 2026,17,CHI,00-0038111,CB,Kyler Gordon,,,Did Not Participate In Practice
 2026,17,CHI,00-0038136,S,Coby Bryant,,,Full Participation in Practice
 2026,17,CHI,00-0038440,RB,Zavier Scott,,,Full Participation in Practice
 2026,17,CHI,00-0038568,CB,Clark Phillips III,,,Limited Participation in Practice
-2026,17,CHI,00-0038932,T,Darnell Wright,,,Limited Participation in Practice
+2026,17,CHI,00-0038932,T,Darnell Wright,,,Did Not Participate In Practice
 2026,17,CHI,00-0040236,RB,Kyle Monangai,,,Did Not Participate In Practice
 2026,17,CHI,00-0041538,S,Dillon Thieneman,,,Limited Participation in Practice
 2026,17,CHI,00-0041558,TE,Sam Roush,,,Did Not Participate In Practice
@@ -76,143 +83,170 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,CIN,00-0041069,WR,Colbie Young,,,Full Participation in Practice
 2026,17,CLE,00-0035234,T,Tytus Howard,,,Limited Participation in Practice
 2026,17,CLE,00-0035526,C,Elgton Jenkins,,,Limited Participation in Practice
-2026,17,CLE,00-0035680,LB,Quincy Williams,,,Limited Participation in Practice
-2026,17,CLE,00-0036282,S,Grant Delpit,,,Did Not Participate In Practice
+2026,17,CLE,00-0035680,LB,Quincy Williams,,,Full Participation in Practice
+2026,17,CLE,00-0036282,S,Grant Delpit,,,Limited Participation in Practice
 2026,17,CLE,00-0036974,CB,Tyson Campbell,,,Did Not Participate In Practice
-2026,17,CLE,00-0038715,S,Ronnie Hickman Jr.,,,Did Not Participate In Practice
+2026,17,CLE,00-0038565,CB,Mekhi Blackmon,,,Limited Participation in Practice
+2026,17,CLE,00-0038715,S,Ronnie Hickman Jr.,,,Limited Participation in Practice
 2026,17,CLE,00-0039417,CB,Myles Harden,,,Limited Participation in Practice
 2026,17,CLE,00-0039852,DE,Jared Verse,,,Limited Participation in Practice
 2026,17,CLE,00-0039895,DT,Mike Hall Jr.,,,Full Participation in Practice
-2026,17,CLE,00-0040685,DT,Mason Graham,,,Did Not Participate In Practice
+2026,17,CLE,00-0040685,DT,Mason Graham,,,Limited Participation in Practice
+2026,17,CLE,00-0041037,WR,Denzel Boston,,,Limited Participation in Practice
 2026,17,CLE,00-0041471,S,Emmanuel McNeil-Warren,,,Limited Participation in Practice
 2026,17,DAL,00-0033877,S,Malik Hooker,,,Limited Participation in Practice
 2026,17,DAL,00-0035718,DT,Quinnen Williams,,,Limited Participation in Practice
 2026,17,DAL,00-0036358,WR,CeeDee Lamb,,,Did Not Participate In Practice
-2026,17,DAL,00-0037120,RB,Tyler Goodson,,,Limited Participation in Practice
+2026,17,DAL,00-0037120,RB,Tyler Goodson,,,Did Not Participate In Practice
 2026,17,DAL,00-0037243,G,Tyler Smith,,,Full Participation in Practice
-2026,17,DAL,00-0037270,DE,Otito Ogbonnia,,,Limited Participation in Practice
-2026,17,DAL,00-0037310,LB,James Houston,,,Did Not Participate In Practice
+2026,17,DAL,00-0037270,DE,Otito Ogbonnia,,,Did Not Participate In Practice
+2026,17,DAL,00-0037310,LB,James Houston,,,Full Participation in Practice
 2026,17,DAL,00-0038547,TE,Luke Schoonmaker,,,Did Not Participate In Practice
+2026,17,DAL,00-0038624,CB,Ameer Speed,,,Did Not Participate In Practice
 2026,17,DAL,00-0039062,WR,Jonathan Mingo,,,Did Not Participate In Practice
 2026,17,DAL,00-0039341,T,Tyler Guyton,,,Limited Participation in Practice
-2026,17,DAL,00-0039352,LB,Marist Liufau,,,Did Not Participate In Practice
+2026,17,DAL,00-0039352,LB,Marist Liufau,,,Full Participation in Practice
 2026,17,DAL,00-0040008,CB,Shavon Revel Jr.,,,Did Not Participate In Practice
 2026,17,DAL,00-0040872,LB,Jaishawn Barham,,,Full Participation in Practice
 2026,17,DEN,00-0031898,LB,Alex Singleton,,,Did Not Participate In Practice
 2026,17,DEN,00-0034847,T,Mike McGlinchey,,,Full Participation in Practice
-2026,17,DEN,00-0035248,DE,Zach Allen,,,Limited Participation in Practice
+2026,17,DEN,00-0035248,DE,Zach Allen,,,Full Participation in Practice
 2026,17,DEN,00-0036952,LB,Jonathon Cooper,,,Limited Participation in Practice
 2026,17,DEN,00-0039438,G,Nick Gargiulo,,,Limited Participation in Practice
 2026,17,DEN,00-0039568,T,Frank Crum,,,Full Participation in Practice
 2026,17,DEN,00-0040153,DE,Sai'vion Jones,,,Full Participation in Practice
 2026,17,DET,00-0029316,T,Kelvin Beachum,,,Did Not Participate In Practice
 2026,17,DET,00-0029963,T,Chris Hubbard,,,Did Not Participate In Practice
+2026,17,DET,00-0036335,DE,DJ Wonnum,,,Limited Participation in Practice
 2026,17,DET,00-0036905,T,Larry Borom,,,Limited Participation in Practice
 2026,17,DET,00-0036963,WR,Amon-Ra St. Brown,,,Full Participation in Practice
 2026,17,DET,00-0037197,RB,Isiah Pacheco,,,Full Participation in Practice
 2026,17,DET,00-0037289,LB,Malcolm Rodriguez,,,Full Participation in Practice
-2026,17,DET,00-0037414,T,Devin Cochran,,,Limited Participation in Practice
+2026,17,DET,00-0037414,T,Devin Cochran,,,Full Participation in Practice
 2026,17,DET,00-0037667,S,Kerby Joseph,,,Did Not Participate In Practice
+2026,17,DET,00-0039139,RB,Jahmyr Gibbs,,,Did Not Participate In Practice
 2026,17,DET,00-0039141,S,Brian Branch,,,Did Not Participate In Practice
-2026,17,DET,00-0039172,K,Jake Bates,,,Did Not Participate In Practice
+2026,17,DET,00-0039172,K,Jake Bates,,,Full Participation in Practice
 2026,17,DET,00-0039362,T,Giovanni Manu,,,Full Participation in Practice
-2026,17,DET,00-0039364,RB,Sione Vaki,,,Did Not Participate In Practice
+2026,17,DET,00-0039364,RB,Sione Vaki,,,Limited Participation in Practice
 2026,17,DET,00-0039660,S,Thomas Harper,,,Did Not Participate In Practice
 2026,17,DET,00-0039862,CB,Ennis Rakestraw Jr.,,,Full Participation in Practice
-2026,17,DET,00-0041439,T,Blake Miller,,,Limited Participation in Practice
-2026,17,IND,00-0034573,CB,Charvarius Ward,,,Did Not Participate In Practice
+2026,17,DET,00-0041439,T,Blake Miller,,,Full Participation in Practice
+2026,17,GB,00-0029592,G,Kevin Zeitler,,,Limited Participation in Practice
+2026,17,GB,00-0035700,RB,Josh Jacobs,,,Did Not Participate In Practice
+2026,17,GB,00-0039831,CB,Kamal Hadden,,,Did Not Participate In Practice
+2026,17,GB,00-0041470,CB,Brandon Cisse,,,Did Not Participate In Practice
+2026,17,HOU,00-0034836,T,Braden Smith,,,Full Participation in Practice
+2026,17,HOU,00-0036883,DT,Tommy Togiai,,,Did Not Participate In Practice
+2026,17,HOU,00-0036981,DT,Christian Barmore,,,Limited Participation in Practice
+2026,17,HOU,00-0038127,DE,Logan Hall,,,Limited Participation in Practice
+2026,17,HOU,00-0038131,G,Ed Ingram,,,Did Not Participate In Practice
+2026,17,HOU,00-0038519,WR,Nikko Remigio,,,Did Not Participate In Practice
+2026,17,HOU,00-0038599,LB,Henry To'oTo'o,,,Did Not Participate In Practice
+2026,17,HOU,00-0038977,WR,Tank Dell,,,Did Not Participate In Practice
+2026,17,HOU,00-0040583,RB,Woody Marks,,,Did Not Participate In Practice
+2026,17,HOU,00-0041472,TE,Marlin Klein,,,Full Participation in Practice
+2026,17,IND,00-0034573,CB,Charvarius Ward,,,Full Participation in Practice
 2026,17,IND,00-0036298,LB,Akeem Davis-Gaither,,,Full Participation in Practice
 2026,17,IND,00-0037292,TE,Andrew Ogletree,,,Full Participation in Practice
 2026,17,IND,00-0037757,T,Bernhard Raimann,,,Did Not Participate In Practice
-2026,17,IND,00-0039744,C,Tanor Bortolini,,,Did Not Participate In Practice
+2026,17,IND,00-0039744,C,Tanor Bortolini,,,Full Participation in Practice
 2026,17,IND,00-0039816,WR,Anthony Gould,,,Full Participation in Practice
 2026,17,IND,00-0040139,CB,Justin Walley,,,Full Participation in Practice
 2026,17,IND,00-0040207,DT,Tim Smith,,,Full Participation in Practice
-2026,17,IND,00-0040744,DE,Jaylahn Tuimoloau,,,Did Not Participate In Practice
-2026,17,JAX,00-0034675,S,Jessie Bates,,,Limited Participation in Practice
+2026,17,IND,00-0040744,DE,Jaylahn Tuimoloau,,,Full Participation in Practice
+2026,17,JAX,00-0034675,S,Jessie Bates,Concussion,Questionable,Limited Participation in Practice
+2026,17,JAX,00-0035112,G,Patrick Mekari,,,Did Not Participate In Practice
 2026,17,JAX,00-0038118,G,Daniel Faalele,,,Limited Participation in Practice
-2026,17,JAX,00-0038570,LB,Ventrell Miller,,,Limited Participation in Practice
+2026,17,JAX,00-0038570,LB,Ventrell Miller,Knee,Questionable,Limited Participation in Practice
 2026,17,JAX,00-0038596,S,Antonio Johnson,,,Limited Participation in Practice
 2026,17,JAX,00-0038606,WR,Parker Washington,,,Full Participation in Practice
 2026,17,JAX,00-0038611,RB,Chris Rodriguez Jr.,,,Full Participation in Practice
-2026,17,JAX,00-0039893,WR,Brian Thomas Jr.,,,Did Not Participate In Practice
-2026,17,JAX,00-0040146,G,Wyatt Milum,,,Did Not Participate In Practice
-2026,17,JAX,00-0040238,RB,LeQuint Allen Jr.,,,Limited Participation in Practice
-2026,17,JAX,00-0040718,CB,Travis Hunter,,,Limited Participation in Practice
+2026,17,JAX,00-0039893,WR,Brian Thomas Jr.,Hamstring,Out,Did Not Participate In Practice
+2026,17,JAX,00-0040146,G,Wyatt Milum,Ankle,Out,Did Not Participate In Practice
+2026,17,JAX,00-0040238,RB,LeQuint Allen Jr.,Shoulder,Questionable,Limited Participation in Practice
+2026,17,JAX,00-0040718,CB,Travis Hunter,Thumb,Questionable,Limited Participation in Practice
 2026,17,JAX,00-0041100,WR,Josh Cameron,,,Limited Participation in Practice
-2026,17,JAX,00-0041122,DE,Zach Durfee,,,Full Participation in Practice
+2026,17,JAX,00-0041122,DE,Zach Durfee,Oblique,Out,Full Participation in Practice
 2026,17,JAX,00-0041503,TE,Nate Boerkircher,,,Did Not Participate In Practice
 2026,17,KC,00-0033873,QB,Patrick Mahomes,,,Full Participation in Practice
-2026,17,KC,00-0036374,CB,L'Jarius Sneed,,,Limited Participation in Practice
+2026,17,KC,00-0036374,CB,L'Jarius Sneed,Knee,Questionable,Limited Participation in Practice
 2026,17,KC,00-0036623,C,Creed Humphrey,,,Full Participation in Practice
 2026,17,KC,00-0036660,G,Trey Smith,,,Full Participation in Practice
 2026,17,KC,00-0036945,QB,Justin Fields,,,Full Participation in Practice
 2026,17,KC,00-0037807,G,Joshua Ezeudu,,,Full Participation in Practice
-2026,17,KC,00-0039006,DE,Felix Anudike-Uzomah,,,Did Not Participate In Practice
+2026,17,KC,00-0039006,DE,Felix Anudike-Uzomah,Elbow,Out,Did Not Participate In Practice
 2026,17,KC,00-0039067,WR,Rashee Rice,,,Full Participation in Practice
-2026,17,KC,00-0039894,WR,Xavier Worthy,,,Did Not Participate In Practice
+2026,17,KC,00-0039894,WR,Xavier Worthy,Shoulder,Out,Did Not Participate In Practice
 2026,17,KC,00-0040072,LB,Jeffrey Bassa,,,Full Participation in Practice
-2026,17,KC,00-0040748,DT,Omarr Norman-Lott,,,Limited Participation in Practice
+2026,17,KC,00-0040748,DT,Omarr Norman-Lott,Knee,Out,Limited Participation in Practice
 2026,17,KC,00-0040890,WR,Cyrus Allen,,,Full Participation in Practice
-2026,17,KC,00-0041497,CB,Jadon Canady,,,Did Not Participate In Practice
+2026,17,KC,00-0041497,CB,Jadon Canady,Shoulder,Out,Did Not Participate In Practice
+2026,17,KC,00-0041501,DE,R Mason Thomas,Ankle,Questionable,Limited Participation in Practice
 2026,17,LA,00-0026498,QB,Matthew Stafford,,,Full Participation in Practice
-2026,17,LA,00-0030097,T,David Quessenberry,,,Limited Participation in Practice
+2026,17,LA,00-0030097,T,David Quessenberry,,,Full Participation in Practice
 2026,17,LA,00-0031381,WR,Davante Adams,,,Did Not Participate In Practice
-2026,17,LA,00-0031388,DT,Aaron Donald,,,Did Not Participate In Practice
+2026,17,LA,00-0031388,DT,Aaron Donald,,,Full Participation in Practice
 2026,17,LA,00-0033868,LB,Myles Garrett,,,Did Not Participate In Practice
-2026,17,LA,00-0036244,TE,Colby Parkinson,,,Limited Participation in Practice
+2026,17,LA,00-0036244,TE,Colby Parkinson,,,Did Not Participate In Practice
 2026,17,LA,00-0039151,CB,Emmanuel Forbes,,,Limited Participation in Practice
 2026,17,LA,00-0039774,LB,Omar Speights,,,Did Not Participate In Practice
-2026,17,LAC,00-0030294,S,Tony Jefferson,,,Did Not Participate In Practice
-2026,17,LAC,00-0031040,DE,Khalil Mack,,,Did Not Participate In Practice
-2026,17,LAC,00-0033546,DT,Dalvin Tomlinson,,,Did Not Participate In Practice
-2026,17,LAC,00-0033885,TE,David Njoku,,,Did Not Participate In Practice
+2026,17,LAC,00-0030294,S,Tony Jefferson,,,Full Participation in Practice
+2026,17,LAC,00-0031040,DE,Khalil Mack,,,Full Participation in Practice
+2026,17,LAC,00-0033546,DT,Dalvin Tomlinson,,,Full Participation in Practice
+2026,17,LAC,00-0033885,TE,David Njoku,,,Full Participation in Practice
 2026,17,LAC,00-0036181,DT,Teair Tart,,,Did Not Participate In Practice
-2026,17,LAC,00-0037320,CB,Deane Leonard,,,Limited Participation in Practice
-2026,17,LAC,00-0038553,LB,Daiyan Henley,,,Did Not Participate In Practice
-2026,17,LAC,00-0040727,WR,Tre Harris,,,Limited Participation in Practice
-2026,17,LAC,00-0041387,T,Isaiah World,,,Limited Participation in Practice
+2026,17,LAC,00-0037320,CB,Deane Leonard,Groin,Questionable,Full Participation in Practice
+2026,17,LAC,00-0038553,LB,Daiyan Henley,Knee,Out,Did Not Participate In Practice
+2026,17,LAC,00-0040727,WR,Tre Harris,Back,Questionable,Limited Participation in Practice
+2026,17,LAC,00-0041387,T,Isaiah World,Knee,Out,Limited Participation in Practice
+2026,17,LV,00-0033381,DT,Adam Butler,,,Limited Participation in Practice
 2026,17,LV,00-0034275,DT,Folorunso Fatukasi,,,Did Not Participate In Practice
 2026,17,LV,00-0034365,TE,Ian Thomas,,,Did Not Participate In Practice
 2026,17,LV,00-0034376,CB,Taron Johnson,,,Did Not Participate In Practice
-2026,17,LV,00-0034973,DE,Maxx Crosby,,,Did Not Participate In Practice
+2026,17,LV,00-0034973,DE,Maxx Crosby,,,Limited Participation in Practice
 2026,17,LV,00-0036293,S,Jeremy Chinn,,,Limited Participation in Practice
-2026,17,LV,00-0037291,WR,Jalen Nailor,,,Did Not Participate In Practice
+2026,17,LV,00-0037291,WR,Jalen Nailor,,,Full Participation in Practice
 2026,17,LV,00-0040878,RB,Mike Washington Jr.,,,Did Not Participate In Practice
 2026,17,LV,00-0041534,DT,Tim Keenan III,,,Full Participation in Practice
-2026,17,MIA,00-0036387,WR,Jalen Reagor,,,Limited Participation in Practice
+2026,17,MIA,00-0036387,WR,Jalen Reagor,,,Full Participation in Practice
 2026,17,MIA,00-0036409,LB,Jordyn Brooks,,,Did Not Participate In Practice
-2026,17,MIA,00-0036677,S,Zayne Anderson,,,Limited Participation in Practice
-2026,17,MIA,00-0039156,CB,Julius Brents,,,Limited Participation in Practice
+2026,17,MIA,00-0036677,S,Zayne Anderson,,,Full Participation in Practice
+2026,17,MIA,00-0039156,CB,Julius Brents,,,Full Participation in Practice
 2026,17,MIA,00-0039832,T,Jarrett Kingston,,,Did Not Participate In Practice
-2026,17,MIA,00-0040066,LB,Jackson Woodard,,,Limited Participation in Practice
-2026,17,MIA,00-0040182,S,Dante Trader Jr.,,,Limited Participation in Practice
-2026,17,MIA,00-0040198,RB,Ollie Gordon II,,,Limited Participation in Practice
-2026,17,MIA,00-0040742,G,Jonah Savaiinaea,,,Limited Participation in Practice
-2026,17,MIA,00-0041522,LB,Jacob Rodriguez,,,Limited Participation in Practice
+2026,17,MIA,00-0040066,LB,Jackson Woodard,,,Full Participation in Practice
+2026,17,MIA,00-0040182,S,Dante Trader Jr.,,,Full Participation in Practice
+2026,17,MIA,00-0040198,RB,Ollie Gordon II,,,Full Participation in Practice
+2026,17,MIA,00-0040742,G,Jonah Savaiinaea,,,Full Participation in Practice
+2026,17,MIA,00-0041522,LB,Jacob Rodriguez,,,Full Participation in Practice
 2026,17,MIA,00-0041528,S,Michael Taaffe,,,Did Not Participate In Practice
 2026,17,MIN,00-0031360,LB,Kyle Van Noy,,,Did Not Participate In Practice
 2026,17,MIN,00-0035249,TE,Josh Oliver,,,Full Participation in Practice
 2026,17,MIN,00-0035795,CB,James Pierre,,,Full Participation in Practice
+2026,17,MIN,00-0036347,C,Blake Brandel,,,Did Not Participate In Practice
 2026,17,MIN,00-0036425,RB,DeeJay Dallas,,,Limited Participation in Practice
-2026,17,MIN,00-0037404,T,Ryan Van Demark,,,Did Not Participate In Practice
-2026,17,MIN,00-0038778,DT,Jalen Redmond,,,Did Not Participate In Practice
+2026,17,MIN,00-0036616,T,Christian Darrisaw,,,Limited Participation in Practice
+2026,17,MIN,00-0037404,T,Ryan Van Demark,,,Limited Participation in Practice
+2026,17,MIN,00-0038778,DT,Jalen Redmond,,,Limited Participation in Practice
 2026,17,MIN,00-0039718,LB,Bo Richter,,,Full Participation in Practice
 2026,17,MIN,00-0039754,TE,Devin Culp,,,Full Participation in Practice
 2026,17,MIN,00-0040173,DT,Tyrion Ingram-Dawkins,,,Limited Participation in Practice
-2026,17,MIN,00-0040507,CB,Zemaiah Vaughn,,,Did Not Participate In Practice
-2026,17,MIN,00-0041033,DT,Caleb Banks,,,Did Not Participate In Practice
+2026,17,MIN,00-0040507,CB,Zemaiah Vaughn,,,Limited Participation in Practice
+2026,17,MIN,00-0041033,DT,Caleb Banks,,,Full Participation in Practice
 2026,17,NE,00-0031330,T,Morgan Moses,,,Limited Participation in Practice
 2026,17,NE,00-0036813,LB,Christian Elliss,,,Did Not Participate In Practice
-2026,17,NE,00-0036875,RB,Rhamondre Stevenson,,,Limited Participation in Practice
+2026,17,NE,00-0036875,RB,Rhamondre Stevenson,,,Did Not Participate In Practice
 2026,17,NE,00-0038476,QB,Tommy DeVito,,,Limited Participation in Practice
+2026,17,NE,00-0038653,DT,Cory Durden,,,Limited Participation in Practice
 2026,17,NE,00-0039770,CB,Charles Woods,,,Full Participation in Practice
 2026,17,NE,00-0039829,LB,Darius Muasau,,,Did Not Participate In Practice
 2026,17,NE,00-0039851,QB,Drake Maye,,,Did Not Participate In Practice
+2026,17,NE,00-0040131,WR,Kyle Williams,,,Limited Participation in Practice
+2026,17,NE,00-0040371,DT,Eric Gregory,,,Limited Participation in Practice
 2026,17,NE,00-0040734,RB,TreVeyon Henderson,,,Did Not Participate In Practice
 2026,17,NE,00-0041109,LB,Namdi Obiazor,,,Did Not Participate In Practice
 2026,17,NE,00-0041455,LB,Erick Hunter,,,Limited Participation in Practice
-2026,17,NO,00-0033906,RB,Alvin Kamara,,,Did Not Participate In Practice
+2026,17,NO,00-0033906,RB,Alvin Kamara,,,Full Participation in Practice
 2026,17,NO,00-0035668,G,David Edwards,,,Limited Participation in Practice
 2026,17,NO,00-0036193,LB,Anfernee Jennings,,,Limited Participation in Practice
 2026,17,NO,00-0039373,RB,Audric Estime,,,Did Not Participate In Practice
@@ -220,12 +254,12 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,NO,00-0041099,WR,Barion Brown,,,Limited Participation in Practice
 2026,17,NYG,00-0031484,TE,Chris Manhertz,,,Full Participation in Practice
 2026,17,NYG,00-0032424,DT,DJ Reader,,,Full Participation in Practice
-2026,17,NYG,00-0033907,DE,Dawuane Smoot,,,Limited Participation in Practice
-2026,17,NYG,00-0034248,S,Elijah Campbell,,,Full Participation in Practice
-2026,17,NYG,00-0036246,G,Jon Runyan,,,Full Participation in Practice
-2026,17,NYG,00-0036309,WR,Darnell Mooney,,,Full Participation in Practice
-2026,17,NYG,00-0036937,CB,Paulson Adebo,,,Did Not Participate In Practice
-2026,17,NYG,00-0036996,CB,Greg Newsome II,,,Full Participation in Practice
+2026,17,NYG,00-0033907,DE,Dawuane Smoot,,,Did Not Participate In Practice
+2026,17,NYG,00-0034248,S,Elijah Campbell,,,Did Not Participate In Practice
+2026,17,NYG,00-0036246,G,Jon Runyan,,,Limited Participation in Practice
+2026,17,NYG,00-0036309,WR,Darnell Mooney,,,Limited Participation in Practice
+2026,17,NYG,00-0036937,CB,Paulson Adebo,,,Limited Participation in Practice
+2026,17,NYG,00-0036996,CB,Greg Newsome II,,,Limited Participation in Practice
 2026,17,NYG,00-0039000,CB,Deonte Banks,,,Limited Participation in Practice
 2026,17,NYG,00-0039861,S,Tyler Nubin,,,Full Participation in Practice
 2026,17,NYG,00-0039923,QB,J.J. McCarthy,,,Did Not Participate In Practice
@@ -233,7 +267,7 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,NYG,00-0041505,T,Francis Mauigoa,,,Did Not Participate In Practice
 2026,17,NYG,00-0041509,LB,Arvell Reese,,,Full Participation in Practice
 2026,17,NYJ,00-0030565,QB,Geno Smith,,,Limited Participation in Practice
-2026,17,NYJ,00-0036622,C,Josh Myers,,,Limited Participation in Practice
+2026,17,NYJ,00-0036622,C,Josh Myers,,,Full Participation in Practice
 2026,17,NYJ,00-0037255,G,Dylan Parham,,,Limited Participation in Practice
 2026,17,NYJ,00-0040196,DE,Tyler Baron,,,Full Participation in Practice
 2026,17,PHI,00-0032580,CB,Jonathan Jones,,,Limited Participation in Practice
@@ -241,56 +275,61 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,PHI,00-0033787,K,Jake Elliott,,,Full Participation in Practice
 2026,17,PHI,00-0034429,T,Jordan Mailata,,,Did Not Participate In Practice
 2026,17,PHI,00-0034993,S,Marcus Epps,,,Did Not Participate In Practice
+2026,17,PHI,00-0036265,RB,AJ Dillon,,,Full Participation in Practice
 2026,17,PHI,00-0036912,WR,DeVonta Smith,,,Did Not Participate In Practice
 2026,17,PHI,00-0037002,G,Landon Dickerson,,,Limited Participation in Practice
-2026,17,PHI,00-0037079,CB,Riq Woolen,,,Limited Participation in Practice
-2026,17,PHI,00-0038386,DT,Jalen Carter,,,Did Not Participate In Practice
-2026,17,PHI,00-0038412,DT,Moro Ojomo,,,Did Not Participate In Practice
-2026,17,PHI,00-0039001,G,Tyler Steen,,,Limited Participation in Practice
+2026,17,PHI,00-0037079,CB,Riq Woolen,,,Full Participation in Practice
+2026,17,PHI,00-0037312,LB,Chance Campbell,,,Full Participation in Practice
+2026,17,PHI,00-0038386,DT,Jalen Carter,,,Limited Participation in Practice
+2026,17,PHI,00-0038412,DT,Moro Ojomo,,,Limited Participation in Practice
+2026,17,PHI,00-0039001,G,Tyler Steen,,,Full Participation in Practice
 2026,17,PHI,00-0039013,LB,Nolan Smith,,,Limited Participation in Practice
 2026,17,PHI,00-0039746,RB,Will Shipley,,,Did Not Participate In Practice
 2026,17,PHI,00-0039888,CB,Quinyon Mitchell,,,Did Not Participate In Practice
-2026,17,PHI,00-0040024,WR,Darius Cooper,,,Did Not Participate In Practice
+2026,17,PHI,00-0040024,WR,Darius Cooper,,,Limited Participation in Practice
 2026,17,PHI,00-0040587,C,Drew Kendall,,,Full Participation in Practice
-2026,17,PHI,00-0040708,LB,Jihaad Campbell,,,Limited Participation in Practice
-2026,17,PIT,00-0027969,DT,Cameron Heyward,,,Did Not Participate In Practice
-2026,17,PIT,00-0031136,K,Chris Boswell,,,Did Not Participate In Practice
-2026,17,PIT,00-0033055,CB,Jalen Ramsey,,,Did Not Participate In Practice
+2026,17,PHI,00-0040708,LB,Jihaad Campbell,,,Full Participation in Practice
+2026,17,PHI,00-0040908,LB,Keyshawn James-Newby,,,Full Participation in Practice
+2026,17,PIT,00-0027969,DT,Cameron Heyward,,,Limited Participation in Practice
+2026,17,PIT,00-0031136,K,Chris Boswell,,,Limited Participation in Practice
+2026,17,PIT,00-0033055,CB,Jalen Ramsey,,,Limited Participation in Practice
 2026,17,PIT,00-0033757,TE,Robert Tonyan,,,Limited Participation in Practice
-2026,17,PIT,00-0033886,LB,T.J. Watt,,,Did Not Participate In Practice
+2026,17,PIT,00-0033886,LB,T.J. Watt,,,Limited Participation in Practice
 2026,17,PIT,00-0034771,QB,Mason Rudolph,,,Did Not Participate In Practice
-2026,17,PIT,00-0035699,CB,Jamel Dean,,,Did Not Participate In Practice
+2026,17,PIT,00-0035699,CB,Jamel Dean,,,Limited Participation in Practice
+2026,17,PIT,00-0036323,LB,Patrick Queen,,,Limited Participation in Practice
 2026,17,PIT,00-0036894,TE,Pat Freiermuth,,,Limited Participation in Practice
-2026,17,PIT,00-0038558,TE,Darnell Washington,,,Did Not Participate In Practice
+2026,17,PIT,00-0038558,TE,Darnell Washington,,,Full Participation in Practice
 2026,17,PIT,00-0038577,LB,Nick Herbig,,,Limited Participation in Practice
 2026,17,PIT,00-0039358,G,Mason McCormick,,,Limited Participation in Practice
 2026,17,PIT,00-0040232,CB,Donte Kent,,,Full Participation in Practice
 2026,17,SEA,00-0031411,LB,DeMarcus Lawrence,,,Did Not Participate In Practice
 2026,17,SEA,00-0034342,G,Quenton Nelson,,,Did Not Participate In Practice
-2026,17,SEA,00-0037137,CB,Josh Jobe,,,Limited Participation in Practice
-2026,17,SEA,00-0037156,WR,Irvin Charles,,,Did Not Participate In Practice
+2026,17,SEA,00-0037137,CB,Josh Jobe,,,Did Not Participate In Practice
+2026,17,SEA,00-0037156,WR,Irvin Charles,,,Limited Participation in Practice
 2026,17,SEA,00-0037812,T,Abraham Lucas,,,Limited Participation in Practice
-2026,17,SEA,00-0038543,WR,Jaxon Smith-Njigba,,,Did Not Participate In Practice
+2026,17,SEA,00-0038543,WR,Jaxon Smith-Njigba,,,Full Participation in Practice
 2026,17,SEA,00-0038764,LB,Patrick O'Connell,,,Full Participation in Practice
 2026,17,SEA,00-0038769,LS,Chris Stoll,,,Full Participation in Practice
-2026,17,SEA,00-0038797,RB,Emanuel Wilson,,,Limited Participation in Practice
-2026,17,SEA,00-0039047,LB,Derick Hall,,,Limited Participation in Practice
+2026,17,SEA,00-0038797,RB,Emanuel Wilson,,,Full Participation in Practice
+2026,17,SEA,00-0039047,LB,Derick Hall,,,Full Participation in Practice
 2026,17,SEA,00-0039165,RB,Zach Charbonnet,,,Full Participation in Practice
 2026,17,SEA,00-0039299,RB,George Holani,,,Full Participation in Practice
 2026,17,SEA,00-0040873,CB,Julian Neal,,,Full Participation in Practice
-2026,17,SF,00-0027857,T,Trent Williams,,,Did Not Participate In Practice
-2026,17,SF,00-0030279,WR,Keenan Allen,,,Did Not Participate In Practice
+2026,17,SF,00-0027857,T,Trent Williams,,,Full Participation in Practice
+2026,17,SF,00-0030279,WR,Keenan Allen,,,Full Participation in Practice
 2026,17,SF,00-0031408,WR,Mike Evans,,,Did Not Participate In Practice
 2026,17,SF,00-0032378,DT,DeForest Buckner,,,Full Participation in Practice
 2026,17,SF,00-0033280,RB,Christian McCaffrey,,,Did Not Participate In Practice
 2026,17,SF,00-0034391,S,Siran Neal,,,Limited Participation in Practice
-2026,17,SF,00-0034815,LB,Fred Warner,,,Did Not Participate In Practice
-2026,17,SF,00-0034982,LB,Dre Greenlaw,,,Did Not Participate In Practice
+2026,17,SF,00-0034815,LB,Fred Warner,,,Full Participation in Practice
+2026,17,SF,00-0034982,LB,Dre Greenlaw,,,Limited Participation in Practice
 2026,17,SF,00-0035719,WR,Deebo Samuel Sr.,,,Did Not Participate In Practice
 2026,17,SF,00-0036563,CB,Deommodore Lenoir,,,Limited Participation in Practice
 2026,17,SF,00-0036871,CB,Nate Hobbs,,,Limited Participation in Practice
 2026,17,SF,00-0036942,DT,Osa Odighizuwa,,,Full Participation in Practice
 2026,17,SF,00-0038554,S,Ji'Ayir Brown,,,Did Not Participate In Practice
+2026,17,SF,00-0039345,CB,Renardo Green,,,Limited Participation in Practice
 2026,17,SF,00-0039351,G,Dominick Puni,,,Did Not Participate In Practice
 2026,17,SF,00-0039363,RB,Isaac Guerendo,,,Full Participation in Practice
 2026,17,SF,00-0040152,CB,Upton Stout,,,Limited Participation in Practice
@@ -298,34 +337,36 @@ season,week,team,gsis_id,position,full_name,report_primary_injury,report_status,
 2026,17,SF,00-0041035,WR,De'Zhaun Stribling,,,Limited Participation in Practice
 2026,17,SF,00-0041363,DT,James Thompson Jr.,,,Full Participation in Practice
 2026,17,TB,00-0033921,WR,Chris Godwin Jr.,,,Full Participation in Practice
-2026,17,TB,00-0033964,LB,Al-Quadin Muhammad,,,Did Not Participate In Practice
+2026,17,TB,00-0033964,LB,Al-Quadin Muhammad,,,Full Participation in Practice
 2026,17,TB,00-0035942,LB,Christian Rozeboom,,,Full Participation in Practice
 2026,17,TB,00-0039068,LB,Yaya Diaby,,,Full Participation in Practice
+2026,17,TB,00-0039157,G,Cody Mauch,,,Limited Participation in Practice
 2026,17,TB,00-0039361,RB,Bucky Irving,,,Did Not Participate In Practice
 2026,17,TB,00-0040143,CB,Jacob Parrish,,,Did Not Participate In Practice
 2026,17,TB,00-0040158,LB,David Walker,,,Full Participation in Practice
 2026,17,TB,00-0040429,RB,Josh Williams,,,Full Participation in Practice
 2026,17,TEN,00-0033870,DT,Solomon Thomas,,,Did Not Participate In Practice
-2026,17,TEN,00-0034805,DE,John Franklin-Myers,,,Limited Participation in Practice
-2026,17,TEN,00-0034837,WR,Calvin Ridley,,,Limited Participation in Practice
+2026,17,TEN,00-0034805,DE,John Franklin-Myers,,,Full Participation in Practice
+2026,17,TEN,00-0034837,WR,Calvin Ridley,,,Full Participation in Practice
+2026,17,TEN,00-0035261,RB,Tony Pollard,,,Did Not Participate In Practice
 2026,17,TEN,00-0035889,P,Tommy Townsend,,,Limited Participation in Practice
 2026,17,TEN,00-0037758,CB,Cordale Flott,,,Did Not Participate In Practice
 2026,17,TEN,00-0038514,DE,Truman Jones,,,Limited Participation in Practice
 2026,17,TEN,00-0039430,LB,James Williams,,,Full Participation in Practice
-2026,17,TEN,00-0040141,S,Kevin Winston Jr.,,,Limited Participation in Practice
+2026,17,TEN,00-0040141,S,Kevin Winston Jr.,,,Did Not Participate In Practice
 2026,17,TEN,00-0041438,WR,Carnell Tate,,,Did Not Participate In Practice
-2026,17,WAS,00-0031588,WR,Stefon Diggs,,,Did Not Participate In Practice
-2026,17,WAS,00-0033082,C,Lucas Patrick,,,Limited Participation in Practice
+2026,17,WAS,00-0031588,WR,Stefon Diggs,Illness,Questionable,Limited Participation in Practice
+2026,17,WAS,00-0033082,C,Lucas Patrick,Elbow,Questionable,Limited Participation in Practice
 2026,17,WAS,00-0034302,LB,Frankie Luvu,,,Full Participation in Practice
-2026,17,WAS,00-0034397,DT,Tim Settle,,,Limited Participation in Practice
-2026,17,WAS,00-0035279,DE,Charles Omenihu,,,Limited Participation in Practice
-2026,17,WAS,00-0036286,LB,K'Lavon Chaisson,,,Full Participation in Practice
-2026,17,WAS,00-0036375,CB,Amik Robertson,,,Limited Participation in Practice
+2026,17,WAS,00-0034397,DT,Tim Settle,,,Full Participation in Practice
+2026,17,WAS,00-0035279,DE,Charles Omenihu,Calf,Questionable,Limited Participation in Practice
+2026,17,WAS,00-0036286,LB,K'Lavon Chaisson,,,Limited Participation in Practice
+2026,17,WAS,00-0036375,CB,Amik Robertson,,,Full Participation in Practice
 2026,17,WAS,00-0036618,G,Sam Cosmi,,,Limited Participation in Practice
-2026,17,WAS,00-0037742,WR,Treylon Burks,,,Did Not Participate In Practice
-2026,17,WAS,00-0038100,S,Percy Butler,,,Did Not Participate In Practice
-2026,17,WAS,00-0039149,S,Quan Martin,,,Did Not Participate In Practice
+2026,17,WAS,00-0037742,WR,Treylon Burks,Quadricep,Out,Did Not Participate In Practice
+2026,17,WAS,00-0038100,S,Percy Butler,Hamstring,Out,Did Not Participate In Practice
+2026,17,WAS,00-0039149,S,Quan Martin,Groin,Out,Did Not Participate In Practice
 2026,17,WAS,00-0039368,LB,Jordan Magee,,,Full Participation in Practice
 2026,17,WAS,00-0039910,QB,Jayden Daniels,,,Full Participation in Practice
-2026,17,WAS,00-0039913,T,Brandon Coleman,,,Did Not Participate In Practice
-2026,17,WAS,00-0040501,LB,Austin Keys,,,Limited Participation in Practice
+2026,17,WAS,00-0039913,T,Brandon Coleman,Knee,Questionable,Did Not Participate In Practice
+2026,17,WAS,00-0040501,LB,Austin Keys,,,Full Participation in Practice
