@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-01T18:07Z",
+ "pulled_utc": "2027-01-01T18:24Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -221,19 +221,19 @@
    "venue": "Scotiabank Arena",
    "weather": null,
    "temp_f": null,
-   "home_spread": "-10.5",
-   "home_spread_odds": "-104",
+   "home_spread": "-9.5",
+   "home_spread_odds": "-108",
    "home_spread_open": "-7.5",
-   "home_ml": "-405",
+   "home_ml": "-382",
    "home_ml_open": "-336",
-   "away_spread": "+10.5",
-   "away_spread_odds": "-117",
+   "away_spread": "+9.5",
+   "away_spread_odds": "-112",
    "away_spread_open": "+7.5",
-   "away_ml": "+319",
+   "away_ml": "+302",
    "away_ml_open": "+270",
-   "total": 219.5,
-   "over_odds": "-110",
-   "under_odds": "-110",
+   "total": 218.5,
+   "over_odds": "-112",
+   "under_odds": "-108",
    "total_open": "o217.5"
   },
   {

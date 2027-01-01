@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-01T18:07Z",
+ "pulled_utc": "2027-01-01T18:24Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -74,13 +74,13 @@
    "home": "ND",
    "away_name": "Iowa Hawkeyes",
    "home_name": "Notre Dame Fighting Irish",
-   "away_score": "3",
-   "home_score": "14",
+   "away_score": "6",
+   "home_score": "21",
    "neutral": true,
    "conference_game": false,
    "venue": "AT&T Stadium",
-   "weather": "6",
-   "temp_f": 72
+   "weather": "3",
+   "temp_f": 74
   },
   {
    "game_id": "401874342",
