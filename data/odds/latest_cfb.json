@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-01T02:39Z",
+ "pulled_utc": "2027-01-01T02:57Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -10,13 +10,13 @@
    "home": "MIZ",
    "away_name": "Baylor Bears",
    "home_name": "Missouri Tigers",
-   "away_score": "10",
+   "away_score": "16",
    "home_score": "21",
    "neutral": true,
    "conference_game": false,
    "venue": "Reliant Stadium",
-   "weather": "34",
-   "temp_f": 64
+   "weather": "38",
+   "temp_f": 63
   },
   {
    "game_id": "401874430",

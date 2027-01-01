@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-01T02:39Z",
+ "pulled_utc": "2027-01-01T02:57Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -16,7 +16,7 @@
    "conference_game": false,
    "venue": "Paycor Stadium",
    "weather": "34",
-   "temp_f": 34
+   "temp_f": 33
   },
   {
    "game_id": "401873160",
@@ -36,7 +36,7 @@
    "home_spread": "-6.5",
    "home_spread_odds": "-110",
    "home_spread_open": "-3.5",
-   "home_ml": "-313",
+   "home_ml": "-314",
    "home_ml_open": "-192",
    "away_spread": "+6.5",
    "away_spread_odds": "-109",
