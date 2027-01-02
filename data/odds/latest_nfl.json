@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-02T16:53Z",
+ "pulled_utc": "2027-01-02T17:12Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -55,7 +55,7 @@
    "away_spread": "-7",
    "away_spread_odds": "-112",
    "away_spread_open": "+1.5",
-   "away_ml": "-376",
+   "away_ml": "-375",
    "away_ml_open": "+105",
    "total": 43.5,
    "over_odds": "-122",
@@ -320,16 +320,16 @@
    "home_spread": "+4.5",
    "home_spread_odds": "-105",
    "home_spread_open": "+1.5",
-   "home_ml": "+195",
+   "home_ml": "+196",
    "home_ml_open": "+105",
    "away_spread": "-4.5",
    "away_spread_odds": "-114",
    "away_spread_open": "-1.5",
-   "away_ml": "-235",
+   "away_ml": "-236",
    "away_ml_open": "-125",
-   "total": 46.5,
-   "over_odds": "-110",
-   "under_odds": "-109",
+   "total": 45.5,
+   "over_odds": "-113",
+   "under_odds": "-106",
    "total_open": "o42.5"
   },
   {

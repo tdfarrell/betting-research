@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-02T16:53Z",
+ "pulled_utc": "2027-01-02T17:12Z",
  "source": "ESPN scoreboard, provider DraftKings",
  "games": [
   {
@@ -333,9 +333,9 @@
    "away_spread_open": "+8.5",
    "away_ml": "+249",
    "away_ml_open": "+278",
-   "total": 226.5,
-   "over_odds": "-107",
-   "under_odds": "-113",
+   "total": 227.5,
+   "over_odds": "-110",
+   "under_odds": "-110",
    "total_open": "o225.5"
   },
   {
@@ -353,19 +353,19 @@
    "venue": "Mortgage Matchup Center",
    "weather": null,
    "temp_f": null,
-   "home_spread": "-13.5",
-   "home_spread_odds": "-105",
+   "home_spread": "-12.5",
+   "home_spread_odds": "-115",
    "home_spread_open": "-12.5",
    "home_ml": "-670",
    "home_ml_open": "-730",
-   "away_spread": "+13.5",
-   "away_spread_odds": "-116",
+   "away_spread": "+12.5",
+   "away_spread_odds": "-105",
    "away_spread_open": "+12.5",
    "away_ml": "+485",
    "away_ml_open": "+519",
    "total": 225.5,
-   "over_odds": "-112",
-   "under_odds": "-107",
+   "over_odds": "-108",
+   "under_odds": "-112",
    "total_open": "o224.5"
   },
   {
