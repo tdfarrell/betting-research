@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-02T10:56Z",
+ "pulled_utc": "2027-01-02T16:53Z",
  "status": {
   "cfb": {
    "games": 7,
@@ -18,13 +18,13 @@
   },
   "cbb": {
    "games": 509,
-   "with_dk_line": 136,
+   "with_dk_line": 137,
    "mode": "per-day"
   }
  },
  "errors": [
   "cfb range: HTTPError: HTTP Error 400: Bad Request",
-  "nfl range: HTTPError: HTTP Error 502: Bad Gateway",
+  "nfl range: HTTPError: HTTP Error 400: Bad Request",
   "nba range: HTTPError: HTTP Error 400: Bad Request",
   "cbb range: HTTPError: HTTP Error 400: Bad Request"
  ]
