@@ -48,7 +48,7 @@ player_id,name,team,status,detail,date
 5075626,Baba Miller,LAC,Out,Miller (foot) is out for Friday's game against Toronto.,2027-01-01
 6580,Bradley Beal,LAC,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-10-15
 4396907,Darius Garland,LAC,Out,"Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.",2027-01-01
-4398390,Jalen Pickett,LAC,Day-To-Day,"Pickett amassed 10 points (4-6 FG, 2-3 3Pt), one rebound and five assists over 20 minutes in Wednesday's 122-110 preseason win over the Nuggets.",2027-01-02
+4398390,Jalen Pickett,LAC,Day-To-Day,"Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",2027-01-02
 4396818,Jordan Miller,LAC,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-08-26
 4702972,Chris Manon,LAL,Day-To-Day,"Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramen",2026-12-31
 4433136,Walker Kessler,LAL,Day-To-Day,Kessler (illness) is listed as questionable for Saturday's game in Chicago.,2027-01-01
@@ -104,15 +104,14 @@ player_id,name,team,status,detail,date
 4578893,Vit Krejci,POR,Out,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",2026-11-11
 4066259,De'Aaron Fox,SA,Out,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",2026-12-14
 5101845,Jayden Quaintance,SA,Out,Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets.,2026-12-30
-4592479,Julian Champagnie,SA,Out,Champagnie is out for Friday's game against the Wizards due to rest.,2027-01-01
+4592479,Julian Champagnie,SA,Day-To-Day,Champagnie is out for Friday's game against the Wizards due to rest.,2027-01-02
 4395723,Keldon Johnson,SA,Out,Johnson (hamstring) is out for Friday's game against the Wizards.,2027-01-01
 5105337,Maliq Brown,SA,Day-To-Day,"Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",2026-12-22
-4845367,Stephon Castle,SA,Out,Castle is out for Friday's game against the Wizards due to rest.,2027-01-01
+4845367,Stephon Castle,SA,Day-To-Day,Castle is out for Friday's game against the Wizards due to rest.,2027-01-02
 3907387,Ben Simmons,SAC,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-10-21
 4065732,De'Andre Hunter,SAC,Day-To-Day,Hunter (hip) is listed as questionable for Saturday's game against the Suns.,2027-01-02
 3137259,Gabe Vincent,SAC,Out,Vincent (knee) is on the inactive list for Thursday's game against the Nets.,2026-12-31
 4395650,Leaky Black,SAC,Out,Black (foot) will remain on the inactive list for Thursday's game versus the Nets.,2026-12-31
-5093267,Collin Murray-Boyles,TOR,Day-To-Day,"Murray-Boyles racked up 16 points (5-10 FG, 1-1 3Pt, 5-6 FT), seven rebounds, five assists and one block in 31 minutes during Wednesday's 113-100 win over the W",2027-01-02
 3134908,Jakob Poeltl,TOR,Out,"Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",2027-01-01
 6450,Kawhi Leonard,TOR,Out,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",2026-12-17
 4433134,Scottie Barnes,TOR,Out,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of",2026-12-28
@@ -131,4 +130,4 @@ player_id,name,team,status,detail,date
 5174563,Kyshawn George,WSH,Out,George (right groin strain) is out for Friday's game against the Spurs.,2026-12-31
 4432171,Moses Moody,WSH,Out,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",2026-12-29
 4997537,Tristan Vukcevic,WSH,Out,"Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",2026-12-31
-5144126,Will Riley,WSH,Out,Riley (head) is listed as out for Friday's game against the Spurs.,2027-01-01
+5144126,Will Riley,WSH,Day-To-Day,Riley (head) is listed as out for Friday's game against the Spurs.,2027-01-02
