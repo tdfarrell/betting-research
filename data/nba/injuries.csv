@@ -6,9 +6,10 @@ player_id,name,team,status,detail,date
 3146557,Jock Landale,ATL,Out,Landale (knee) is listed as out ahead of Saturday's game against Dallas.,2027-01-01
 4712863,Mouhamed Gueye,ATL,Out,"Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",2026-12-28
 5279130,Nolan Traore,BKN,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-11-23
-4433188,Devin Carter,BOS,Out,"Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",2027-01-01
-4065648,Jayson Tatum,BOS,Out,"Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",2027-01-01
-4351852,Mitchell Robinson,BOS,Out,"Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",2027-01-01
+4433188,Devin Carter,BOS,Day-To-Day,"Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",2027-01-02
+4065648,Jayson Tatum,BOS,Day-To-Day,"Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",2027-01-02
+4351852,Mitchell Robinson,BOS,Day-To-Day,"Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",2027-01-02
+4251,Paul George,BOS,Day-To-Day,"George stated his arm feels ""fine"" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.",2027-01-02
 4395651,Coby White,CHA,Out,"White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",2026-12-29
 5061575,Kon Knueppel,CHA,Out,"Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",2026-12-29
 4397189,Jalen Smith,CHI,Out,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",2026-12-27
@@ -18,9 +19,9 @@ player_id,name,team,status,detail,date
 4066328,Jarrett Allen,CLE,Day-To-Day,Allen (right knee injury management) is questionable for Saturday's game against the Hornets.,2027-01-01
 4683747,Jaylon Tyson,CLE,Out,Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.,2027-01-01
 5106268,Nae'Qwan Tomlin,CLE,Out,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,2026-12-14
-3138160,Caleb Martin,DAL,Out,Martin (ankle) has been ruled out for Friday's game against Houston.,2027-01-02
-5041939,Cooper Flagg,DAL,Out,Flagg (arm) won't play in Friday's game against Houston.,2027-01-01
-4278049,Daniel Gafford,DAL,Out,Gafford (knee) is listed as out for Friday's game against the Rockets.,2027-01-02
+3138160,Caleb Martin,DAL,Day-To-Day,Martin (ankle) has been ruled out for Friday's game against Houston.,2027-01-02
+5041939,Cooper Flagg,DAL,Day-To-Day,Flagg (arm) won't play in Friday's game against Houston.,2027-01-02
+4278049,Daniel Gafford,DAL,Day-To-Day,Gafford (knee) is listed as out for Friday's game against the Rockets.,2027-01-02
 4683688,Dereck Lively II,DAL,Out,Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.,2026-12-31
 5105806,Jett Howard,DAL,Out,Howard (knee) has been ruled out for Wednesday's game against the Kings.,2026-12-23
 6442,Kyrie Irving,DAL,Out,"Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",2026-12-31
@@ -41,11 +42,11 @@ player_id,name,team,status,detail,date
 6430,Jimmy Butler III,GS,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-11
 3975,Stephen Curry,GS,Day-To-Day,"Head coach Steve Kerr said Friday that Curry ""should play"" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",2027-01-02
 5105553,Julian Phillips,HOU,Day-To-Day,"Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",2026-12-30
-2990992,Marcus Smart,HOU,Out,"Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",2027-01-02
+2990992,Marcus Smart,HOU,Day-To-Day,"Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",2027-01-02
 4433076,Ben Sheppard,IND,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-10-28
 4592829,Quenton Jackson,IND,Out,"Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapol",2026-12-31
 4396993,Tyrese Haliburton,IND,Out,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",2026-12-19
-5075626,Baba Miller,LAC,Out,Miller (foot) is out for Friday's game against Toronto.,2027-01-01
+5075626,Baba Miller,LAC,Day-To-Day,Miller (foot) is out for Friday's game against Toronto.,2027-01-02
 6580,Bradley Beal,LAC,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-10-15
 4396907,Darius Garland,LAC,Out,"Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.",2027-01-01
 4398390,Jalen Pickett,LAC,Day-To-Day,"Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",2027-01-02
@@ -93,8 +94,8 @@ player_id,name,team,status,detail,date
 5214637,Noah Penda,ORL,Out,Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.,2026-12-30
 4432573,Paolo Banchero,ORL,Out,Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.,2026-12-28
 4871141,Ariel Hukporti,PHI,Out,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-10-06
-2581018,Kentavious Caldwell-Pope,PHI,Out,"Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",2027-01-01
-5124612,VJ Edgecombe,PHI,Out,Edgecombe (back) is listed as out for Friday's game in Milwaukee.,2027-01-01
+2581018,Kentavious Caldwell-Pope,PHI,Day-To-Day,"Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",2027-01-02
+5124612,VJ Edgecombe,PHI,Day-To-Day,Edgecombe (back) is listed as out for Friday's game in Milwaukee.,2027-01-02
 3155526,Dillon Brooks,PHX,Out,Brooks (knee) is out for Wednesday's game against the 76ers.,2026-12-30
 5041953,Koa Peat,PHX,Out,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,2026-12-30
 4701232,Mark Williams,PHX,Out,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-09-11
@@ -112,15 +113,15 @@ player_id,name,team,status,detail,date
 4065732,De'Andre Hunter,SAC,Day-To-Day,Hunter (hip) is listed as questionable for Saturday's game against the Suns.,2027-01-02
 3137259,Gabe Vincent,SAC,Out,Vincent (knee) is on the inactive list for Thursday's game against the Nets.,2026-12-31
 4395650,Leaky Black,SAC,Out,Black (foot) will remain on the inactive list for Thursday's game versus the Nets.,2026-12-31
-3134908,Jakob Poeltl,TOR,Out,"Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",2027-01-01
+3134908,Jakob Poeltl,TOR,Day-To-Day,"Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",2027-01-02
 6450,Kawhi Leonard,TOR,Out,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",2026-12-17
 4433134,Scottie Barnes,TOR,Out,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of",2026-12-28
 4431684,Trayce Jackson-Davis,TOR,Out,"Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",2026-12-27
-4873138,Ace Bailey,UTAH,Out,Bailey (hip) won't play in Friday's game against the Celtics.,2027-01-01
+4873138,Ace Bailey,UTAH,Day-To-Day,Bailey (hip) won't play in Friday's game against the Celtics.,2027-01-02
 4590360,Chucky Hepburn,UTAH,Day-To-Day,"The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun.",2026-12-31
 5041955,Darryn Peterson,UTAH,Out,Peterson (adductor) will be re-evaluated in one week.,2026-12-26
 4433618,Harrison Ingram,UTAH,Day-To-Day,"Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",2026-12-31
-4397077,Jaxson Hayes,UTAH,Out,Hayes (knee) has been ruled out for Friday's game against the Celtics.,2027-01-01
+4397077,Jaxson Hayes,UTAH,Day-To-Day,Hayes (knee) has been ruled out for Friday's game against the Celtics.,2027-01-02
 4432811,Josh Green,UTAH,Out,Green (ankle) has been ruled out for Friday's game against the Celtics.,2027-01-01
 3102530,Jusuf Nurkic,UTAH,Out,Nurkic (foot) has been ruled out for Friday's game against the Celtics.,2027-01-01
 6589,Draymond Green,WSH,Out,"The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",2026-12-31
@@ -129,5 +130,4 @@ player_id,name,team,status,detail,date
 3102531,Kristaps Porzingis,WSH,Out,"Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",2026-12-31
 5174563,Kyshawn George,WSH,Out,George (right groin strain) is out for Friday's game against the Spurs.,2026-12-31
 4432171,Moses Moody,WSH,Out,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",2026-12-29
-4997537,Tristan Vukcevic,WSH,Out,"Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",2026-12-31
 5144126,Will Riley,WSH,Day-To-Day,Riley (head) is listed as out for Friday's game against the Spurs.,2027-01-02
